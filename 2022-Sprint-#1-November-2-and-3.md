@@ -1,4 +1,4 @@
-## Sprint November 2 and 3, 20222: 
+## 2022 Sprint #1 November 2 and 3: 
 # Project Team & Accomplishments
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
