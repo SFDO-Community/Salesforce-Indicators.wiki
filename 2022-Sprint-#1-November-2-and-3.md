@@ -1,4 +1,7 @@
 # Project Team & Accomplishments
+## Documentation
+* Got the Documentation moved into this Wiki (partially)
+* Set up all the tickets and repo to match the work that had been done since the past release
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
