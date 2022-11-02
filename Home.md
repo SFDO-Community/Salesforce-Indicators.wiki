@@ -15,7 +15,11 @@ Deploy this component to your Salesforce org.
 
 The Component will be installed as a custom component, which you can modify if needed. If there are any updates, it is up to you to deploy the changes. Ensure that your org has My Domain available to use the Component. 
 
+If you need to uninstall, you need to remove the component and code manually. We are working on this being a Managed Package, so you may need to wait until then if you are unsure about installing an unmanaged package in your org. 
+
 # Steps
+
+_This section is to move into Help for the Indicator List component that will eventually be deprecated__
 
 * Add the **indicatorList** Component to the Lightning Record Page. 
 * Enter the Settings for the Lightning Card:
@@ -39,6 +43,8 @@ The Component will be installed as a custom component, which you can modify if n
   _Hint:_ Use the [configuration worksheet](https://docs.google.com/spreadsheets/d/1e-Qxi0MY9An9Hb9mHPVxFom--HCNK6xNRkWO12xRxg0/edit?usp=sharing) ([Make your own copy](https://docs.google.com/spreadsheets/d/1e-Qxi0MY9An9Hb9mHPVxFom--HCNK6xNRkWO12xRxg0/copy)), I've created to help you work out the whole component before you set it up on the page.
 
 ## Rules
+_This section needs to be expanded upon_
+
 * The indicators work with Boolean or Text fields. Date Fields can be used if you enter *Indicator Text Values* as the value that is shown does not make much sense. Number fields can be used, if the number is not too big, or you use *Indicator Text Values*. 
 * If the field is a Boolean and the value is False the Indicator will not show unless there is an *Icons for False* entered for that Indicator.
 * If there is a value in *Indicator Image URLs* that image will show. Images do not work for False values,
@@ -50,6 +56,7 @@ The Component will be installed as a custom component, which you can modify if n
 * There is no field validation to ensure you don't use a combination of entries that look wierd, so if it looks strange, just go back to simple boolean or text fields.
 
 ## Examples
+_This needs to be fleshed out into its own section and incorporate the examples from the TDD Wiki__
 
 ![](2020-06-09-18-53-03.png)
 
@@ -67,6 +74,8 @@ See the Wiki Page from [The Detail Department Wiki](https://tddprojects.atlassia
 
 
 ## Tips
+_This section can go into the Cookbook__
+
 * Create a new Boolean Formula Field - eg Is Active (Is_Active__c)
 ```ISPICKVAL(Status__c,"Active")```
 * Create a new Text field that returns a 3 character (max) value based on Picklist values eg
@@ -78,7 +87,7 @@ See the Wiki Page from [The Detail Department Wiki](https://tddprojects.atlassia
 * To get icons in non-SLDS colours, use an external service like [DaButtonFactory](https://www.clickminded.com/button-generator/) or eg [IconS8 rounded square](https://img.icons8.com/ios-filled/50/cd0000/rounded-square.png) (replace the colour in the URL) to generate an icon with the text and download it. Add it to your Asset Library, make the image public, and grab the URL. You can use the images from the external service directly, but it may not be a good idea long term. But beware, it might look a bit crap mixing with the SLDS colours. You may also need to display an attribution somewhere on the page, depending on where the images come from.
 
 # Future Component Ideas
-
+_This section to go into the About page_
 See [Issues Register](https://github.com/JodieM/Indicators/issues)
 
 Your ideas and your help is needed. This is my very first component so it may be a bit rough around the edges, and I welcome pull requests for suggestions on how to fix or improve it. But be kind, please. 
