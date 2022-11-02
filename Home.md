@@ -44,7 +44,15 @@ _This section is to move into Help for the Indicator List component that will ev
 
 # Steps - NEW (CMDT) VERSION
 
-* Edit your Lightning Record Page, and add the **indicatorBundle** Component by dragging it to the desired location. 
+* Edit your Lightning Record Page, and add the **Indicator Bundle** Component by dragging it to the desired location. 
+  * Don't forget to Save, Activate, and Assign to all users (or whatever level is appropriate).
+
+* Enter the Settings for the Lightning Card:
+  * Navigate to Salesforce **Setup** --> **Custom Metadata Types**
+  * Scroll to **Indicator Bundles**, and click **Manage Records**
+  * Click **Edit **next to the Indicator Bundle you want
+
+
 
 ## Rules
 _This section needs to be expanded upon_
