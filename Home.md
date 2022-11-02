@@ -17,7 +17,7 @@ The Component will be installed as a custom component, which you can modify if n
 
 If you need to uninstall, you need to remove the component and code manually. We are working on this being a Managed Package, so you may need to wait until then if you are unsure about installing an unmanaged package in your org. 
 
-# Steps
+# Steps - OLD VERSION
 
 _This section is to move into Help for the Indicator List component that will eventually be deprecated__
 
@@ -41,6 +41,10 @@ _This section is to move into Help for the Indicator List component that will ev
 * Test a boolean field to ensure the indicator disappears if False. Test a boolean field with False values to make sure the indicator appears if the boolean is False.
 
   _Hint:_ Use the [configuration worksheet](https://docs.google.com/spreadsheets/d/1e-Qxi0MY9An9Hb9mHPVxFom--HCNK6xNRkWO12xRxg0/edit?usp=sharing) ([Make your own copy](https://docs.google.com/spreadsheets/d/1e-Qxi0MY9An9Hb9mHPVxFom--HCNK6xNRkWO12xRxg0/copy)), I've created to help you work out the whole component before you set it up on the page.
+
+# Steps - NEW (CMDT) VERSION
+
+* Edit your Lightning Record Page, and add the **indicatorBundle** Component by dragging it to the desired location. 
 
 ## Rules
 _This section needs to be expanded upon_
