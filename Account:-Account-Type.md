@@ -28,7 +28,8 @@
 |Icon Value|`standard:buyer_account`
 
 ## Links
-[Account Default Bundle](Account Default)
+**In Bundles**
+[Account Default Bundle](Account: Account Default)
 
 ## Preparation
 
