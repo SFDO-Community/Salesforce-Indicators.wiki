@@ -5,7 +5,7 @@
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
-Jodie Miners   | Group Leader  | [Jodiem](https://github.com/Jodiem)    | 
+Jodie Miners   | Group Leader  | [Jodiem](https://github.com/Jodiem)    | Documentation and Recipes, Testing
 Tim Schug   | Code Lead | [tschug](https://github.com/tschug)                             | Coding
 Eileen K | Documentation | [programmer2coder](https://github.com/programmer2coder) | Documentation and Recipes
 
