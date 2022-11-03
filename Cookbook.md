@@ -5,6 +5,7 @@ We are going to follow the DLRS Cookbook methodology
 https://sfdo-community-sprints.github.io/DLRS-Documentation/Cookbook/
 
 [[Recipe Template]]
+[[Recipes]]
 
 ## Rules
 _This section needs to be expanded upon_
@@ -68,6 +69,7 @@ _Funky icons to tell a story (this one might be hard to make to be as flexible a
 ![image](https://user-images.githubusercontent.com/2966583/199663142-91be06a0-0f23-4aa7-8918-baaeb5441caf.png)
 
 _Serious business icons. Icons from https://icons8.com/_
+
 
 
 ## Tips
