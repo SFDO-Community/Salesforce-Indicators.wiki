@@ -6,7 +6,7 @@
 ## [[Indicator List]] This will be deprecated
 ## [[Coming Soon!]] 
 # [Cookbook and Examples](Cookbook)
-# [Other Components]
+# [[Other Components]]
 # [[FAQs]]
 # [[Contributions and Acknowledgments]]
 # [[How to Volunteer]]
