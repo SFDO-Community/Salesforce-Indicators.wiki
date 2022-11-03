@@ -17,19 +17,22 @@
 
 | Fields | Value | Description |
 |-----------|-----------|--------------------------|
-|Field Name|`Value`|Notes|
+|Label|`Account Type Customer`|
+|Indicator Item Extension Name|`Account_Type_Customer`
+|Active|`True`
+|Indicator Item|`Account Type`
+|Priority|`1`
+|Contains Text|`Customer`
+|Description|`The Account Type is Customer`
+|Hover Text|`This is a Customer`
+|Icon Value|`standard:buyer_account`
+
 
 ## Preparation
-Details of any formula fields needed for this Indicator. 
 
-**IsActive**
-```OR(ISPICKVAL(Status,"Active"),ISPICVAL(Status,"Expiring"))```
-
-_Hint Create a DLRS Recipe or link to a DLRS recipe if using a DLRS rollup. OR just note something like ```Rollup Count of Case.ID to Contact.NumCases__c```_
 
 ## CMDT Code
-Link to the CMDT Code in the Repo
+
 
 ## Contributed By
-Name, Link
-
+@JodieM
