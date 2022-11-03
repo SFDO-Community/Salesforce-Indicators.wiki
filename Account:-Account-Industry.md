@@ -17,7 +17,7 @@
 |-----------|-----------|--------------------------|
 |Priority|`1`
 |Contains Text|`Energy`
-|Description|`This Account is in Energy Sector`
+|Description|
 |Hover Text|`This Account is in Energy Sector`
 |Icon Value|`custom:custom32`
 
@@ -25,14 +25,14 @@
 |-----------|-----------|--------------------------|
 |Priority|`20`
 |Contains Text|`Healthcare`
-|Description|`This Account is in Healthcare Sector`
+|Description|
 |Hover Text|`This Account is in Healthcare Sector`
 |Icon Value|`custom:custom58`
 
 **Screenshots**
 
-![image](https://user-images.githubusercontent.com/2966583/199822064-08c9d9e5-5cd5-4bfe-9def-4c20b740273a.png)
-![image](https://user-images.githubusercontent.com/2966583/199822088-3ff61af4-c8cc-4993-9600-fe80413167cd.png)
+![image](https://user-images.githubusercontent.com/14866301/199840867-c9cb763b-7ff5-4216-83eb-bcce836114e6.png)
+![image](https://user-images.githubusercontent.com/14866301/199840959-93ba5811-22a0-43c7-a1b0-08f9c0b55bdf.png)
 
 **Links**
 
