@@ -35,7 +35,7 @@
 
 ![image](https://user-images.githubusercontent.com/14866301/199840867-c9cb763b-7ff5-4216-83eb-bcce836114e6.png)
 
-![image](https://user-images.githubusercontent.com/14866301/199840959-93ba5811-22a0-43c7-a1b0-08f9c0b55bdf.png)
+![image](https://user-images.githubusercontent.com/14866301/199842398-97157667-b01c-421a-94f9-bd934827aa38.png)
 
 **Links**
 
