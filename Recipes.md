@@ -4,6 +4,7 @@
 
 ## Indicators
 * [[Account: Account Type]]
+* [[Account: Account Industry]]
 
 # Contact
 
