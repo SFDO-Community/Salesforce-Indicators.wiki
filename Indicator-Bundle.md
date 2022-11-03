@@ -16,3 +16,14 @@
   * **Card Text** - The text to display above the icons
   * ***Indicator Bundle Name** - 
   * **Active** - 
+
+# Features of the Indicator Bundle
+* Setup via CMDT so the Component setup can be deployed from Sandboxes along with your other Metadata
+* Bundles, Bundle Items, and Indicator Items
+  * Allows you to reuse Indicator Items in one or more Bundles
+  * Activate or Deactivate Bundles, or Indicator Items so they can be set up and activated when you are ready. 
+* Extensions
+  * Different Indicators for ranges of Numeric Values
+  * Different Indicators for different "contains" text - useful for Picklist fields
+* Handle Blanks, Zeros, Nulls
+* 
