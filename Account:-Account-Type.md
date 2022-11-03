@@ -1,4 +1,5 @@
 **Description**
+
 > Show different icons depending on the Type of Account
 
 **Fields**
@@ -45,6 +46,7 @@
 ![image](https://user-images.githubusercontent.com/2966583/199822088-3ff61af4-c8cc-4993-9600-fe80413167cd.png)
 
 **Links**
+
 In Bundles:
 * [[Account: Account Default]]
 
