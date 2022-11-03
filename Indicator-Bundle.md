@@ -20,6 +20,13 @@
 
 * Indicator Bundle settings:
   * **Label** - 
+  * **Indicator Item Name** - 
+  * **sObject** - 
+  * **Field** - 
+  * **Active** - 
+  * **Description** - 
+  * **Hide Section - AdvancedAdvanced** - 
+  * **Advanced Field** - 
 
 
 # Features of the Indicator Bundle
