@@ -1,7 +1,7 @@
 # Component Name
 
 * **Link:** Appexchange or blog post 
-* **Cost** Free
+* **Cost:** Free
 * **Type:** Lightning Component (Aura / LWC) / App
 * **Level of Effort:**
 * **Look and Feel rating:**
