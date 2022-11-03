@@ -15,12 +15,13 @@
   * **sObject** - The record page on which this bundle will be displayed
   * **Card Icon** - The icon name from [SLDS Icons](https://www.lightningdesignsystem.com/icons/) or default icons such as standard:account, standard:opportunity
   * **Card Text** - The text to display above the icons (but below the Card Title)
-  * **Active** - When checked, the bundle will be made available in the components list when editing a record page
+  * **Active** - Leave this unchecked until the bundle is ready to be shown in the components list when editing a page layout
+  * **Descripton** - Be an angel and write something useful here, _especially _if you have more than one bundle for the same Object
 
 # Features of the Indicator Bundle
 * Setup via CMDT so the Component setup can be deployed from Sandboxes along with your other Metadata
 * Bundles, Bundle Items, and Indicator Items
-  * Allows you to reuse Indicator Items in one or more Bundles
+  * Bundle Items is a junction object that allows you to reuse Indicator Items in one or more Bundles
   * Activate or Deactivate Bundles, or Indicator Items so they can be set up and activated when you are ready. 
 * Extensions
   * Different Indicators for ranges of Numeric Values
