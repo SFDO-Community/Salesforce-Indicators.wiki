@@ -7,6 +7,7 @@ Full Name            | Team Role     | Github Username                          
 ------------         | ------------- | -------------                                      |-------------   
 Jodie Miners   | Group Leader  | [Jodiem](https://github.com/Jodiem)    | 
 Tim Schug   | Code Lead | [tschug](https://github.com/tschug)                             | Coding
+Eileen K | Documentation | [programmer2coder](https://github.com/programmer2coder) | Documentation and Recipes
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
 * Packaging
