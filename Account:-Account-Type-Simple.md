@@ -1,7 +1,8 @@
-## Description
+**Description**
+
 > Show different icons depending on the Type of Account
 
-## Fields
+**Fields**
 
 | Fields | Value | Description |
 |-----------|-----------|--------------------------|
@@ -10,7 +11,7 @@
 |Description|`Shows Icons for Customer and Partner`
 
 
-## Extensions
+**Extensions**
 
 | Fields | Value | Description |
 |-----------|-----------|--------------------------|
@@ -28,10 +29,13 @@
 |Hover Text|`This is a Partner`
 |Icon Value|`standard:partner_fund_request`
 
-## Screenshots
+**Screenshots**
+
 ![image](https://user-images.githubusercontent.com/2966583/199822064-08c9d9e5-5cd5-4bfe-9def-4c20b740273a.png)
 ![image](https://user-images.githubusercontent.com/2966583/199822088-3ff61af4-c8cc-4993-9600-fe80413167cd.png)
 
-## Links
-**In Bundles**
+**Links**
+
+In Bundles:
+
 * [[Account: Account Default]]
