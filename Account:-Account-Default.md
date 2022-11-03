@@ -15,6 +15,3 @@
 
 ## Indicator Items
 1. [[Account: Account Type]]
-
-## Contributed By
-@JodieM
