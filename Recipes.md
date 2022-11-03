@@ -1,6 +1,6 @@
 # Account 
 ## Bundles
-* [[Account Default]]
+* [[Account: Account Default]]
 
 ## Indicators
 * [[Account: Account Type]]
