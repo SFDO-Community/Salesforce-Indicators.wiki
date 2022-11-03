@@ -16,7 +16,7 @@
   * **Card Icon** - The icon name from [SLDS Icons](https://www.lightningdesignsystem.com/icons/) or default icons such as standard:account, standard:opportunity
   * **Card Text** - The text to display above the icons (but below the Card Title)
   * **Active** - Leave this unchecked until the bundle is ready to be shown in the components list when editing a page layout
-  * **Descripton** - Be an angel and write something useful here, _especially _if you have more than one bundle for the same Object
+  * **Descripton** - Be an angel and write something useful here, _especially_ if you have more than one bundle for the same Object
 
 # Features of the Indicator Bundle
 * Setup via CMDT so the Component setup can be deployed from Sandboxes along with your other Metadata
