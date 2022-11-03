@@ -1,3 +1,2 @@
-# This is the Sidebar
-
+# Wiki Contents
 # [[Home]]
