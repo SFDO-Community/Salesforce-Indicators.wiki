@@ -17,4 +17,4 @@
 1. [[Account: Account Type]]
 
 ## Contributed By
-@jodiem
+@JodieM
