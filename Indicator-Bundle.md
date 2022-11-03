@@ -18,13 +18,13 @@
   * **Active** - Leave this unchecked until the bundle is ready to be shown in the components list when editing a page layout
   * **Descripton** - Be an angel and write something useful here, _especially_ if you have more than one bundle for the same Object
 
-* Indicator Bundle settings:
+* Indicator Item settings:
   * **Label** - 
-  * **Indicator Item Name** - 
-  * **sObject** - 
-  * **Field** - 
-  * **Active** - 
-  * **Description** - 
+  * **Indicator Item Name** - The API name
+  * **sObject** - The object whose values this indicator references
+  * **Field** - The object whose values this indicator references
+  * **Active** - Leave this unchecked until the item is ready to be added to a bundle
+  * **Description** - Write something useful here
   * **Hide Section - AdvancedAdvanced** - 
   * **Advanced Field** - 
 
