@@ -10,7 +10,7 @@
 |Active|`True`
 |sObject|`Account`
 |Field|`Account Type`|
-|Description|`Shows Icons for Customer and Reseller`
+|Description|`Shows Icons for Customer and Partner`
 
 
 ## Extensions
