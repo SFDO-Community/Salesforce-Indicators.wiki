@@ -29,7 +29,7 @@
 
 ## Links
 **In Bundles**
-[Account Default Bundle](Account: Account Default)
+* [Account Default Bundle](Account: Account Default)
 
 ## Preparation
 
