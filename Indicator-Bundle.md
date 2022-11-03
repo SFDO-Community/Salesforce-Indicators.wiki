@@ -10,12 +10,12 @@
 
 * Indicator Bundle settings:
   * **Label** - 
-  * **Card Title** - Not Required, but looks best if it is defined
+  * ***Indicator Bundle Name** - The API name
+  * **Card Title** - Shows at top of card (not Required, but looks best if it is defined)
+  * **sObject** - The record page on which this bundle will be displayed
   * **Card Icon** - The icon name from [SLDS Icons](https://www.lightningdesignsystem.com/icons/) or default icons such as standard:account, standard:opportunity
-  * **sObject** - 
-  * **Card Text** - The text to display above the icons
-  * ***Indicator Bundle Name** - 
-  * **Active** - 
+  * **Card Text** - The text to display above the icons (but below the Card Title)
+  * **Active** - When checked, the bundle will be made available in the components list when editing a record page
 
 # Features of the Indicator Bundle
 * Setup via CMDT so the Component setup can be deployed from Sandboxes along with your other Metadata
