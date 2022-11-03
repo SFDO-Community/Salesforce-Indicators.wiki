@@ -4,9 +4,6 @@ Bring some colour and visibility to the data on your Lightning Pages. Allow user
 
 The icons are based off the standard Lightning Web Component, [Avatar](https://developer.salesforce.com/docs/component-library/bundle/lightning-avatar/example).
 
-See the Wiki Page from [The Detail Department Wiki](https://tddprojects.atlassian.net/wiki/x/CYBTPQ) for more details about the history, and reason for this component. 
-
-
 
 
 
