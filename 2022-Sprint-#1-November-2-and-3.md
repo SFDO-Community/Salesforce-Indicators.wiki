@@ -16,7 +16,10 @@ Eileen K | Documentation | [programmer2coder](https://github.com/programmer2code
 Sagal Mursal | Documentation | [smursal](https://github.com/smursal) | 
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
+* Release the new features
+* Testing 
 * Packaging
-* Release
-* Exception Component
-* Highlights Component
+* Release the Package
+* New Components
+ * Exception Grid Component
+ * Highlights Panel Component
