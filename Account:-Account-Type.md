@@ -27,6 +27,19 @@
 |Hover Text|`This is a Customer`
 |Icon Value|`standard:buyer_account`
 
+| Fields | Value | Description |
+|-----------|-----------|--------------------------|
+|Label|`Account Type Partner`|
+|Indicator Item Extension Name|`Account_Type_Partner`
+|Active|`True`
+|Indicator Item|`Account Type`
+|Priority|`2`
+|Contains Text|`Partner`
+|Description|`The Account Type is Partner`
+|Hover Text|`This is a Partner`
+|Icon Value|`standard:partner_fund_request`
+
+
 ## Links
 **In Bundles**
 * [[Account: Account Default]]
