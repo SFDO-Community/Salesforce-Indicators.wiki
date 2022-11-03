@@ -1,14 +1,14 @@
-# Indicator Items
-_Page Heading_ Object: Name - Indicator Name Name eg Account: Account Rating
-
 ## Description
-> Details of what this Indicator Item does
+> Show different icons depending on the Type of Account
 
 ## Fields
 
 | Fields | Value | Description |
 |-----------|-----------|--------------------------|
-|Field Name|`Value`|Notes|
+|Label|`Account Type`||
+|Indicator Item Name|`Account_Type`||
+|sObject|`Account`| |
+|Field|`Field`||
 
 ## Extensions
 
