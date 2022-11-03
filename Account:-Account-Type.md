@@ -28,13 +28,10 @@
 |Icon Value|`standard:buyer_account`
 
 ## Links
-[[Account Default Bundle]]
+[Account Default Bundle](Account Default)
 
 ## Preparation
 
 
 ## CMDT Code
 
-
-## Contributed By
-@JodieM
