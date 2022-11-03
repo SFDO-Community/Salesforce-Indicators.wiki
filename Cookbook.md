@@ -20,23 +20,48 @@ _This section needs to be expanded upon_
 ## Examples
 _This needs to be fleshed out into its own section and incorporate the examples from the TDD Wiki__
 
-![](2020-06-09-18-53-03.png)
+![image](https://user-images.githubusercontent.com/2966583/199662598-5fc8d7d2-7f69-47de-89b8-052a7315162d.png)
 
-_Default view after adding component to the page_
+_Default view after adding component to the page (Except on Cases, as the Case object does not have a Name field by default)._
 
-![](2020-06-09-19-00-47.png)
+![image](https://user-images.githubusercontent.com/2966583/199662692-e6cf7471-de8d-4129-9888-9ea38e327060.png)
 
-_Suggested location and usage_
+_Suggested placement and usage_
 
-![](2020-06-09-19-01-44.png)
+![image](https://user-images.githubusercontent.com/2966583/199662739-961930e1-9abe-49f8-bad2-3d0f9569685a.png)
 
 _Hover Text shown_
 
-See the Wiki Page from [The Detail Department Wiki](https://tddprojects.atlassian.net/wiki/x/CYBTPQ) for more images and extensive examples for using this component. 
+### Icon Styles
+![image](https://user-images.githubusercontent.com/2966583/199662784-399cc868-9b8f-4c13-a378-0d9de78e3779.png)
+Large Round Icons
+
+![image](https://user-images.githubusercontent.com/2966583/199662803-715179e0-9dae-47e3-b6a3-844c6af0c342.png)
+Small Square Icons (no heading)
+
+![image](https://user-images.githubusercontent.com/2966583/199662853-e16bcd29-5e2b-4d42-b284-296f8e935eb1.png)
+Strip - Small Round Icons, no Heading, no Title, no Icon. 
+
+### Pushing the Limits
+
+![image](https://user-images.githubusercontent.com/2966583/199662971-e072dc12-ace3-4c83-a299-db372690a608.png)
+Long Strip
+
+![image](https://user-images.githubusercontent.com/2966583/199663004-764e81fa-cb97-4580-9376-bd6f652f8401.png)
+Lots of Icons
+
+![image](https://user-images.githubusercontent.com/2966583/199663025-9b4f5ef6-3422-4e20-8378-6e8e084d3a8f.png)
+But is this going too far?
+
+![image](https://user-images.githubusercontent.com/2966583/199663057-3cd44d12-9833-486a-bcba-087c48ad75cd.png)
+Funky icons to tell a story (this one might be hard to make to be as flexible as it needs to be). 
+Icons from https://icons8.com/
+
+![image](https://user-images.githubusercontent.com/2966583/199663142-91be06a0-0f23-4aa7-8918-baaeb5441caf.png)
+Serious business icons. Icons from https://icons8.com/
 
 
 ## Tips
-_This section can go into the Cookbook__
 
 * Create a new Boolean Formula Field - eg Is Active (Is_Active__c)
 ```ISPICKVAL(Status__c,"Active")```
@@ -47,3 +72,60 @@ _This section can go into the Cookbook__
 * You can traverse to parent field relationships by entering for example ```Account.IsActive__c``` on a Component on the Contact page.
 * The Images can come from the Salesforce Logos page at https://login.salesforce.com/logos/. Copy the Logo URL value. If using images, the SLDS icon must still be entered, but you can enter a default icon like custom:empty
 * To get icons in non-SLDS colours, use an external service like [DaButtonFactory](https://www.clickminded.com/button-generator/) or eg [IconS8 rounded square](https://img.icons8.com/ios-filled/50/cd0000/rounded-square.png) (replace the colour in the URL) to generate an icon with the text and download it. Add it to your Asset Library, make the image public, and grab the URL. You can use the images from the external service directly, but it may not be a good idea long term. But beware, it might look a bit crap mixing with the SLDS colours. You may also need to display an attribution somewhere on the page, depending on where the images come from.
+
+## Ideas
+* High Value Client / Donor
+
+* Is Active
+
+* Is Subscriber / Type of Subscriber
+
+* Industry
+
+* Is Government
+
+* Type of Account (Client / Supplier)
+
+* On Credit Hold!
+
+* Has Cases
+
+* High Rating
+
+* Is Local (eg in your State / Country, or the opposite)
+
+* High Value Opportunity
+
+* Opp near Close Date
+
+* Contract due for Renewal
+
+* SLA Level
+
+* Is My Opportunity / Lead / any record
+
+* Is Email Subscriber
+
+* Is Active Member
+
+* Is Lapsed Member
+
+* Is Membership Due
+
+* Is Event Attendee
+
+* Is Employee
+
+* Do Not Email
+
+* Do Not Contact
+
+* Funds in (eg Donor)
+
+* Funds out (eg Grant Recipient)
+
+* Contact missing key information
+
+* Should this Contact exist? (eg has no valid information)
+
+* Anything from [this blog post](https://dandonin.com/2017/07/06/customer-account-health-indicators/)
