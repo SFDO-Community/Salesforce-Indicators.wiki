@@ -1,4 +1,4 @@
-Deploy this component to your Salesforce org.
+Deploy this component to your Salesforce org. (If deploying to a scratch org, remember to select "Sandbox".)
 
 <a href="https://githubsfdeploy.herokuapp.com">
   <img alt="Deploy to Salesforce"
