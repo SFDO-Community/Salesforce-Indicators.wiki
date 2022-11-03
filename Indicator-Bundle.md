@@ -27,4 +27,3 @@
   * Different Indicators for ranges of Numeric Values
   * Different Indicators for different "contains" text - useful for Picklist fields
 * Handle Blanks, Zeros, Nulls
-* 
