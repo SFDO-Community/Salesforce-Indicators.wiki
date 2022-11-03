@@ -4,6 +4,8 @@ Bring some colour and visibility to the data on your Lightning Pages. Allow user
 
 The Main Component is the [[Indicator Bundle]] Component.
 
+* Have a look at the [Help Documents](Indicator Bundle) to get started with the Indicator Bundle Component
+* Have a look at the [Recipes](Recipies) for recipes to build indicators yourself
 
 
 
