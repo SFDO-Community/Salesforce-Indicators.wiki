@@ -1,0 +1,20 @@
+## Description
+> Use this bundle as a default bundle to appear on the Account Page to show users some key details about the Account
+
+## Fields
+
+| Fields | Value | Description |
+|-----------|-----------|--------------------------|
+|Label|`Account Default`|
+|Indicator Bundle Name|`Account_Default`
+|Active|`true`
+|sObject|`Account`
+|Card Icon|`standard:account`
+|Card Text|`Key Details about this Account`
+
+
+## Indicator Items
+1. [[Account: Account Type]]
+
+## Contributed By
+@JodieM
