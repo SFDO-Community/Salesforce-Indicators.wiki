@@ -26,7 +26,7 @@
   * **Field** - The field whose values this indicator references
   * **Active** - Leave this unchecked until the item is ready to be added to a bundle
   * **Description** - Write something useful here
-  * **Advanced Field** - To traverse ...
+  * **Advanced Field** - To use a field from a record higher in the parent-child relationship, directly enter the spanning fields (up to 5 level away). Example:  Contact.Account.Owner.FirstName
   * **Show when False or Blank** - Should this indicator display anything when the field is false or blank?
   * **Hover Text** - Text to display when the user hovers over the icon
   * **Inverse Hover Text** - The hover text when the indicator is false or blank
