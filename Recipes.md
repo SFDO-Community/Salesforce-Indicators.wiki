@@ -1,5 +1,5 @@
 # Account 
-* [[Account: Type]]
+* [[Account: Account Type]]
 
 # Contact
 
