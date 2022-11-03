@@ -5,7 +5,7 @@
 ## [[Indicator Bundle]]
 ## [[Indicator List]] This will be deprecated
 ## [[Coming Soon!]] 
-# [[Cookbook and Examples]]
+# [[Cookbook and Examples]](Cookbook)
 # [[FAQs]]
 # [[Contributions and Acknowledgments]]
 # [[How to Volunteer]]
