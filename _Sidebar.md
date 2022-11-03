@@ -1,3 +1,3 @@
 # This is the Sidebar
 
-[[Home]]
+# [[Home]]
