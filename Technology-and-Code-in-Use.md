@@ -1,5 +1,5 @@
 # How The Indicators Component is Created
-There is the [Lightning Card](https://developer.salesforce.com/docs/component-library/bundle/lightning-card/example) component and the [Avatar Component](https://developer.salesforce.com/docs/component-library/bundle/lightning-avatar/example). 
+The Basis of the Indicators Component is the [Lightning Card](https://developer.salesforce.com/docs/component-library/bundle/lightning-card/example) component and the [Avatar Component](https://developer.salesforce.com/docs/component-library/bundle/lightning-avatar/example). 
 
 
 ## Setup of Indicators List
