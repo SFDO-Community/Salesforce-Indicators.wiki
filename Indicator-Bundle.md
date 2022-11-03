@@ -19,6 +19,7 @@
   * **Descripton** - Be an angel and write something useful here, _especially_ if you have more than one bundle for the same Object
 
 * Indicator Item settings:
+
   * **Label** - 
   * **Indicator Item Name** - The API name
   * **sObject** - The object whose values this indicator references
@@ -26,7 +27,6 @@
   * **Active** - Leave this unchecked until the item is ready to be added to a bundle
   * **Description** - Write something useful here
   * **Advanced Field** - To traverse ...
-  
   * **Show when False or Blank** - Should this indicator display anything when the field is false or blank?
   * **Hover Text** - Text to display when the user hovers over the icon
   * **Inverse Hover Text** - The hover text when the indicator is false or blank
@@ -37,7 +37,6 @@
   * **Icon Value** - 
   * **Inverse Image** - 
   * **Image** - 
-
   * **Protected Component** - 
   * **Namespace Prefix** - 
 
