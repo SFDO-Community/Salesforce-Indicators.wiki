@@ -7,8 +7,13 @@
 |-----------|-----------|--------------------------|
 |Label|`Account Type`
 |Indicator Item Name|`Account_Type`
+|Active|`True`
 |sObject|`Account`
-|Field|`Type`
+|Field|`Type`|
+|Advanced Field
+|Description|`Shows Icons for Customer and Reseller`
+
+
 
 ## Extensions
 
