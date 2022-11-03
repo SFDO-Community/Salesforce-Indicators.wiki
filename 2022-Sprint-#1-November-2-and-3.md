@@ -1,7 +1,8 @@
 # Project Team & Accomplishments
 ## Documentation
-* Got the Documentation moved into this Wiki (partially)
+* Got the Documentation moved into this Wiki 
 * Set up all the tickets and repo to match the work that had been done since the past release
+* Got the CMDT based Indicator Bundle Component into this Repo
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
