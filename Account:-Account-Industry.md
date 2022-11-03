@@ -27,7 +27,7 @@
 |Contains Text|`Healthcare`
 |Description|`This Account is in Healthcare Sector`
 |Hover Text|`This Account is in Healthcare Sector`
-|Icon Value|`standard:partner_fund_request`
+|Icon Value|`custom:custom58`
 
 **Screenshots**
 
