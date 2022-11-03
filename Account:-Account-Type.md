@@ -29,10 +29,6 @@
 
 ## Links
 **In Bundles**
-* [Account Default Bundle](Account: Account Default)
+* [[Account: Account Default]]
 
-## Preparation
-
-
-## CMDT Code
 
