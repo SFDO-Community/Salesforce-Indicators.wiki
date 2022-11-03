@@ -4,8 +4,7 @@ We are going to follow the DLRS Cookbook methodology
 
 https://sfdo-community-sprints.github.io/DLRS-Documentation/Cookbook/
 
-[[Recipe Template]]
-[[Recipes]]
+[See the Indicators Recipes](Recipes)
 
 ## Rules
 _This section needs to be expanded upon_
