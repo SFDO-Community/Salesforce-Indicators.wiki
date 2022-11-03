@@ -8,7 +8,7 @@
 |Label|`Account Type`||
 |Indicator Item Name|`Account_Type`||
 |sObject|`Account`| |
-|Field|`Field`||
+|Field|`Type`|
 
 ## Extensions
 
