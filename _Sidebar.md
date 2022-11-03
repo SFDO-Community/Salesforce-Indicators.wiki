@@ -5,7 +5,7 @@
 ## [[Indicator Bundle]]
 ## [[Indicator Item]]
 ## [[Indicator List]] 
-This will be deprecated
+Indicator List will be deprecated eventually
 ## [[Coming Soon!]] 
 # [Cookbook and Examples](Cookbook)
 ## [[Recipes]]
