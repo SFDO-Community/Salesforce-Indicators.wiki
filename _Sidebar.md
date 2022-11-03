@@ -7,6 +7,7 @@
 ## [[Indicator List]] This will be deprecated
 ## [[Coming Soon!]] 
 # [Cookbook and Examples](Cookbook)
+## [[Indicator Recipes]]
 # [[Other Components]]
 # [[FAQs]]
 # [[Contributions and Acknowledgments]]
