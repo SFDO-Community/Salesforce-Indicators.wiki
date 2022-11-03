@@ -18,6 +18,10 @@
   * **Active** - Leave this unchecked until the bundle is ready to be shown in the components list when editing a page layout
   * **Descripton** - Be an angel and write something useful here, _especially_ if you have more than one bundle for the same Object
 
+* Indicator Bundle settings:
+  * **Label** - 
+
+
 # Features of the Indicator Bundle
 * Setup via CMDT so the Component setup can be deployed from Sandboxes along with your other Metadata
 * Bundles, Bundle Items, and Indicator Items
