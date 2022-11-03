@@ -27,6 +27,20 @@
   * **Description** - Write something useful here
   * **Hide Section - AdvancedAdvanced** - 
   * **Advanced Field** - 
+  
+  * **Show when False or Blank** - 
+  * **Hover Text** - 
+  * **Inverse Hover Text** - 
+  * **Static Text** - 
+  * **Inverse Static Text** - 
+  * **Empty Static Text Behavior** - 
+  * **Inverse Icon Value** - 
+  * **Icon Value** - 
+  * **Inverse Image** - 
+  * **Image** - 
+
+  * **Protected Component** - 
+  * **Namespace Prefix** - 
 
 
 # Features of the Indicator Bundle
