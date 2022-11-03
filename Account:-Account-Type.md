@@ -5,10 +5,10 @@
 
 | Fields | Value | Description |
 |-----------|-----------|--------------------------|
-|Label|`Account Type`||
-|Indicator Item Name|`Account_Type`||
-|sObject|`Account`| |
-|Field|`Type`|
+|Label|`Account Type`
+|Indicator Item Name|`Account_Type`
+|sObject|`Account`
+|Field|`Type`
 
 ## Extensions
 
