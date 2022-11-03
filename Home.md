@@ -23,11 +23,7 @@ If you need to uninstall, you need to remove the component and code manually. We
 
 
 
-# Future Component Ideas
-_This section to go into the About page_
-See [Issues Register](https://github.com/JodieM/Indicators/issues)
 
-Your ideas and your help is needed. This is my very first component so it may be a bit rough around the edges, and I welcome pull requests for suggestions on how to fix or improve it. But be kind, please. 
 
 # Acknowledgements
 
