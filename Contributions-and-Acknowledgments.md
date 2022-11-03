@@ -44,5 +44,7 @@ And excellent blog posts or Stack Exchange articles from:
 
 Here is the question on the [Salesforce Stack Exchange](https://salesforce.stackexchange.com/questions/307055/simplest-way-to-display-values-from-field-names-listed-in-design-attributes) to get to the bottom of one of the hardest parts of the Indicators List Component code.
 
+See the home page for the current project team and accomplishments. 
+
 ## Attribution
 * Icon for the Component inside the Lightning Page made by itim2101 from www.flaticon.com
