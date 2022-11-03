@@ -3,6 +3,7 @@
 # [[Installing Salesforce Indicators]]
 # [[The Components]]
 ## [[Indicator Bundle]]
+## [[Indicator Item]]
 ## [[Indicator List]] This will be deprecated
 ## [[Coming Soon!]] 
 # [Cookbook and Examples](Cookbook)
