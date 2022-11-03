@@ -2,7 +2,7 @@
 # [[Why Salesforce Indicators]]
 # [[Installing Salesforce Indicators]]
 # [[The Components]]
-## [[Indicator Bundle LWC Component]]
+## [[Indicator Bundle]]
 ## [[Indicator List]] This will be deprecated
 ## [[Coming Soon!]] 
 # [Cookbook and Examples](Cookbook)
