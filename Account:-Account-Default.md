@@ -14,4 +14,4 @@
 
 
 ## Indicator Items
-1. [[Account: Account Type Simple]]
+1. [[Account: Account Type]]
