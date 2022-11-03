@@ -9,7 +9,7 @@
 # [[Other Components]]
 # [[FAQs]]
 # [[Contributions and Acknowledgments]]
-# [[How to Volunteer]]
 # [[SFDO Sprints]]
+## [[How to Volunteer]]
 ## [[2022 Sprint #1 November 2 and 3]]
 
