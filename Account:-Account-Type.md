@@ -9,10 +9,8 @@
 |Indicator Item Name|`Account_Type`
 |Active|`True`
 |sObject|`Account`
-|Field|`Type`|
-|Advanced Field
+|Field|`Account Type`|
 |Description|`Shows Icons for Customer and Reseller`
-
 
 
 ## Extensions
