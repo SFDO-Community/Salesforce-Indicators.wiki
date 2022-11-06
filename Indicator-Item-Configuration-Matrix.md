@@ -35,7 +35,7 @@
 |`standard:groups`|`Use Field Value`|`Treat Zeros as Blanks`||`0`|No Icon|
 |`standard:groups`|`Use Field Value`|_any_||`1`|Group Icon with `1`|Note Only first 3 numbers will be shown, so 1000 will show as 100. Not recommended|
 |`standard:groups`|_any_|`Treat Zeros as Blanks`|`EMP`|`0`|No Icon|
-|`standard:groups`|_any_|`Treat Zeros as Numbers`|`EMP`|`0`|Group Icon color with `EMP`|Only showing Group Icon or Field Value|
+|`standard:groups`|_any_|`Treat Zeros as Numbers`|`EMP`|`0`|Group Icon color with `EMP`|Only showing Group Icon or Field Value. Issue #92|
 |`standard:groups`|_any_|_any_|`EMP`|`1`|Group Icon color with `EMP`||
 
 Images will be tested once Issue #91 is resolved
