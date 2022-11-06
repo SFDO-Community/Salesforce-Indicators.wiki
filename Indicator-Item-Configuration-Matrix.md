@@ -27,33 +27,22 @@
 ## Simple Setup
 |Icon or Image|Empty Static Text Behavior|Zero Value Handling|Static Text|Field Value|Display Result|Status|
 |---------|-----|------|-------|------|-----|-----|
-|`standard:group`|`Use Field Value`|_any_||`1`|Group Icon color with `1`|
-|`standard:group`|`Use Field Value`|`Treat Zeros as Numbers`||`0`|Group Icon color with `0`|
-|`standard:group`|`Use Icon Only`|_any_||`1`|Group Icon|
-|`standard:group`|`Use Icon Only`|`Treat Zeros as Numbers`||`0`|Group Icon|
-|`standard:group`|_any_|`Treat Zeros as Blanks`|`EMP`|`0`|No Icon|
-|`standard:group`|_any_|`Treat Zeros as Numbers`|`EMP`|`0`|Group Icon color with `EMP`|Only showing Group Icon|
-|`standard:group`|_any_|_any_|`EMP`|`1`|Group Icon color with `EMP`||
-|`standard:group`|_any_|_any_|`ABC`|`Text`|Account Icon color with `ABC`|
-|`standard:group`|`Use Icon Only`|_any_||`Text`|Account Icon|
-|`standard:group`|_any_|_any_|_any_|[Blank]|No Icon|
-|`standard:group`|_any_|_any_|`ABC`|`Text`|Account Icon color with `ABC`|
-|`standard:group`|`Use Icon Only`|_any_||`Text`|Account Icon|
-|`standard:group`|_any_|_any_|_any_|[Blank]|No Icon|
-|`/img/samples/color_yellow.gif`|`Use Icon Only`|||`Text`|Yellow Square|Issue #91|
-|`/img/samples/color_yellow.gif`|_any_||`ABC`|`Text`|Ghost Text|Not Recommended|
-|`/img/samples/color_yellow.gif`|`Use Field Value`|||`Text`|Ghost Text|Not Recommended|
-|`/img/samples/color_yellow.gif`|_any_|_any_|_any_|[Blank]|No Icon|
+|`standard:groups`|`Use Field Value`|_any_||`1`|Group Icon color with `1`|
+|`standard:groups`|`Use Field Value`|`Treat Zeros as Numbers`||`0`|Group Icon color with `0`|
+|`standard:groups`|`Use Icon Only`|_any_||`1`|Group Icon|
+|`standard:groups`|`Use Icon Only`|`Treat Zeros as Numbers`||`0`|Group Icon|
+|`standard:groups`|`Use Field Value`|`Treat Zeros as Numbers`||`0`|Group Icon with `0`|
+|`standard:groups`|`Use Field Value`|`Treat Zeros as Blanks`||`0`|No Icon|
+|`standard:groups`|`Use Field Value`|_any_||`1`|Group Icon with `1`|Note Only first 3 numbers will be shown, so 1000 will show as 100. Not recommended|
+|`standard:groups`|_any_|`Treat Zeros as Blanks`|`EMP`|`0`|No Icon|
+|`standard:groups`|_any_|`Treat Zeros as Numbers`|`EMP`|`0`|Group Icon color with `EMP`|Only showing Group Icon|
+|`standard:groups`|_any_|_any_|`EMP`|`1`|Group Icon color with `EMP`||
+
+Images will be tested once Issue #91 is resolved
 
 ## Inverse Setup
 `Show when False or Blank` is `true`
 |Inverse Icon Value or Image|Empty Static Text Behavior|Zero Value Handling|Inverse Static Text|Field Value|Display Result|Status|
 |---------|-----|------|------|-----|-----|-----|
-|`standard:group`|`Use Field Value`|_any_||`Text`|Account Icon color with `TEX`|
-|`standard:group`|_any_|_any_|`ABC`|`Text`|Account Icon color with `ABC`|
-|`standard:group`|`Use Icon Only`|_any_||`Text`|Account Icon|
-|`standard:group`|_any_|_any_||[Blank]|No Icon|
-|`/img/samples/color_red.gif`|`Use Icon Only`|_any_||`Text`|Red Square|Issue #91|
-|`/img/samples/color_red.gif`|_any_|_any_|`ABC`|`Text`|Ghost Text|Not Recommended|
-|`/img/samples/color_red.gif`|`Use Field Value`|_any_||`Text`|Ghost Text|Not Recommended|
-|`/img/samples/color_red.gif`|_any_|_any_||[Blank]|No Icon|
+
+Will be tested once Issue #90 is resolved
