@@ -35,6 +35,9 @@
 |Inverse Image||The URL to the image of the Indicator when being used instead of Field, Text, or Icon for false or blank values
 |Zero Value Handling||How to treat Zeros (as blank or number)|Use in conjunction with Show when False or Blank
 
+## Configuration Matrix
+* See [[Indicator Item Configuration Matrix]] for how each field contributes to the end result. This is for advanced troubleshooting. Try using an example from a Recipe for simple settings. 
+
 ## Tips
 
 * See the Examples and Recipes in this wiki for ideas on how to use these settings
