@@ -42,3 +42,7 @@
 * For Icons you could choose an icon from [Icons8](https://icons8.com) and link directly to it, or download the Icon from there and upload it as a File or Document or Static Resource in your org. 
 * Go to https://login.salesforce.com/logos for more icons and logos that you can use - enter Logo URL in the Image field 
 * When using [Extensions](Extensions) the Configuration section can be left blank
+
+## Next Steps
+* Add Optional [Extensions](Extensions)
+* Add the Indicator to a Bundle using [[Indicator Bundle Items]]
