@@ -1,11 +1,19 @@
 # Getting Started with the Indicator Item
 
 * Edit the Settings in CMDT:
-  * Navigate to Salesforce **Setup** --> **Custom Metadata Types**
+  * Navigate to Salesforce **Setup** > **Custom Metadata Types**
   * Scroll to **Indicator Bundles** or **Indicator Items**, and click **Manage Records**
   * Click **Edit** next to the Bundle or Item you want
 
-* Indicator Item settings:
+* Or alternatively:
+  * Navigate to the **Indicator Settings** Tab
+  * Click the link on the Indicator you want to edit. 
+  * Click the link on the Indicator Object to go to the list of Indicators and add new Custom Metadata records. 
+
+## Prerequisites
+* Have an [Indicator Bundle](Indicator-Bundle) already set up.
+
+## Indicator Item settings
 
   * **Label** - Give it a descriptive name
   * **Indicator Item Name** - The API name
