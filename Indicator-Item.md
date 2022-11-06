@@ -37,4 +37,8 @@
 
 ## Tips
 
-
+* See the Examples and Recipes in this wiki for ideas on how to use these settings
+* Zero Value Handling with the setting of `Treat Zeros as Blanks` works great for DLRS or NPSP Rollup fields where the field value will always be 0 or more. eg Count of Open Opportunities for an Account used in an Indicator to show that the Account has Open Opportunities. 
+* For Icons you could choose an icon from [Icons8](https://icons8.com) and link directly to it, or download the Icon from there and upload it as a File or Document or Static Resource in your org. 
+* Go to https://login.salesforce.com/logos for more icons and logos that you can use - enter Logo URL in the Image field 
+* When using [Extensions](Extensions) the Configuration section can be left blank
