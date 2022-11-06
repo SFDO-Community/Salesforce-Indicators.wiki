@@ -6,6 +6,6 @@
 |`standard:account`||`Use Icon Only`||`Text`|Account Icon|
 |`standard:account`||||[Blank]|No Icon|
 ||`/img/samples/color_red.gif`|`Use Icon Only`||`Text`|Red Square|Issue #91|
-||`/img/samples/color_red.gif`|`Use Icon Only`|`ABC`|`Text`|Ghost Text|Not Recommended|
+||`/img/samples/color_red.gif`|_any_|`ABC`|`Text`|Ghost Text|Not Recommended|
 ||`/img/samples/color_red.gif`|`Use Field Value`||`Text`|Ghost Text|Not Recommended|
 ||`/img/samples/color_red.gif`|||[Blank]|No Icon|
