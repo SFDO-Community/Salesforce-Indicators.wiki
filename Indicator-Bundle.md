@@ -31,13 +31,4 @@ Design Tips:
 * If in doubt, just use the standard icon matching that record (eg `standard:account`)
 * Don't use too many colors or icon styles. Try to stick with the [SLDS color pallette](https://www.lightningdesignsystem.com/design-tokens/) 
 
-# Features of Indicators
 
-* Setup via CMDT so the Component setup can be deployed from Sandboxes along with your other Metadata
-* Bundles, Bundle Items, and Indicator Items
-  * Bundle Items is a junction object that allows you to reuse Indicator Items in one or more Bundles
-  * Activate or Deactivate Bundles, or Indicator Items so they can be set up and activated when you are ready. 
-* Extensions
-  * Different Indicators for ranges of Numeric Values
-  * Different Indicators for different "contains" text - useful for Picklist fields
-* Handle Blanks, Zeros, Nulls
