@@ -18,14 +18,14 @@
 ## Create the Indicator Bundle
 |Field|Example Value|Description|Tip|
 |---------|----------|-------------------|--------------------------|
-|Label|||Include the Object Name in the Label
-|Indicator Bundle Name||The API name|Make the API Name the same as the Label, but include underscores instead of spaces
-|Card Title||Shows at top of card|
+|Label|`Account Bundle`||Include the Object Name in the Label
+|Indicator Bundle Name|`Account_Bundle`|The API name|Make the API Name the same as the Label, but include underscores instead of spaces
+|Card Title|`Account Inddicators`|Shows at top of card|
 |sObject|`Account`|Choose the Object that this Bundle will be for|
 |Card Icon|`standard:account`|The Icon name from [SLDS Icons](https://www.lightningdesignsystem.com/icons/)|Use default icons such as `standard:account`, `standard:opportunity`
-|Card Text||The text to display below the Card Title
-|Active|||Leave this unchecked until the bundle is ready to be shown in the components list when editing a page layout
-|Description|||Be an angel and write something useful here, _especially_ if you have more than one bundle for the same Object. Your future self will thank you
+|Card Text|`Key Indicators for Account`|The text to display below the Card Title
+|Active|`true`||Leave this unchecked until the bundle is ready to be shown in the components list when editing a page layout
+|Description|`Shown on the Account page for standard Business Accounts`||Be an angel and write something useful here, _especially_ if you have more than one bundle for the same Object. Your future self will thank you
 
 Design Tips:
 
