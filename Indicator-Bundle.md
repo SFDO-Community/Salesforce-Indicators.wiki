@@ -27,10 +27,12 @@
 |Active|`true`||Leave this unchecked until the bundle is ready to be shown in the components list when editing a page layout
 |Description|`Shown on the Account page for standard Business Accounts`||Be an angel and write something useful here, _especially_ if you have more than one bundle for the same Object. Your future self will thank you
 
-Design Tips:
+## Design Tips:
 
 * Titles and Icons are not required on Bundles, but they look best when the Large Icons are shown. a Bundle of small Icons used in a strip (see Examples) can look good with no Title and Icon. 
 * If in doubt, just use the standard icon matching that record (eg `standard:account`)
 * Don't use too many colors or icon styles. Try to stick with the [SLDS color pallette](https://www.lightningdesignsystem.com/design-tokens/) 
 
+## Next Steps
 
+* Set up the [[Indicator Items]]
