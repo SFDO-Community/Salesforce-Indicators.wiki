@@ -1,4 +1,4 @@
-# Indicator Item
+# Setting up the Indicator Item
 
 * Edit the Settings in CMDT:
   * Navigate to Salesforce **Setup** > **Custom Metadata Types**
