@@ -1,6 +1,6 @@
 **Description**
 
-> Show different icons depending on the Type of Account
+> Show different icons depending on the Type of Account. Set up the Extensions for only the Types you want to have Icons for. Other Types will display no Icon. Eg this example is for a Org who wants to be sure they know if the Account is a Partner or a Customer. 
 
 **Fields**
 
