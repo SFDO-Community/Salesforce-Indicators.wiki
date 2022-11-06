@@ -35,4 +35,4 @@
 
 ## Next Steps
 
-* Set up the [Indicator Items](Indicator Item)
+* Set up the [Indicator Items](Indicator-Item)
