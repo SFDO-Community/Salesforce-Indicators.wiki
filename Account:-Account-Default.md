@@ -12,7 +12,7 @@
 |Card Title|`Account Default`
 |Card Icon|`standard:account`
 |Card Text|`Key Details about this Account`
-|Description__c|`A Bundle to show as default on an Account to show Key Indicators`
+|Description|`A Bundle to show as default on an Account to show Key Indicators`
 
 ## Code
 ```sfdx force:cmdt:record:create --typename Indicator_Bundle__mdt --recordname Account_Default --label "Account Default" sObject__c=Account   Active__c=TRUE Card_Title__c="Account Default" Card_Icon__c=standard:account Card_Text__c="Key Details about this Account" Description__c="A Bundle to show as default on an Account to show Key Indicators"```
