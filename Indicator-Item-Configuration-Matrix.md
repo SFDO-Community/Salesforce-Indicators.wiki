@@ -28,7 +28,12 @@
 |Icon or Image|Empty Static Text Behavior|Zero Value Handling|Static Text|Field Value|Display Result|Status|
 |---------|-----|------|-------|------|-----|-----|
 |`standard:group`|`Use Field Value`|_any_||`1`|Group Icon color with `1`|
-|`standard:group`|`Use Field Value`|_any_||`0`|Account Icon color with `0`|Zero Value Handling only works with Number, Pct, Currency fields|
+|`standard:group`|`Use Field Value`|`Treat Zeros as Numbers`||`0`|Group Icon color with `0`|
+|`standard:group`|`Use Icon Only`|_any_||`1`|Group Icon|
+|`standard:group`|`Use Icon Only`|`Treat Zeros as Numbers`||`0`|Group Icon|
+|`standard:group`|_any_|`Treat Zeros as Blanks`|`EMP`|`0`|No Icon|
+|`standard:group`|_any_|`Treat Zeros as Numbers`|`EMP`|`0`|Group Icon color with `EMP`|Only showing Group Icon|
+|`standard:group`|_any_|_any_|`EMP`|`1`|Group Icon color with `EMP`||
 |`standard:group`|_any_|_any_|`ABC`|`Text`|Account Icon color with `ABC`|
 |`standard:group`|`Use Icon Only`|_any_||`Text`|Account Icon|
 |`standard:group`|_any_|_any_|_any_|[Blank]|No Icon|
