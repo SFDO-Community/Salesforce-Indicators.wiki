@@ -15,15 +15,17 @@
   * Click the link on the Bundle or Indicator you want to edit. 
   * Click the link on the Object Name to go to the list of Objects and add new Custom Metadata records. 
 
-* Indicator Bundle settings:
-  * **Label** - Tip: _Include the Object Name_
-  * **Indicator Bundle Name** - The API name. Tip: _Make the API Name the same as the Label, but include underscores instead of spaces_
-  * **Card Title** - Shows at top of card. 
-  * **sObject** - Choose the Object that this Bundle will be for
-  * **Card Icon** - The Icon name from [SLDS Icons](https://www.lightningdesignsystem.com/icons/). Tip: _Use default icons such as `standard:account`, `standard:opportunity`_
-  * **Card Text** - The text to display below the Card Title
-  * **Active** - Leave this unchecked until the bundle is ready to be shown in the components list when editing a page layout
-  * **Description** - Be an angel and write something useful here, _especially_ if you have more than one bundle for the same Object. Your future self will thank you. 
+## Create the Indicator Bundle
+|Field|Example Value|Description|Tip|
+|---------|----------|-------------------|--------------------------|
+|Label|||Include the Object Name in the Label
+|Indicator Bundle Name||The API name|Make the API Name the same as the Label, but include underscores instead of spaces
+|Card Title||Shows at top of card|
+|sObject|`Account`|Choose the Object that this Bundle will be for|
+|Card Icon|`standard:account`|The Icon name from [SLDS Icons](https://www.lightningdesignsystem.com/icons/)|Use default icons such as `standard:account`, `standard:opportunity`
+|Card Text||The text to display below the Card Title
+|Active||Leave this unchecked until the bundle is ready to be shown in the components list when editing a page layout
+|Description|||Be an angel and write something useful here, _especially_ if you have more than one bundle for the same Object. Your future self will thank you
 
 Design Tips:
 
