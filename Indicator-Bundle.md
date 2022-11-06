@@ -8,7 +8,7 @@
 * Edit the Settings in CMDT:
   * Navigate to Salesforce **Setup** > **Custom Metadata Types**
   * Scroll to **Indicator Bundles** or **Indicator Items** and click **Manage Records**
-  * Click **Edit **next to the Bundle or Item you want
+  * Click **Edit** next to the Bundle or Item you want
 
 * Or alternatively:
   * Navigate to the **Indicator Settings** Tab
