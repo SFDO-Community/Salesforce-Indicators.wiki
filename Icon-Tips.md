@@ -1,0 +1,36 @@
+Standard Icons are from the [SLDS Icons](https://www.lightningdesignsystem.com/icons) gallery and they are entered using the icon name. SLDS Icons can show the Icon with the image, or show some static text on top of the Icon. 
+
+Just about any other icon can be used by using the Image Option
+
+## Icons via URL
+
+* Salesforce Icons and Logos https://login.salesforce.com/logos or https://login.salesforce.com/icons for more icons and logos that you can use - enter Logo URL in the Image field 
+* There are a number of built-in icons, and the classic Sample Icons for Flag Green, Flag Red etc. See [this website](https://www.vermanshul.com/2017/10/quick-tips-salesforce-default-images.html) for a list of them all, but many are ugly Classic style icons
+* Grab the URL of the Logo from your company's website and use that
+
+## Icon Sites
+
+There are many third party icon sites. You can usually download these icons as PNGs or SVGs. Most of these icons, if they are allowed to be used for commercial use require Attribution, so be sure to follow their attribution guidelines, or pay for the icons you want to use. 
+
+* [Icons8](https://icons8.com)
+* [Flat Icon](https://www.flaticon.com/)
+* [Icon Scout](https://iconscout.com/)
+* [The Noun Project](https://thenounproject.com/)
+* [Font Awesome](https://fontawesome.com/) (use SVG Downloads only). 
+
+### Using the Icons8 CDN
+
+When viewing an Icon in Icons8, you can click Download, and choose the Link (CDN) option. Choose 96x96 for a Large Indicators Bundle. In the "Paste this fragment into your HTML" box, just copy the URL and past that into the Image field. _Remember to add the Attribution somewhere on the page - eg a Rich Text box_
+
+This option is good because you can color the icons to the color you want. 
+
+### SVG Downloads
+
+To use and SVG file, download the SVG from the Icon site, then create a **Static Resource** In Salesforce Setup, upload the SVG file and name it YourIconSVG or similar. Then click View File and grab the URL after /resource/ eg `/resource/1668327958000/MyIconSVG` and paste that into the image field. 
+
+_Remember to deploy the Static Resources when deploying the CMDT from Sandbox to Prod__
+
+
+### PNG Downloads
+
+You can use PNG Downloads similar to SVG, or use Documents (switch to Classic first), and upload the images into a new folder named Icons (or similar). 
