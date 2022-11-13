@@ -7,6 +7,7 @@ Just about any other icon can be used by using the Image Option
 * Salesforce Icons and Logos https://login.salesforce.com/logos or https://login.salesforce.com/icons for more icons and logos that you can use - enter Logo URL in the Image field 
 * There are a number of built-in icons, and the classic Sample Icons for Flag Green, Flag Red etc. See [this website](https://www.vermanshul.com/2017/10/quick-tips-salesforce-default-images.html) for a list of them all, but many are ugly Classic style icons
 * Grab the URL of the Logo from your company's website and use that
+* [Da Button Factory](https://www.clickminded.com/button-generator/)
 
 ## Icon Sites
 
@@ -33,4 +34,8 @@ _Remember to deploy the Static Resources when deploying the CMDT from Sandbox to
 
 ### PNG Downloads
 
-You can use PNG Downloads similar to SVG, or use Documents (switch to Classic first), and upload the images into a new folder named Icons (or similar). 
+You can use PNG Downloads similar to SVG, or use Documents (switch to Classic first), and upload the images into a new folder named Icons (or similar).
+
+## Warning! 
+
+**Warning! Using icons from external sites, even Salesforce may break or cause slowness in your Salesforce. Use with caution!** 
