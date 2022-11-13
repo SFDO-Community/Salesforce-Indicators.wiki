@@ -28,7 +28,7 @@ This option is good because you can color the icons to the color you want.
 
 To use and SVG file, download the SVG from the Icon site, then create a **Static Resource** In Salesforce Setup, upload the SVG file and name it YourIconSVG or similar. Then click View File and grab the URL after /resource/ eg `/resource/1668327958000/MyIconSVG` and paste that into the image field. 
 
-_Remember to deploy the Static Resources when deploying the CMDT from Sandbox to Prod__
+_Remember to deploy the Static Resources when deploying the CMDT from Sandbox to Prod_
 
 
 ### PNG Downloads
