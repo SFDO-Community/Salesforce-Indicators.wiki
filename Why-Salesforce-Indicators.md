@@ -1,4 +1,4 @@
-https://user-images.githubusercontent.com/2966583/199662692-e6cf7471-de8d-4129-9888-9ea38e327060.png
+![A sample Indicator on a Record Page](https://user-images.githubusercontent.com/2966583/199662692-e6cf7471-de8d-4129-9888-9ea38e327060.png)
 
 # Features of Indicators
 
