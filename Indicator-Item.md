@@ -47,9 +47,9 @@
 * When using [Extensions](Extensions) the Configuration section can be left blank
 
 ## Design Tips
-* Don't use Icons that are in use in your Salesforce org elsewhere. Eg if you have Field Service installed, then don't use the standard:service_crew or standard:service_crew_member on Contact, as that will be confusing. 
-* Don't be too literal - just pick an icon that looks good, or use a few characters instead of the Icon. Your users will get used to which icons mean what, and they have the hover text to help them know what the icon means. 
-* Don't get too colorful - you can really make a mess. But use specific brand icons or colors for different brands in your company for example. 
+* Don't use Icons that are in use in your Salesforce org elsewhere. Eg if you have Field Service installed, then don't use the standard:service_crew or standard:service_crew_member on Contact, as that will be confusing
+* Don't be too literal - just pick an icon that looks good, or use a few characters instead of the Icon. Your users will get used to which icons mean what, and they have the hover text to help them know what the icon means
+* Don't get too colorful - you can really make a mess. But use specific brand icons or colors for different brands in your company for example
 
 ## Known Issues
 * SLDS Action Icons eg `action:check` do not render in the Indicator Component correctly. Action Icons are not designed for usage in Salesforce Avatar which is what the Indicators are based on. 
