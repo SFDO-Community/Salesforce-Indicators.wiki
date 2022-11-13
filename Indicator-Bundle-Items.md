@@ -1,5 +1,7 @@
 # Setting up the Indicator Bundle Items
 
+The Indicator Bundle Items link an  [Indicator Item](Indicator-Item) to an [Indicator Bundle](Indicator-Bundle). This allows you to set up different bundles that will display at different times or for different sets of users, but re-use the same Indicators on multiple Bundles. 
+
 * Edit the Settings in CMDT:
   * Navigate to Salesforce **Setup** > **Custom Metadata Types**
   * Scroll to **Indicator Bundle Items** and click **Manage Records**
