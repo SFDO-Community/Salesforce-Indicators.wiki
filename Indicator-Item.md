@@ -46,6 +46,9 @@
 * Go to https://login.salesforce.com/logos for more icons and logos that you can use - enter Logo URL in the Image field 
 * When using [Extensions](Extensions) the Configuration section can be left blank
 
+## Known Issues
+* SLDS Action Icons eg `action:check` do not render in the Indicator Component correctly. Action Icons are not designed for usage in Salesforce Avatar which is what the Indicators are based on. 
+
 ## Next Steps
 * Add Optional [Extensions](Extensions)
 * Add the Indicator to a Bundle using [[Indicator Bundle Items]]
