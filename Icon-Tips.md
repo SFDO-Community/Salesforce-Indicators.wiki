@@ -38,4 +38,5 @@ You can use PNG Downloads similar to SVG, or use Documents (switch to Classic fi
 
 ## Warning! 
 
-**Warning! Using icons from external sites, even Salesforce may break or cause slowness in your Salesforce. Use with caution!** 
+**Warning! Using icons directly linked from external sites, even Salesforce may break or cause slowness in your Salesforce. Use with caution!** 
+If in doubt download the icon as an SVG and create it as a Static Resource.
