@@ -24,7 +24,7 @@
 |sObject|`Account`|Choose the Object that this Bundle will be for|
 |Card Icon|`standard:account`|The Icon name from [SLDS Icons](https://www.lightningdesignsystem.com/icons/)|Use default icons such as `standard:account`, `standard:opportunity`
 |Card Text|`Key Indicators for Account`|The text to display below the Card Title
-|Active|`true`||Leave this unchecked until the bundle is ready to be shown in the components list when editing a page layout
+|Active|`true`||Uncheck Active if you need to quickly remove the Bundle from being visible on the page
 |Description|`Shown on the Account page for standard Business Accounts`||Be an angel and write something useful here, _especially_ if you have more than one bundle for the same Object. Your future self will thank you
 
 ## Setup Tips
