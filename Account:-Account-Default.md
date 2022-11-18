@@ -5,6 +5,8 @@
 
 | Fields | Value | Description |
 |-----------|-----------|--------------------------|
+|Label|`Account Default`|
+|Indicator Bundle Name|`Account_Default`
 |Active|`true`
 |sObject|`Account`
 |Card Title|`Account Default`
