@@ -3,8 +3,8 @@
 
 **Fields**
 
-| Fields | Value | Description |
-|-----------|-----------|--------------------------|
+| Fields | Value | 
+|-----------|-----------|
 |Label|`Account Default`|
 |Indicator Bundle Name|`Account_Default`
 |Active|`true`
