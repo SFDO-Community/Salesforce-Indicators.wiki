@@ -4,8 +4,8 @@
 
 **Fields**
 
-| Fields | Value | Description |
-|-----------|-----------|--------------------------|
+| Fields | Value | 
+|-----------|-----------|
 |sObject|`Account`
 |Field|`Account Type`|
 |Description|`Shows Icons for Customer and Partner`
@@ -13,16 +13,16 @@
 
 **Extensions**
 
-| Fields | Value | Description |
-|-----------|-----------|--------------------------|
+| Fields | Value |
+|-----------|-----------|
 |Priority|`1`
 |Contains Text|`Customer`
 |Description|`The Account Type is Customer`
 |Hover Text|`This is a Customer`
 |Icon Value|`standard:buyer_account`
 
-| Fields | Value | Description |
-|-----------|-----------|--------------------------|
+| Fields | Value | 
+|-----------|-----------|
 |Priority|`2`
 |Contains Text|`Partner`
 |Description|`The Account Type is Partner`
