@@ -1,6 +1,6 @@
 Deploy this component to your Salesforce org. 
 
-<a href="https://githubsfdeploy.herokuapp.com">
+<a href="https://githubsfdeploy.herokuapp.com?owner=SFDO-Community-Sprints&repo=Salesforce-Indicators">
   <img alt="Deploy to Salesforce"
        src="https://raw.githubusercontent.com/afawcett/githubsfdeploy/master/deploy.png">
 </a>
