@@ -1,4 +1,5 @@
 **Description**
+
 > Use this bundle as a default bundle to appear on the Account Page to show users some key details about the Account
 
 **Fields**
