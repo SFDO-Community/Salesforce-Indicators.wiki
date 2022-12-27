@@ -1,9 +1,9 @@
-![A sample Indicator on a Record Page](https://user-images.githubusercontent.com/2966583/199662692-e6cf7471-de8d-4129-9888-9ea38e327060.png)
+![Sample Indicator Components on a Lead Record Page](https://user-images.githubusercontent.com/2966583/209654074-f3634d37-5820-4194-929c-6b30fc396f8f.png)
+
 
 # Why
 
 When looking at a new Org, the first thing we need to do is find our way around. If page layouts are not set right, or linked records are not shown, or key dashboards and reports are not there, we create them. We need to get this Org to speak to us and tell us what it's all about. 
-
 
 
 # Features of Indicators
