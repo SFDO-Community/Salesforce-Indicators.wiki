@@ -39,4 +39,5 @@
 
 ## Next Steps
 
+* Watch the [Setup Video](https://www.youtube.com/watch?v=f76BGw0H2kg) for way more details on how to setup the Indicators Component.
 * Set up the [Indicator Items](Indicator-Item)
