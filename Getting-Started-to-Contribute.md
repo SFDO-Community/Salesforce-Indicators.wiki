@@ -14,6 +14,7 @@ If you are coming to a sprint, we don't want you to get discouraged because one 
 3. [Install Salesforce Indicators](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Installing-Salesforce-Indicators) in your Trailhead Playground or Scratch Org - use the Deploy to Salesforce button. See [Video](https://www.loom.com/share/ba66ab3469064e8a9bdf020d545605f9) showing this step.
 4. Go to a Lead record, modify the Lightning Page, and see that the Indicators Component is on the Page.
 5. Try to modify an Indicator (see the [Setup Video](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Indicator-Bundle)) 
+  1. Assign the Indicators Permission Set to your user - this will show the Indicators Setup Tab
 6. At one stage during the Sprint we may ask you to download your Custom Metadata, the easiest way is to install [Salesforce Inspector](https://chrome.google.com/webstore/detail/salesforce-inspector/aodjmnfhjibkcdimpodiifdjnnncaafh) Chrome Extension
 7. Ensure you are able to log into the [Github Repo](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators) and can edit the Wiki and / or add an Issue (Ask one of the team to be added the Repo first). 
 8. Let the team know in the Slack Channel what you would like to work on
@@ -38,6 +39,7 @@ If you are coming to a sprint, we don't want you to get discouraged because one 
     1. [Trailhead: Install Nonprofit Success Pack (NPSP) into a Trailhead Playground](https://trailhead.salesforce.com/content/learn/projects/install-nonprofit-success-pack-into-a-trailhead-playground)
 8. Deploy the repo into your Scratch Org
 9. Go to a Lead record, modify the Lightning Page, and see that the Indicators Component is on the Page.
+    1. Assign the Indicators Permission Set to your user - this will show the Indicators Setup Tab for your user
 10. Try to modify an Indicator (see the [Setup Video](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Indicator-Bundle)) 
 11. Grab an issue from the Issues list and assign it to yourself. 
 12. Have Fun!
