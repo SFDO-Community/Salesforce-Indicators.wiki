@@ -9,7 +9,10 @@
         * Experience with documentation/resource design
         * Organizational skills
         * Experience with or willingness to learn Markdown / GitHub pages
-        * Example Project - [Competitors Documentation](https://www.loom.com/share/78d3bd4dc49446e391b66f25d3275e8f) 
+    * Projects - 
+        * [Competitors Documentation](https://www.loom.com/share/78d3bd4dc49446e391b66f25d3275e8f) 
+        * Installing and getting set up with Indicators
+        * A better overview video
 
 1. Improve and expand existing sample Indicators recipe collection with sample data
 
@@ -23,6 +26,10 @@
         * Industry experience for use cases
         * Experience with or willingness to learn the Indicators App
         * Experience with or willingness to learn Markdown / GitHub pages
+    * Next Steps
+        * See the existing recipes https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Recipes. We will just get you to write the shell of the page, the description, any notes, and some screen shots. We will then get you to download your metadata (it's easy) and then we will build the tables for you. It's more important that we get your ideas for how to use Indicators. 
+        * Have a look at the DLRS Cookbook for inspiration https://sfdo-community-sprints.github.io/DLRS-Documentation/Cookbook/
+
 
 1. Further develop CumulusCI configurations
 
