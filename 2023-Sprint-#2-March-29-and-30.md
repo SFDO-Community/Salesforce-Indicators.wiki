@@ -90,18 +90,10 @@
 
 # Project Team & Accomplishments
 
-Full Name            | Team Role     | Github Username                                    | Working Group? 
+Full Name            | Team Role     | Github Username                                    | Contribution
 ------------         | ------------- | -------------                                      |-------------   
 Jodie Miners   | Group Leader  | [Jodiem](https://github.com/Jodiem)    | Documentation and Recipes, Testing
 Tim Schug   | Code Lead | [tschug](https://github.com/tschug)                             | Coding
+Antone (Tony) Kom | Contributor | [antonekom](https://github.com/antonekom) | Font Awesome POC (#33)
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
-* Release the new features
-* Testing 
-* Packaging
-* Release the Package
-* New Components
- * Grid Component
- * Panel Component
- * Setup Component
- * Key Component
