@@ -9,22 +9,17 @@ https://sfdo-community-sprints.github.io/DLRS-Documentation/Cookbook/
 ## Rules
 _This section needs to be expanded upon_
 
-* The indicators work with Boolean or Text fields. Date Fields can be used if you enter *Indicator Text Values* as the value that is shown does not make much sense. Number fields can be used, if the number is not too big, or you use *Indicator Text Values*. 
-* If the field is a Boolean and the value is False the Indicator will not show unless there is an *Icons for False* entered for that Indicator.
-* If there is a value in *Indicator Image URLs* that image will show. Images do not work for False values,
-* If the field is a Boolean and there is a value in *Indicator Text Values* then that text will show. Limit this text to 3 characters max, and Uppercase. 
-* If the field is a Boolean and there is no value in *Indicator Text Values* the Icon will be shown.
-* If the field is a Text field and there is no value in *Indicator Text Values* the first 3 characters will show, in Uppercase.
-* If there is an *Indicator Text Values*, the Icon image will not be shown, but the colour will be from the SLDS icon name entered.
-* If you enter *none* for the icon it makes the spacing smaller between the avatars and sets the text colour as inversed. This is helpful when you want to use Emoji text for the avatars insted of icons. See [Building a Checking Component](https://tddprojects.atlassian.net/wiki/x/IICBQQ#Building-a-Checking-Component) for an example. 
-* There is no field validation to ensure you don't use a combination of entries that look wierd, so if it looks strange, just go back to simple boolean or text fields.
+* The indicators work with Boolean or Text fields. Date Fields can be used if you enter *Static Text* as the value that is shown does not make much sense. Number fields can be used, if the number is not too big, or you use *Static Text*. 
+* If the field is a Boolean and the value is False the Indicator will not show unless *Show When False or Blank* is checked an an *Inverse Icon Value* is  entered for that Indicator.
+* If there is a value in *Image* that image will show. Or *Inverse Image* to show Images for False values.
+* If the field is a Boolean and there is a value in *Static Text* then that text will show. Limit this text to 3 characters max, and Uppercase. 
+* If the field is a Boolean and there is no value in *Static Text* the Icon will be shown.
+* If the field is a Text field and there is no value in *Static Text* the first 3 characters of the field value will show, in Uppercase.
+* If there is *Static Text*, the Icon image will not be shown, but the colour will be from the *Icon Value* entered. 
+* There is no field validation to ensure you don't use a combination of entries that look weird, so if it looks strange, just go back to simple Boolean or text fields.
 
 ## Examples
 _This needs to be fleshed out into its own section and incorporate the examples from the TDD Wiki__
-
-![image](https://user-images.githubusercontent.com/2966583/199662598-5fc8d7d2-7f69-47de-89b8-052a7315162d.png)
-
-_Default view after adding component to the page (Except on Cases, as the Case object does not have a Name field by default)._
 
 ![image](https://user-images.githubusercontent.com/2966583/199662692-e6cf7471-de8d-4129-9888-9ea38e327060.png)
 
@@ -63,7 +58,7 @@ _But is this going too far?_
 
 ![image](https://user-images.githubusercontent.com/2966583/199663057-3cd44d12-9833-486a-bcba-087c48ad75cd.png)
 
-_Funky icons to tell a story (this one might be hard to make to be as flexible as it needs to be). Icons from https://icons8.com/_
+_Funky icons to tell a story. Icons from https://icons8.com/_
 
 ![image](https://user-images.githubusercontent.com/2966583/199663142-91be06a0-0f23-4aa7-8918-baaeb5441caf.png)
 
@@ -74,11 +69,13 @@ _Serious business icons. Icons from https://icons8.com/_
 ## Tips
 
 * Create a new Boolean Formula Field - eg Is Active (Is_Active__c)
-```ISPICKVAL(Status__c,"Active")```
+```ISPICKVAL(Status__c,"Active")``` OR use an Extension to show different Icons based on different Picklist Values - eg Green for Active, Red for Inactive.
 * Create a new Text field that returns a 3 character (max) value based on Picklist values eg
-```CASE(TEXT(Status__c),"Oh Hold","HLD","Waiting","WT!","Cancelled","X","ACT")```
+```CASE(TEXT(Status__c),"Oh Hold","HLD","Waiting","WT!","Cancelled","X","ACT")``` OR use an Extension for each Picklist value with a three character *Static Text*
 * Create a Formula for Is High Value Donor (Is_High_Value_Donor__c) and use $$$ as the text or the green money bag icon
-```npo02__TotalOppAmount__c > $CustomMetadata.ReportingSettings__mdt.HighValueDonor.Amount__c```
+```npo02__TotalOppAmount__c > $CustomMetadata.ReportingSettings__mdt.HighValueDonor.Amount__c``` OR use an Extension to add value ranges for different levels of Donors (it will depend on if you want to store the values in Indicators CMDT or your own CMDTs)
+
+
 * You can traverse to parent field relationships by entering for example ```Account.IsActive__c``` on a Component on the Contact page.
 * The Images can come from the Salesforce Logos page at https://login.salesforce.com/logos/. Copy the Logo URL value. If using images, the SLDS icon must still be entered, but you can enter a default icon like custom:empty
 * To get icons in non-SLDS colours, use an external service like [DaButtonFactory](https://www.clickminded.com/button-generator/) or eg [IconS8 rounded square](https://img.icons8.com/ios-filled/50/cd0000/rounded-square.png) (replace the colour in the URL) to generate an icon with the text and download it. Add it to your Asset Library, make the image public, and grab the URL. You can use the images from the external service directly, but it may not be a good idea long term. But beware, it might look a bit crap mixing with the SLDS colours. You may also need to display an attribution somewhere on the page, depending on where the images come from.
