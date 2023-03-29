@@ -79,7 +79,7 @@ _Serious business icons. Icons from https://icons8.com/_
   * OR use an Extension to add value ranges for different levels of Donors (it will depend on if you want to store the values in Indicators CMDT or your own CMDTs).
 * You can traverse to parent field relationships by entering for example ```Account.IsActive__c``` in the **Advanced Field** field on an Indicator Icon for a Contact. Don't enter anything in the *Field* field.
 * The Images can come from the Salesforce Logos page at https://login.salesforce.com/logos/. Copy the Logo URL value and use in the **Image** field. If using URLs for Images, don't enter anything in **Icon Value**. 
-* See [Icon Tips](Icon-Tips) for more excellent tips
+* See [Icon Tips](Icon-Tips) for more excellent tips.
 
 ## Ideas
 Join us to create a Recipe for any one of these ideas. 
