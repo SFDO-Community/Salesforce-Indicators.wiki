@@ -79,7 +79,7 @@ _Serious business icons. Icons from https://icons8.com/_
   * OR use an Extension to add value ranges for different levels of Donors (it will depend on if you want to store the values in Indicators CMDT or your own CMDTs).
 * You can traverse to parent field relationships by entering for example ```Account.IsActive__c``` in the **Advanced Field** field on an Indicator Icon for a Contact. Don't enter anything in the *Field* field.
 * The Images can come from the Salesforce Logos page at https://login.salesforce.com/logos/. Copy the Logo URL value and use in the **Image** field. If using URLs for Images, don't enter anything in **Icon Value**. 
-* To get icons in non-SLDS colours, use an external service like [DaButtonFactory](https://www.clickminded.com/button-generator/) or eg [IconS8 rounded square](https://img.icons8.com/ios-filled/50/cd0000/rounded-square.png) (replace the colour in the URL) to generate an icon with the text and download it. Add it to your Asset Library (in Files), make the image public, and grab the URL (hint! Open the Public URL then right click and grab the URL of the actual image). Alternatively upload the Icon as a Static Resource. You can use the URLs from the external service directly, but it may not be a good idea long term. Beware, it might look a bit crap mixing other colours with the SLDS colours. You may also need to display an attribution somewhere on the page, depending on where the images come from.
+* See (Icon Tips)[Icon-Tips] for more excellent tips
 
 ## Ideas
 Join us to create a Recipe for any one of these ideas. 
