@@ -71,16 +71,16 @@ _Serious business icons. Icons from https://icons8.com/_
 * Create a new Boolean Formula Field - eg Is Active (Is_Active__c)
 ```ISPICKVAL(Status__c,"Active")``` OR use an Extension to show different Icons based on different Picklist Values - eg Green for Active, Red for Inactive.
 * Create a new Text field that returns a 3 character (max) value based on Picklist values eg
-```CASE(TEXT(Status__c),"Oh Hold","HLD","Waiting","WT!","Cancelled","X","ACT")``` OR use an Extension for each Picklist value with a three character *Static Text*
-* Create a Formula for Is High Value Donor (Is_High_Value_Donor__c) and use $$$ as the text or the green money bag icon
-```npo02__TotalOppAmount__c > $CustomMetadata.ReportingSettings__mdt.HighValueDonor.Amount__c``` OR use an Extension to add value ranges for different levels of Donors (it will depend on if you want to store the values in Indicators CMDT or your own CMDTs)
-
-
-* You can traverse to parent field relationships by entering for example ```Account.IsActive__c``` on a Component on the Contact page.
-* The Images can come from the Salesforce Logos page at https://login.salesforce.com/logos/. Copy the Logo URL value. If using images, the SLDS icon must still be entered, but you can enter a default icon like custom:empty
-* To get icons in non-SLDS colours, use an external service like [DaButtonFactory](https://www.clickminded.com/button-generator/) or eg [IconS8 rounded square](https://img.icons8.com/ios-filled/50/cd0000/rounded-square.png) (replace the colour in the URL) to generate an icon with the text and download it. Add it to your Asset Library, make the image public, and grab the URL. You can use the images from the external service directly, but it may not be a good idea long term. But beware, it might look a bit crap mixing with the SLDS colours. You may also need to display an attribution somewhere on the page, depending on where the images come from.
+```CASE(TEXT(Status__c),"Oh Hold","HLD","Waiting","WT!","Cancelled","X","ACT")``` OR use an Extension for each Picklist value with a three character *Static Text*.
+* Create a Formula for Is High Value Donor (Is_High_Value_Donor__c) and use $$$ as the text or the green money bag icon.
+```npo02__TotalOppAmount__c > $CustomMetadata.ReportingSettings__mdt.HighValueDonor.Amount__c``` OR use an Extension to add value ranges for different levels of Donors (it will depend on if you want to store the values in Indicators CMDT or your own CMDTs).
+* You can traverse to parent field relationships by entering for example ```Account.IsActive__c``` in the *Advanced Field* field on an Indicator Icon for a Contact. Don't enter anything in the *Field* field.
+* The Images can come from the Salesforce Logos page at https://login.salesforce.com/logos/. Copy the Logo URL value and use in the *Image* field. If using URLs for Images, don't enter anything in *Icon Value*. 
+* To get icons in non-SLDS colours, use an external service like [DaButtonFactory](https://www.clickminded.com/button-generator/) or eg [IconS8 rounded square](https://img.icons8.com/ios-filled/50/cd0000/rounded-square.png) (replace the colour in the URL) to generate an icon with the text and download it. Add it to your Asset Library (in Files), make the image public, and grab the URL (hint! Open the Public URL then right click and grab the URL of the actual image). Alternatively upload the Icon as a Static Resource. You can use the URLs from the external service directly, but it may not be a good idea long term. Beware, it might look a bit crap mixing other colours with the SLDS colours. You may also need to display an attribution somewhere on the page, depending on where the images come from.
 
 ## Ideas
+Join us to create a Recipe for any one of these ideas. 
+
 * High Value Client / Donor
 
 * Is Active
