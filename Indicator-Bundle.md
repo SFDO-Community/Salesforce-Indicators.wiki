@@ -14,7 +14,7 @@
   * Navigate to the **Indicator Settings** Tab
   * Click the link on the Bundle or Indicator you want to edit
   * Click the link on the Object Name to go to the list of Objects and add new Custom Metadata records
-Tip! If you don't see the **Indicator Settings** Tab, then ensure you have granted your user the _Indicators_ Permission Set.
+_Tip! If you don't see the **Indicator Settings** Tab, then ensure you have granted your user the `Indicators` Permission Set_.
 
 ## Create an Indicator Bundle
 |Field|Example Value|Description|Tip|
