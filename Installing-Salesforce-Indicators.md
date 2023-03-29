@@ -1,6 +1,6 @@
 ## Pre-Release Install
 
-Install the pre-release component into your Salesforce org 
+Install the pre-release component into your Salesforce org. 
 
 Sandbox & Scratch Orgs:
 https://test.salesforce.com/packaging/installPackage.apexp?p0=04t3x000001VXQRAA4
@@ -14,7 +14,7 @@ https://login.salesforce.com/packaging/installPackage.apexp?p0=04t3x000001VXQRAA
 * Add the Component to the Lightning Page (There is a Bundle created for Leads as a demo)
 * Grant access to the Permission Set Indicators for access to the Setup Flow and Tab
 
-See [Releases](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/releases) for what's in the latest release
+See [Releases](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/releases) for what's in the latest release.
 
 ## Development and Testing Install
 
