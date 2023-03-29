@@ -3,7 +3,7 @@
 # [[Installing Salesforce Indicators]]
 # [[The Components]]
 ## [[Indicator Bundle]]
-## [[Coming Soon!]] 
+## [[Coming-Soon!-Panel-Component-and-Grid-Component]]
 # [Cookbook and Examples](Cookbook)
 ## [[Recipes]]
 # [[Other Components]]
