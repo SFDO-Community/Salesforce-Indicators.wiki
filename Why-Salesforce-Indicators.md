@@ -21,10 +21,6 @@ When looking at a new Org, the first thing we need to do is find our way around.
 # Examples
 These are some examples of Indicators we've built. See [Recipes](Recipes) for more examples and steps for how to build specific Indicators. 
 
-![image](https://user-images.githubusercontent.com/2966583/199662692-e6cf7471-de8d-4129-9888-9ea38e327060.png)
-
-_Suggested placement and usage_
-
 ![image](https://user-images.githubusercontent.com/2966583/199662739-961930e1-9abe-49f8-bad2-3d0f9569685a.png)
 
 _Hover Text shown_
