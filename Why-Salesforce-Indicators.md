@@ -19,8 +19,6 @@ When looking at a new Org, the first thing we need to do is find our way around.
   * Different Indicators for different "contains" text - useful for Picklist fields
 
 # Examples
-
-## Examples
 These are some examples of Indicators we've built. See [Recipes](Recipes) for more examples and steps for how to build specific Indicators. 
 
 ![image](https://user-images.githubusercontent.com/2966583/199662692-e6cf7471-de8d-4129-9888-9ea38e327060.png)
