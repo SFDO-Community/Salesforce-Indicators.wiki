@@ -1,7 +1,7 @@
 # Getting Started with the Indicator Bundle
 
-* Edit your Lightning Record Page, and add the **Indicator Bundle** Component by dragging it to the desired location
-* Choose the Indicator Bundle to show on the Page. Ensure it is the correct Bundle to display for that Object
+* Edit your Lightning Record Page (eg Lead), and add the **Indicator Bundle** Component by dragging it to the desired location
+* Choose the Indicator Bundle to show on the Page (eg Lead Company Details). Ensure it is the correct Bundle to display for that Object
 * Choose the Icon Size and Shape to display for this Bundle
   * _Don't forget to Save and Activate the Lightning Page_
 
@@ -12,10 +12,11 @@
 
 * Or alternatively:
   * Navigate to the **Indicator Settings** Tab
-  * Click the link on the Bundle or Indicator you want to edit. 
-  * Click the link on the Object Name to go to the list of Objects and add new Custom Metadata records. 
+  * Click the link on the Bundle or Indicator you want to edit
+  * Click the link on the Object Name to go to the list of Objects and add new Custom Metadata records
+Tip! If you don't see the **Indicator Settings** Tab, then ensure you have granted your user the _Indicators_ Permission Set.
 
-## Create the Indicator Bundle
+## Create an Indicator Bundle
 |Field|Example Value|Description|Tip|
 |---------|----------|-------------------|--------------------------|
 |Label|`Account Bundle`||Include the Object Name in the Label
