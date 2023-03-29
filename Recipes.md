@@ -1,3 +1,5 @@
+See [[Recipe Ideas]] for ideas for Recipes you can create.
+
 Next Steps:
 * Recipes for the Indicators installed by default. 
   * Eg with tips to show to hide the component if the contact details are all entered
