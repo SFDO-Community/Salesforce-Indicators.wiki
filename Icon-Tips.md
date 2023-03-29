@@ -5,7 +5,7 @@ Just about any other icon can be used by using the Image Option
 ## Icons via URL
 
 * Salesforce Icons and Logos https://login.salesforce.com/logos or https://login.salesforce.com/icons for more icons and logos that you can use - enter Logo URL in the Image field 
-* There are a number of built-in icons, and the classic Sample Icons for Flag Green, Flag Red etc. See [this website](https://www.vermanshul.com/2017/10/quick-tips-salesforce-default-images.html) for a list of them all, but many are ugly Classic style icons
+* There are a number of built-in icons, and the classic Sample Icons for Flag Green, Flag Red etc. See [this website](https://www.vermanshul.com/2017/10/quick-tips-salesforce-default-images.html) for a list of them all, (but this website doesn't show you the images) or [this website)(http://salesforce-stuff.blogspot.com/2012/01/salesforce-images.html) (fewer, but the images are visible), but many are ugly Classic style icons
 * Grab the URL of the Logo from your company's website and use that
 * [Graphics Pack Salesforce Labs App](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N30000004cfIcEAI)
 * [Da Button Factory](https://www.clickminded.com/button-generator/)
@@ -22,7 +22,7 @@ There are many third party icon sites. You can usually download these icons as P
 
 ### Using the Icons8 CDN
 
-When viewing an Icon in Icons8, you can click Download, and choose the Link (CDN) option. Choose 96x96 for a Large Indicators Bundle. In the "Paste this fragment into your HTML" box, just copy the URL and past that into the Image field. _Remember to add the Attribution somewhere on the page - eg a Rich Text box_
+When viewing an Icon in Icons8, you can click Download, and choose the Link (CDN) option. Choose 96x96 for a Large Indicators Bundle. In the "Paste this fragment into your HTML" box, just copy the URL and paste that into the Image field. _Remember to add the Attribution somewhere on the page - eg a Rich Text box_
 
 This option is good because you can color the icons to the color you want. 
 
@@ -30,7 +30,7 @@ This option is good because you can color the icons to the color you want.
 
 To use and SVG file, download the SVG from the Icon site, then create a **Static Resource** In Salesforce Setup, upload the SVG file and name it YourIconSVG or similar. Then click View File and grab the URL after /resource/ eg `/resource/1668327958000/MyIconSVG` and paste that into the image field. 
 
-_Remember to deploy the Static Resources when deploying the CMDT from Sandbox to Prod_
+_Remember to deploy the Static Resources when deploying the CMDT from Sandbox to Prod._
 
 
 ### PNG Downloads
