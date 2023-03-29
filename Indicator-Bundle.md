@@ -7,13 +7,14 @@
 
 * Edit the Settings in CMDT:
   * Navigate to Salesforce **Setup** > **Custom Metadata Types**
-  * Scroll to **Indicator Bundles** or **Indicator Items** and click **Manage Records**
-  * Click **Edit** next to the Bundle or Item you want
+  * Scroll to **Indicator Bundles** and click **Manage Records**
+  * Click **Edit** next to the Bundle you want
 
 * Or alternatively:
   * Navigate to the **Indicator Settings** Tab
   * Click the link on the Bundle or Indicator you want to edit
   * Click the link on the Object Name to go to the list of Objects and add new Custom Metadata records
+
 _Tip! If you don't see the **Indicator Settings** Tab, then ensure you have granted your user the `Indicators` Permission Set_.
 
 ## Create an Indicator Bundle
