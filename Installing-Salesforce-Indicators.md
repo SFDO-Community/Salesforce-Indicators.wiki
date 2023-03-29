@@ -16,6 +16,10 @@ https://login.salesforce.com/packaging/installPackage.apexp?p0=04t3x000001VXQRAA
 
 See [Releases](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/releases) for what's in the latest release.
 
+### Next Steps
+
+* Go to [Indicator Bundle](Indicator-Bundle) to see how to get started with setting up the Bundle
+
 ## Development and Testing Install
 
 Or alternatively use this Button to deploy as specific branch to your Salesforce org - this is useful for testing un-released features. 
