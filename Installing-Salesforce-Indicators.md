@@ -1,4 +1,24 @@
-Deploy this component to your Salesforce org. 
+## Pre-Release Install
+
+Install the pre-release component into your Salesforce org 
+
+Sandbox & Scratch Orgs:
+https://test.salesforce.com/packaging/installPackage.apexp?p0=04t3x000001VXQRAA4
+
+Production & Developer Edition Orgs:
+https://login.salesforce.com/packaging/installPackage.apexp?p0=04t3x000001VXQRAA4
+
+* This installs the Managed Package
+* Ensure that your org has My Domain available to use the Component. 
+* Grant access to System Admins only
+* Add the Component to the Lightning Page (There is a Bundle created for Leads as a demo)
+* Grant access to the Permission Set Indicators for access to the Setup Flow and Tab
+
+See [Releases](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/releases) for what's in the latest release
+
+## Development and Testing Install
+
+Or alternatively use this Button to deploy as specific branch to your Salesforce org - this is useful for testing un-released features. 
 
 <a href="https://githubsfdeploy.herokuapp.com?owner=SFDO-Community-Sprints&repo=Salesforce-Indicators">
   <img alt="Deploy to Salesforce"
@@ -7,6 +27,5 @@ Deploy this component to your Salesforce org.
 
 The Component will be installed as a custom component, which you can modify if needed. If there are any updates, it is up to you to deploy the changes (in other words, it is not a managed package). 
 
-* Ensure that your org has My Domain available to use the Component. 
 * If deploying to a scratch org, remember to select the "Deploy to Sandbox" option.
-* If you need to uninstall, you need to remove the component and code manually. We are working on this being a Managed Package, so you may need to wait until then if you are unsure about installing an unmanaged package in your org. 
+* If you need to uninstall, you need to remove the component and code manually. 
