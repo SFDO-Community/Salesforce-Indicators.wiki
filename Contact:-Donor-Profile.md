@@ -1,7 +1,7 @@
 
 ### Description
 
-This bundle shows users key donation information about the contact.  It is designed to be used with NPSP.
+This bundle of Indicators shows users key donation information about the contact.  It is designed to be used with NPSP.
 Add this bundle to the Contact Lightning Page to display when Total Number of Donations >=1.
 
 
