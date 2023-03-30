@@ -6,4 +6,4 @@ https://sfdo-community-sprints.github.io/DLRS-Documentation/Cookbook/
 
 ### Other Use Cases
 
-* [Indicators for Monitoring and Evaluation](Use-Case:-Indicators-for-Monitoring-&-Evaluation)
+* [Indicators for Monitoring and Evaluation](Indicators-for-Monitoring-&-Evaluation)
