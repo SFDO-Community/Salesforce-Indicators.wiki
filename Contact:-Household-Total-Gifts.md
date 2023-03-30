@@ -16,24 +16,43 @@
 
 | Fields | Value |
 |-----------|-----------|
-|Label|`[Contact Total Household Gifts--10k+`|
+|Label|`Contact Total Household Gifts--10k+`|
 |Indicator Item Extension Name|`Contact_Total_Household_Gifts_10k`|
-|Priority|`1`
-|Active|`true`
-|Minimum ( >= )|`10,000.000`
+|Priority|`1`|
+|Active|`true`|
+|Minimum ( >= )|`10,000.000`|
 |Maximum ( < )|
 |Description|
 |Hover Text|
-|Hover Text|`Total Household Donations - High `
+|Hover Text|`Total Household Donations - High`|
 |Icon Value|
-|Image|`https://login.salesforce.com/logos/Custom/People_Red/logo.png `
+|Image|`https://login.salesforce.com/logos/Custom/People_Red/logo.png`|
 
-| Fields | Value | 
+| Fields | Value |
 |-----------|-----------|
-|Priority|`20`
-|Contains Text|` `
-|Description|` `
-|Hover Text|` `
-|Icon Value|` `
+|Label|`Contact Household Total Gifts--1k-10k`|
+|Indicator Item Extension Name|`Contact_Household_Total_Gifts_1k_10k`|
+|Priority|`2`|
+|Active|`true`|
+|Minimum ( >= )|`1,000.000`|
+|Maximum ( < )|`10,000.000`|
+|Description|
+|Hover Text|
+|Hover Text|`Total Household Donations - Med`|
+|Icon Value|
+|Image|`https://login.salesforce.com/logos/Custom/People_Yellow/logo.png`|
 
-**Screenshots**
+| Fields | Value |
+|-----------|-----------|
+|Label|`Contact Household Total Gifts--0-1000`|
+|Indicator Item Extension Name|`Contact_Household_Total_Gifts_0_1000`|
+|Priority|`3`|
+|Active|`true`|
+|Minimum ( >= )|`0.010`|
+|Maximum ( < )|`1,000.000`|
+|Description|
+|Hover Text|
+|Hover Text|`Total Household Donations - Low`|
+|Icon Value|
+|Image|`https://login.salesforce.com/logos/Custom/People_Green/logo.png`|
+
