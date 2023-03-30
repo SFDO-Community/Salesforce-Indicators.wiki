@@ -1,6 +1,6 @@
 **Description**
 
-> Show different colour icon depending on the donation total for this contact. Based on the NPSP Donation Rollup.  
+> This Indicator shows a different colour icon depending on the donation total for this contact. Based on the NPSP Donation Rollup.  
 
 **Fields**
 
@@ -16,6 +16,7 @@
 
 | Fields | Value |
 |-----------|-----------|
+|Displays|<img width="26" alt="image" src="https://user-images.githubusercontent.com/122455058/228929869-94cca241-17ee-47fd-93a2-ef30d9159ea2.png">|
 |Label|`Contact Total Gifts--5000+`|
 |Indicator Item Extension Name|`Contact_Total_Gifts_5000`|
 |Priority|`1`|
@@ -27,12 +28,13 @@
 |Hover Text|`Total Donations - High`|
 |Icon Value|`standard:thanks`|
 |Image||
-|Displays|<img width="26" alt="image" src="https://user-images.githubusercontent.com/122455058/228929869-94cca241-17ee-47fd-93a2-ef30d9159ea2.png">|
+
 
 
 
 | Fields | Value |
 |-----------|-----------|
+|Displays|<img width="26" alt="image" src="https://user-images.githubusercontent.com/122455058/228930521-24dc3283-a802-4bda-bc8c-7fc2c30cc46a.png">|
 |Label|`Contact Total Gifts--500-5000`|
 |Indicator Item Extension Name|`Contact_Total_Gifts_500_5000`|
 |Priority|`2`|
@@ -44,11 +46,12 @@
 |Hover Text|`Total Donations - Med`|
 |Icon Value|`standard:merge`
 |Image|
-|displays|<img width="26" alt="image" src="https://user-images.githubusercontent.com/122455058/228930521-24dc3283-a802-4bda-bc8c-7fc2c30cc46a.png">|
+
 
 
 | Fields | Value |
 |-----------|-----------|
+|Displays|<img width="29" alt="image" src="https://user-images.githubusercontent.com/122455058/228930960-82bea1f0-6214-41b3-8f43-3465f86317ee.png">|
 |Label|`Contact Total Gifts--0-500`|
 |Indicator Item Extension Name|`Contact_Total_Gifts_0_500`|
 |Priority|`3`|
@@ -60,7 +63,7 @@
 |Hover Text|`Total Donations - Low`|
 |Icon Value|`standard:portal`
 |Image|
-|displays|<img width="29" alt="image" src="https://user-images.githubusercontent.com/122455058/228930960-82bea1f0-6214-41b3-8f43-3465f86317ee.png">|
+
 
 
 **Related Bundles:**
