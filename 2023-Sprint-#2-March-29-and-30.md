@@ -106,9 +106,12 @@ Maria Śliska | Contributor | [mmsliska](https://github.com/mmsliska) | Competit
 Nelson Eckhardt | Code | [naiado](https://github.com/naiado) | Code Review
 Chinmayee Pradhan | Code | [chinmayeepradhan](https://github.com/chinmayeepradhan) | Code Review
 Nash Zgonjanin | Code | [nzgonjanin](https://github.com/nzgonjanin) | Code Review
-Dianne Mishra | Code | [diannemishra](https://github.com/diannemishra) | Code Review 
+Dianne Mishra | Code | [diannemishra](https://github.com/diannemishra) | Code Review, Recipes 
 Neena Omar | Code | [neenahh](https://github.com/neenahh) | Code Review
 Rachel Baker | Contributor | [drrachelbaker](https://github.com/drrachelbaker) | Use Case for Indicators
   
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
+* A few minor tweaks
+* Getting the app into Metecho (next steps)
+* Starting on 2 new components
