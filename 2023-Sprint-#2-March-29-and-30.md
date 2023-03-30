@@ -110,7 +110,8 @@ Dianne Mishra | Code | [diannemishra](https://github.com/diannemishra) | Code Re
 Neena Omar | Code | [Neenahh](https://github.com/Neenahh) | Code Review
 Rachel Baker | Contributor | [DrRachelBaker](https://github.com/DrRachelBaker) | Use Case for Indicators
 Vicky McLaren | Contributor | [VickyMcL](https://github.com/VickyMcL) | Recipes
-Heath Parks | Contributor | [heathparks7](http://github.com/heathparks7) | Use Case for Indicators
+Heath Parks | Contributor | [heathparks7](https://github.com/heathparks7) | Use Case for Indicators
+Jennifer Carneiro | Contributor | [jenncarneiro](https://github.com/jenncarneiro) | Recipes
   
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
