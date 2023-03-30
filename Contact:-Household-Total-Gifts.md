@@ -1,6 +1,6 @@
 **Description**
 
-> Show different colour icon depending on the donation total for this contact's household. Based on the NPSP Donation Rollup.  
+> An Indicator to show different colour icon depending on the donation total for this contact's household. Based on the NPSP Donation Rollup.  
 
 **Fields**
 
