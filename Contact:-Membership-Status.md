@@ -1,6 +1,6 @@
 **Description**
 
-> Show a different colour icon depending on the Membership Status of the Contact. Based on an added field - Membershipr Status.  Add your own business logic (rollup, formula, flows) to populate this field from the opportunities object, Membership record type.  Does not display if Membership Status is blank.
+> Show a different colour icon depending on the Membership Status of the Contact. Based on a field added to the Contact record - 'Membership Status'.  Add your own business logic (rollup, formula, flows) to populate this field from the opportunities object, Membership record type.  Does not display if Membership Status is blank.
 
 **Fields**
 
