@@ -1,12 +1,12 @@
 
-# Description
+## Description
 
 Use this bundle when using NPSP to appear on the Contact Page to show users some key donation information
 
-# Fields
+## Fields
 
 
-# Code
+## Code
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
     <label>Contact Donor Profile</label>
@@ -38,5 +38,5 @@ Use this bundle when using NPSP to appear on the Contact Page to show users some
 </CustomMetadata>
 
 
-# Indicator Items
+## Indicator Items
 
