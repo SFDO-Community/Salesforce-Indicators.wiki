@@ -1,6 +1,6 @@
 **Description**
 
-> This Indicator shows a different colour icon depending on the donation total for this contact. Based on the NPSP Donation Rollup.  
+> This Indicator shows a different colour icon depending on the donation total for this contact. Based on the NPSP Donation Rollup field Total Gifts.  
 
 **Fields**
 
