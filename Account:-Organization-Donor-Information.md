@@ -11,6 +11,6 @@ tbd
 
 ## Indicator Items
 
-1. Organization Giving Level
+1. [Organization Giving Level](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Organization-Giving-Level)
 2. [Grant-Making Organization](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Grant-Making-Organization)
 3. [Matching Gift Organization](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Matching-Gift-Organization)
