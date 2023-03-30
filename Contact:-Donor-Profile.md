@@ -29,3 +29,4 @@ Use this bundle when using NPSP to appear on the Contact Page to show users some
 ### Indicator Items
 * [[Contact: Household Total Gifts]]
 * [[Contact: Total Gifts]]
+* [[Contact: Donation Recency]]
