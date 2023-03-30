@@ -1,5 +1,4 @@
-Coming Soon. 
-Reviews of other components that allow you to decorate your Lightning page and provide more information to your users, and why Indicators may be a better fit for you. 
+Reviews of other components that allow you to decorate and enhance your Lightning page and provide more information to your users, and why Indicators may be a better fit for you. 
 
 * [[Component Review Template]]
 
