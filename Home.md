@@ -5,8 +5,8 @@ Bring some colour and visibility to the data on your Lightning Pages. Allow user
 The Main Component is the [[Indicator Bundle]] Component.
 
 * Have a look at the [Help Documents](Indicator-Bundle) to get started with the Indicator Bundle Component
-* Check out the [Examples](Cookbook) for ideas as to what you can do with Indicators
-* Have a look at the [Recipes](Recipies) for recipes to build indicators yourself
+* Check out the [Examples](Why-Salesforce-Indicators) for ideas as to what you can do with Indicators
+* Have a look at the [Recipes](Recopies) for recipes to build indicators yourself
 
 See a [YouTube Video](https://www.youtube.com/watch?v=kHNh1v1CdA4) showing the basics of how the Indicators Component can be useful in your orgs 
 
