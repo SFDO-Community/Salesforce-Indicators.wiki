@@ -23,7 +23,7 @@ Use this bundle when using NPSP to appear on the Contact Page to show users some
 
 
 ### Screenshots
-
+![Contact Donor Profile](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/commit/2dd143ac737be58272de51ee93daf24d6e063cc3#diff-4191f164576c0ed74b18f96cf56a79206fe6f7866c61c200d92ab6482e50bcbc)
 
 ### Indicator Items
 * [[Contact: Household Total Gifts]]
