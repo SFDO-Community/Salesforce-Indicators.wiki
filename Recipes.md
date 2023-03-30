@@ -15,7 +15,7 @@ Next Steps:
 
 # Contact
 ## Bundles:
-*[[Contact: Donor Profile]]
+* [[Contact: Donor Profile]]
 
 # Case
 
