@@ -1,6 +1,6 @@
 **Description**
 
-> Show different colour icon depending on the number of donations in the last N days. Based on the NPSP Donation Rollup - Number of Donations Last N Days. 
+> This Indicator shows a different colour icon depending on the number of donations made by the Contact in the last N days. Based on the NPSP Donation Rollup - Number of Donations Last N Days. 
 
 **Fields**
 
