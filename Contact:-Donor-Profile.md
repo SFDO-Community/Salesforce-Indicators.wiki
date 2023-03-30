@@ -19,7 +19,7 @@ Use this bundle when using NPSP to appear on the Contact Page to show users some
 
 ### Code
 
-```sfdx force:cmdt:record:create --typename Indicator_Bundle__mdt --recordname Contact_Donor_Profile --label "Contact Donor Profile" sObject__c=Contact   Active__c=TRUE Card_Title__c="Donor Profile" Card_Icon__c= Card_Text__c= Description__c="A Bundle to show on a Contact when using NPSP to show key donation information"```
+```sfdx force:cmdt:record:create --typename Indicator_Bundle__mdt --recordname Contact_Donor_Profile --label "Contact Donor Profile" sObject__c=Contact   Active__c=TRUE Card_Title__c="Donor Profile" Card_Icon__c="" Card_Text__c="" Description__c="A Bundle to show on a Contact when using NPSP to show key donation information"```
 
 
 ### Indicator Items
