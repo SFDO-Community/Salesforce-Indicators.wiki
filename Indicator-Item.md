@@ -51,7 +51,7 @@ _Tip! If you don't see the **Indicator Settings** Tab, then ensure you have gran
 * Don't be too literal - just pick an icon that looks good, or use a few characters instead of the Icon. Your users will get used to which icons mean what, and they have the hover text to help them know what the icon means
 * Don't get too colorful - you can really make a mess. But use specific brand icons or colors for different brands in your company for example
 * See [[Icon Tips]] for more Icon ideas and tips
-* See [[Fields and Formula Tips]] for tips on creating new Fields to use in your Indicators
+* See [[Fields and Formulas Tips]] for tips on creating new Fields to use in your Indicators
 
 ## Rules
 _This section needs to be expanded upon_
