@@ -9,7 +9,7 @@
 #### [Coming Soon! Panel Component and Grid Component](Coming-Soon!-Panel-Component-and-Grid-Component)
 # [Cookbook and Examples](Cookbook)
 ## [[Recipes]]
-# [Other Apps and Components to Enhance Your Org](Other-Apps-and-Components-to-Enhance-Your-Org)
+## [Other Apps and Components to Enhance Your Org](Other-Apps-and-Components-to-Enhance-Your-Org)
 # [[FAQs]]
 # [[Contributions and Acknowledgments]]
 # [[SFDO Sprints]]
