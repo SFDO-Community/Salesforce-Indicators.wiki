@@ -3,7 +3,8 @@
 * Edit your Lightning Record Page (eg Lead), and add the **Indicator Bundle** Component by dragging it to the desired location
 * Choose the Indicator Bundle to show on the Page (eg Lead Company Details). Ensure it is the correct Bundle to display for that Object
 * Choose the Icon Size and Shape to display for this Bundle
-  * _Don't forget to Save and Activate the Lightning Page_
+
+_Don't forget to Save and Activate the Lightning Page_
 
 * Edit the Settings in CMDT:
   * Navigate to Salesforce **Setup** > **Custom Metadata Types**
