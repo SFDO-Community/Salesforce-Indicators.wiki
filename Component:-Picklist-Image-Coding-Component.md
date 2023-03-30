@@ -6,6 +6,9 @@
 * **Level of Effort:** High
 * **Look and Feel rating:** 0
 
+# Reviewer
+* Maria Śliska
+
 ## Summary
 "Make record status clear with images on your Lightning Record Page."  
 It is supposed to display images next to the picklist based on the value of the picklist. The image should change when you change the value of the field.  
