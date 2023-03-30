@@ -5,3 +5,4 @@ Reviews of other components that allow you to decorate and enhance your Lightnin
 # Reviews
 
 * [Picklist Image Coding Component](Component%3A-Picklist-Image-Coding-Component)
+* [Highlighter: Dynamically highlight, rename, hide fields, conditional formatting](Component:-Highlighter:-Dynamically-highlight,-rename,-hide-fields,-conditional-formatting)
