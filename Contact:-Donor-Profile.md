@@ -23,6 +23,7 @@ Use this bundle when using NPSP to appear on the Contact Page to show users some
 
 
 ### Screenshots
+<img width="305" alt="image" src="https://user-images.githubusercontent.com/122455058/228901815-26d83a05-677a-4a69-9d8a-20e27c68e69c.png">
 
 
 ### Indicator Items
