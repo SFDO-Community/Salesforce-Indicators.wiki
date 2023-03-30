@@ -1,0 +1,37 @@
+**Description**
+
+> Show different icons depending on a comparison of the contact's household's last two years of giving.  
+
+**Fields**
+
+| Fields | Value | 
+|-----------|-----------|
+|sObject|`Contact`
+|Field|`xxx`|
+|Description|`xxx`
+
+
+**Extensions**
+
+
+**Custom Formula Field**
+				
+	Field Label	Compare LY TY	
+	Object Name	Contact
+	Field Name 	Compare_LY_TY	 	 
+	API Name	Compare_LY_TY__c	 	 
+	Description 	Results in one of six values, based on comparing Contact's Household- Total Amount Last Year vs. Total Amount This Year. Resulting values can be (Zero-Zero, LYBUNT, TYNLY, Increase, Decrease, Same).
+
+
+**Screenshots**
+
+
+
+**Links**
+
+In Bundles:
+
+
+
+
+
