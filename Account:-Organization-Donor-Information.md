@@ -9,7 +9,16 @@ Intended to be used with NPSP (Non Profit Success Pack)
 
 ## Fields
 
-tbd
+"| Fields | Value 
+|-----------|-----------|
+|Label|`NPSP Organization Info`
+|Indicator Bundle Name|`NPSP_Organization_Info`
+|Active|`standard:account`
+|sObject|`TRUE`
+|Card Title|`Funding Details`
+|Card Icon|`Organization Funding Details`
+|Card Text|`Holds key details about the Organization`
+|Description|`Account`"
 
 ## Code
 
