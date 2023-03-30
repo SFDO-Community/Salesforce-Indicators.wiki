@@ -28,6 +28,8 @@ Intended to be used with NPSP (Non Profit Success Pack)
 
 ```sfdx force:cmdt:record:create --typename Indicator_Bundle_Item__mdt --recordname Grant-Making_Organization --label "Grant-Making Organization" Indicator_Bundle__c="NPSP_Organization_Info" Indicator_Item__c="Grant_Making_Organization" Order__c=2```
 
+```sfdx force:cmdt:record:create --typename Indicator_Bundle_Item__mdt --recordname Matching_Organization --label "Matching Organization" Indicator_Bundle__c="NPSP_Organization_Info" Indicator_Item__c="Matching_Organization" Order__c=3```
+
 ## Indicator Items
 
 1. [Organization Giving Level](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Organization-Giving-Level)
