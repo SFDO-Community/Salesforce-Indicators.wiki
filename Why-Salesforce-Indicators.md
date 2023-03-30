@@ -18,7 +18,7 @@ When looking at a new Org, the first thing we need to do is find our way around.
   * Different Indicators for different "contains" text - useful for Picklist fields
 
 
-See a [YouTube Video](https://www.youtube.com/watch?v=kHNh1v1CdA4) showing the basics of how the Indicators Component can be useful in your orgs 
+See a [YouTube Video](https://www.youtube.com/watch?v=kHNh1v1CdA4) showing the basics of how the Indicators Component can be useful in your orgs. 
 
 # Examples
 These are some examples of Indicators we've built. See [Recipes](Recipes) for more examples and steps for how to build specific Indicators. 
