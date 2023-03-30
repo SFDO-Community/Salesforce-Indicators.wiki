@@ -67,5 +67,5 @@ All works great.
 
 In my opinion, apart from the fact that it can slightly slower your page, it's a great app and can be really useful in all kinds of orgs.  
 Though, I would rather use Indicators as they are not as "shouty". They do show what is important / missing and do not impact the layout as much.
-Specially that end users will probably not be able to set up their own functions to use highlighter and will be left with functions set up by admin.
+Specially that the end users will probably not be able to set up their own functions to use highlighter and will be left with functions set up by admin.
 I think Indicators are much more user friendly from the "viewer/user" perspective.
