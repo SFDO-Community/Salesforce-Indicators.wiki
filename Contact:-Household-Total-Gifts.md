@@ -63,5 +63,6 @@
 |Displays|<img width="27" alt="image" src="https://user-images.githubusercontent.com/122455058/228928266-35380856-ed07-4f5c-96d8-bfeafe420382.png">
 
 
-** Related Bundles:
+
+**Related Bundles:**
 * [[Contact: Donor Profile]]
