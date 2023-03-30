@@ -8,7 +8,8 @@ Show an icon if the Organization has the 'Grantmaker' box checked.
 ## Screenshots
 
 
-![image](https://user-images.githubusercontent.com/71383648/228939917-004bf0a5-4600-4520-8f18-4d2f1f2a3172.png)
+![image](https://user-images.githubusercontent.com/71383648/228940122-e7a8e46f-f637-4e09-95f3-07137d7a81da.png)
+
 
 
 ![image](https://user-images.githubusercontent.com/71383648/228939732-63c9bd6f-b2af-4e7b-82e2-1cc896910d13.png)
