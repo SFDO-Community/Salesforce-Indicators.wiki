@@ -1,6 +1,6 @@
 # Using the Indicator List Component
 
-NOTE: This documentation is here for those that still use the Indicator List Component. Whist it has served us well it was very hard to configure well, so we are going to deprecate it at some time in the future. 
+NOTE: This documentation is here for those that still use the Indicator List Component. Whist it has served us well it was very hard to configure well, so it has now been deprecated. 
 
 * Add the **indicatorList** Component to the Lightning Record Page. 
 * Enter the Settings for the Lightning Card:
