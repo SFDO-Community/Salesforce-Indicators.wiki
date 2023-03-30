@@ -7,7 +7,6 @@ Add this bundle to the Contact Lightning Page to display when Total Number of Do
 
 <img width="305" alt="image" src="https://user-images.githubusercontent.com/122455058/228901815-26d83a05-677a-4a69-9d8a-20e27c68e69c.png">
 
-<img width="938" alt="image" src="https://user-images.githubusercontent.com/122455058/228943255-c9b66005-cb81-4e36-a7ba-7191896542f8.png">
 
 
 ### Fields
