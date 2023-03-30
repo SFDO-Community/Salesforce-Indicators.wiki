@@ -52,6 +52,21 @@ _Tip! If you don't see the **Indicator Settings** Tab, then ensure you have gran
 * Don't get too colorful - you can really make a mess. But use specific brand icons or colors for different brands in your company for example
 * See [[Icon Tips]] for more Icon ideas and tips
 
+## Rules
+_This section needs to be expanded upon_
+
+* The indicators work with Boolean or Text fields. 
+  * Date Fields can be used if you enter **Static Text** as the value that is shown does not make much sense. 
+  * Number fields can be used as the value on the Indicator, if the number is not too big, or you use **Static Text**. 
+* If the field is a Boolean and the value is False the Indicator will not show unless **Show When False or Blank** is checked an an **Inverse Icon Value** is entered for that Indicator.
+* If the field is a Boolean and there is a value in **Static Text** then that text will show. Limit this text to 3 characters max, and Uppercase. 
+* If the field is a Boolean and there is no value in **Static Text** the Icon will be shown.
+* If the field is a Text field and there is no value in **Static Text** the first 3 characters of the field value will show, in Uppercase.
+* If there is **Static Text**, the Icon image will not be shown, but the colour will be from the **Icon Value** entered. 
+* If there is a value in **Image** that image will show. Use **Inverse Image** to show Images for False values.
+  * **Image** will take precedence over **Icon Value**
+* There is no field validation to ensure you don't use a combination of entries that look weird, so if it looks strange, just go back to simple Boolean or text fields.
+
 ## Known Issues
 * SLDS Action Icons eg `action:check` do not render in the Indicator Component correctly. Action Icons are not designed for usage in Salesforce Avatar which is what the Indicators are based on. 
 
