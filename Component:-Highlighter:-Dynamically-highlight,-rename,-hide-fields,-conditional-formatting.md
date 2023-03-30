@@ -1,5 +1,7 @@
 # Highlighter: Dynamically highlight, rename, hide fields, conditional formatting
 
+Reviewer: Maria Śliska
+
 * **Link:** https://appexchange.salesforce.com/listingDetail?listingId=a0N30000000q4OxEAI&tab=e
 * **Cost:** Free
 * **Type:** Lightning Component (Aura / LWC) / App
