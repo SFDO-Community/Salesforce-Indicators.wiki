@@ -109,6 +109,7 @@ Nash Zgonjanin | Code | [nzgonjanin](https://github.com/nzgonjanin) | Code Revie
 Dianne Mishra | Code | [diannemishra](https://github.com/diannemishra) | Code Review, Recipes 
 Neena Omar | Code | [neenahh](https://github.com/neenahh) | Code Review
 Rachel Baker | Contributor | [drrachelbaker](https://github.com/drrachelbaker) | Use Case for Indicators
+Vicky McLaren | Contributor | [vickymcl](https://github.com/vicklymc) | Recipes
   
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
