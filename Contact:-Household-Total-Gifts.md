@@ -27,6 +27,9 @@
 |Hover Text|`Total Household Donations - High`|
 |Icon Value|
 |Image|`https://login.salesforce.com/logos/Custom/People_Red/logo.png`|
+|displays|
+<img width="28" alt="image" src="https://user-images.githubusercontent.com/122455058/228927484-874b83a3-0060-4e05-9b49-cfe10aef4125.png">|
+
 
 
 | Fields | Value |
