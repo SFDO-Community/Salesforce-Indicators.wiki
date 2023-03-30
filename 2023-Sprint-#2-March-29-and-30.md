@@ -108,6 +108,7 @@ Chinmayee Pradhan | Code | [chinmayeepradhan](https://github.com/chinmayeepradha
 Nash Zgonjanin | Code | [nzgonjanin](https://github.com/nzgonjanin) | Code Review
 Dianne Mishra | Code | [diannemishra](https://github.com/diannemishra) | Code Review 
 Neena Omar | Code | [neenahh](https://github.com/neenahh) | Code Review
+Rachel Baker | Contributor | [drrachelbaker](https://github.com/drrachelbaker) | Use Case for Indicators
   
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
