@@ -28,6 +28,7 @@
 |Icon Value|
 |Image|`https://login.salesforce.com/logos/Custom/People_Red/logo.png`|
 
+
 | Fields | Value |
 |-----------|-----------|
 |Label|`Contact Household Total Gifts--1k-10k`|
@@ -41,6 +42,7 @@
 |Hover Text|`Total Household Donations - Med`|
 |Icon Value|
 |Image|`https://login.salesforce.com/logos/Custom/People_Yellow/logo.png`|
+
 
 | Fields | Value |
 |-----------|-----------|
