@@ -9,7 +9,7 @@ Intended to be used with NPSP (Non Profit Success Pack)
 
 ## Fields
 
-"| Fields | Value 
+| Fields | Value 
 |-----------|-----------|
 |Label|`NPSP Organization Info`
 |Indicator Bundle Name|`NPSP_Organization_Info`
@@ -18,7 +18,7 @@ Intended to be used with NPSP (Non Profit Success Pack)
 |Card Title|`Funding Details`
 |Card Icon|`Organization Funding Details`
 |Card Text|`Holds key details about the Organization`
-|Description|`Account`"
+|Description|`Account`
 
 ## Code
 
