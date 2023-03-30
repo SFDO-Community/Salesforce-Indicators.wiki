@@ -8,7 +8,7 @@ Use this bundle when using NPSP to appear on the Contact Page to show users some
 | Fields | Value | 
 |-----------|-----------|
 |Label|`Donor Profile`|
-|Indicator Bundle Name|`Contact Donor Profile`
+|Indicator Bundle Name|`Contact_Donor_Profile`
 |Active|`true`
 |sObject|`Contact`
 |Card Title|`Donor Profile`
