@@ -17,11 +17,6 @@ Use this bundle when using NPSP to appear on the Contact Page to show users some
 |Description|`A Bundle to show on a Contact when using NPSP to show key donation information`
 
 
-### Code
-
-```sfdx force:cmdt:record:create --typename Indicator_Bundle__mdt --recordname Contact_Donor_Profile --label "Contact Donor Profile" sObject__c=Contact   Active__c=TRUE Card_Title__c="Donor Profile" Card_Icon__c="action:action:new_opportunity" Card_Text__c="Details of this contact's donation history" Description__c="A Bundle to show on a Contact when using NPSP to show key donation information"```
-
-
 ### Screenshots
 <img width="305" alt="image" src="https://user-images.githubusercontent.com/122455058/228901815-26d83a05-677a-4a69-9d8a-20e27c68e69c.png">
 
