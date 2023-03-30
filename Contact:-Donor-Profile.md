@@ -5,6 +5,17 @@ Use this bundle when using NPSP to appear on the Contact Page to show users some
 
 ### Fields
 
+| Fields | Value | 
+|-----------|-----------|
+|Label|`Donor Profile`|
+|Indicator Bundle Name|`Contact Donor Profile`
+|Active|`true`
+|sObject|`Contact`
+|Card Title|`Donor Profile`
+|Card Icon|``
+|Card Text|``
+|Description|`A Bundle to show on a Contact when using NPSP to show key donation information`
+
 
 ### Code
 
