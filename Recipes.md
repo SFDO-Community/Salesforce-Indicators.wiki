@@ -14,7 +14,7 @@ Next Steps:
 * [[Account: Account Industry]]
 
 # Contact
-* [[Contact: Donor History]]
+
 
 # Case
 
