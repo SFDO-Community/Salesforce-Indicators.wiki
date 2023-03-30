@@ -27,8 +27,7 @@
 |Hover Text|`Total Household Donations - High`|
 |Icon Value|
 |Image|`https://login.salesforce.com/logos/Custom/People_Red/logo.png`|
-|displays|
-<img width="28" alt="image" src="https://user-images.githubusercontent.com/122455058/228927484-874b83a3-0060-4e05-9b49-cfe10aef4125.png">|
+|displays|<img width="28" alt="image" src="https://user-images.githubusercontent.com/122455058/228927484-874b83a3-0060-4e05-9b49-cfe10aef4125.png">|
 
 
 
@@ -45,6 +44,7 @@
 |Hover Text|`Total Household Donations - Med`|
 |Icon Value|
 |Image|`https://login.salesforce.com/logos/Custom/People_Yellow/logo.png`|
+|displays|<img width="28" alt="image" src="https://user-images.githubusercontent.com/122455058/228927919-f351a65b-89ba-47fb-a2bf-3bc562b9ac6f.png">
 
 
 | Fields | Value |
@@ -60,4 +60,5 @@
 |Hover Text|`Total Household Donations - Low`|
 |Icon Value|
 |Image|`https://login.salesforce.com/logos/Custom/People_Green/logo.png`|
+|Displays|<img width="27" alt="image" src="https://user-images.githubusercontent.com/122455058/228928266-35380856-ed07-4f5c-96d8-bfeafe420382.png">
 
