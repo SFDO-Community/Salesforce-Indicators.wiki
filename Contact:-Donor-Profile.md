@@ -30,3 +30,4 @@ Use this bundle when using NPSP to appear on the Contact Page to show users some
 * [[Contact: Household Total Gifts]]
 * [[Contact: Total Gifts]]
 * [[Contact: Donation Recency]]
+* [[Contact: Donation Frequency]]
