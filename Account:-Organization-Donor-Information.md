@@ -1,6 +1,7 @@
 ## Description
 
-Use this bundle to appear on Organization Account page to show users key donor information for the Organization
+Use this bundle to appear on Organization Account page to show users key donor information for the Organization.
+Intended to be used with NPSP (Non Profit Success Pack)
 
 ## Fields
 
