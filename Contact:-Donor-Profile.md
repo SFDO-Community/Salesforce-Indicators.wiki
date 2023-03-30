@@ -1,7 +1,8 @@
 
 ### Description
 
-Use this bundle when using NPSP to appear on the Contact Page to show users some key donation information
+Use this bundle to appear on the Contact Page when a contact has 1 or more total number of donations - Total Number of Donations >=1.
+It shows show users key donation information about the contact.  
 
 <img width="305" alt="image" src="https://user-images.githubusercontent.com/122455058/228901815-26d83a05-677a-4a69-9d8a-20e27c68e69c.png">
 
