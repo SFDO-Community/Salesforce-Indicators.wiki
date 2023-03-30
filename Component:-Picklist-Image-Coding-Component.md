@@ -1,13 +1,11 @@
 # Picklist Image Coding Component
+Reviewer: Maria Śliska
 
 * **Link:** https://appexchange.salesforce.com/listingDetail?listingId=a0N3A00000FKAzgUAH&tab=d
 * **Cost:** $500 USD/company/year
 * **Type:** Lightning Component (Aura / LWC) / App
 * **Level of Effort:** High
 * **Look and Feel rating:** 0
-
-## Reviewer
-* Maria Śliska
 
 ## Summary
 "Make record status clear with images on your Lightning Record Page."  
