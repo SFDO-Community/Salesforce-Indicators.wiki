@@ -8,12 +8,14 @@ Monitoring and evaluation (M&E) is a crucial process for non-profit organization
 
 *** 
 Indicators in M&E:
+
 Indicators, in terms of M&E, are specific, measurable variables that are used to track progress and assess the impact of non-profit programs. Indicators measure progress towards their goals and objectives, identify areas for improvement, and communicate their impact to stakeholders. 
 
 -> Indicators can be both quantitative (e.g., number of participants, amount of funds raised) and qualitative (e.g., participant feedback, changes in attitudes or behavior). 
 
 *** 
 Example for indicator use: Output indicators in an evaluation
+
 Output indicators are used to measure the immediate results of a project and the outputs that have been achieved. They help to determine if the project was successful in delivering its intended results, and if the outputs are consistent with the project goals and objectives. Some examples for output indicators (here a project evaluation in developmental aid):
 
 - Number of people served or reached by the project
@@ -42,8 +44,11 @@ Making indicators easily accessible and understandable can also help to ensure t
 
 ***
 What exactly would we need?
+
 Choosing appropriate indicators is important for effective monitoring and evaluation, as they should be relevant, feasible, and meaningful for the program being evaluated. We could provide the most common indicators as options and bundle them depending on different approaches, fields, goals etc.
+
 -> various indicator bundles for monitoring, and 
+
 -> various indicator bundles for evaluations 
 
 
