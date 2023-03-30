@@ -24,6 +24,8 @@ Intended to be used with NPSP (Non Profit Success Pack)
 
 ```sfdx force:cmdt:record:create --typename Indicator_Bundle__mdt --recordname NPSP_Organization_Info --label "NPSP Organization Info" sObject__c=TRUE Active__c=standard:account Card_Title__c="Funding Details" Card_Icon__c=Organization Funding Details Card_Text__c="Holds key details about the Organization" Description__c="Account"```
 
+```sfdx force:cmdt:record:create --typename Indicator_Bundle_Item__mdt --recordname NPSP_Organization_Info_Account_Rating --label "NPSP Organization Info Account Rating" Indicator_Bundle__c="NPSP Organization Info" Indicator_Item__c="Account Rating" Order__c=1```
+
 ## Indicator Items
 
 1. [Organization Giving Level](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Organization-Giving-Level)
