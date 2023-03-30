@@ -103,7 +103,7 @@ Jodie Miners   | Group Leader  | [Jodiem](https://github.com/Jodiem)    | Docume
 Tim Schug   | Code Lead | [tschug](https://github.com/tschug)                             | Coding
 Antone (Tony) Kom | Contributor | [antonekom](https://github.com/antonekom) | Font Awesome POC (#33)
 Maria Śliska | Contributor | [mmsliska](https://github.com/mmsliska) | Competitor Reviews
-Nelson Eckhardt | Code | | Code Review
+Nelson Eckhardt | Code | [naiado](https://github.com/naiado) | Code Review
 Chinmayee Pradhan | Code | [chinmayeepradhan](https://github.com/chinmayeepradhan) | Code Review
 Nash Zgonjanin | Code | [nzgonjanin](https://github.com/nzgonjanin) | Code Review
 Dianne Mishra | Code | [diannemishra](https://github.com/diannemishra) | Code Review 
