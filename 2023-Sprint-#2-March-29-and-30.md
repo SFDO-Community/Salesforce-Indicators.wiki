@@ -102,7 +102,12 @@ Full Name            | Team Role     | Github Username                          
 Jodie Miners   | Group Leader  | [Jodiem](https://github.com/Jodiem)    | Documentation and Recipes, Testing
 Tim Schug   | Code Lead | [tschug](https://github.com/tschug)                             | Coding
 Antone (Tony) Kom | Contributor | [antonekom](https://github.com/antonekom) | Font Awesome POC (#33)
-Maria Śliska | Contributor | [mmsliska](https://github.com/mmsliska) | Competitor Reviews 
+Maria Śliska | Contributor | [mmsliska](https://github.com/mmsliska) | Competitor Reviews
+Nelson Eckhardt | Code | | Code Review
+Chinmayee Pradhan | Code | [chinmayeepradhan](https://github.com/chinmayeepradhan) | Code Review
+Nash Zgonjanin | Code | [nzgonjanin](https://github.com/nzgonjanin) | Code Review
+Dianne Mishra | Code | [diannemishra](https://github.com/diannemishra) | Code Review 
+Neena Omar | Code | [neenahh](https://github.com/neenahh) | Code Review
   
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
