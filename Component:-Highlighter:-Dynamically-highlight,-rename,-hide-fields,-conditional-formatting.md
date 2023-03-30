@@ -19,7 +19,8 @@ Highlighter for Salesforce allows you to highlight, rename or hide virtually any
 
 **Weaknesses:**
 - page performance drops down to average 
-- when used on too many fields with really bright colours the page layout might be too flashy 
+- when used on too many fields with really bright colours the page layout might be too flashy  
+- works only on an object page layout
 
 ### Setup Notes
 
@@ -64,4 +65,7 @@ All works great.
 
 ### Use
 
-In my opinion, apart from the fact that it can slightly slower your page, it's a great app and can be really useful in all kinds of orgs.
+In my opinion, apart from the fact that it can slightly slower your page, it's a great app and can be really useful in all kinds of orgs.  
+Though, I would rather use Indicators as they are not as "shouty". They do show what is important / missing and do not impact the layout as much.
+Specially that end users will probably not be able to set up their own functions to use highlighter and will be left with functions set up by admin.
+I think Indicators are much more user friendly from the "viewer/user" perspective.
