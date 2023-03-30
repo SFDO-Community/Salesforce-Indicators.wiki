@@ -23,4 +23,9 @@ showing hover text:
 > 
 ![image](https://user-images.githubusercontent.com/71383648/228940867-d113409d-9927-4b82-a255-02c5079a865c.png)
 
+> Total Gifts This Year 10,000 - 50,000
+
+![image](https://user-images.githubusercontent.com/71383648/228941192-a2b0d3cb-53e7-4487-b704-35b6d2a91d41.png)
+
+
 
