@@ -1,5 +1,7 @@
 # Program and Case Management Use Cases
 
+Contributor: [Heath Parks](http://github.com/heathparks7)
+
 * Have and indicator that visualized missed classes or sessions (Each org could set the value but you could have an indicator that displays, red, yellow or green based on a numeric value that is predefined.
 * Have an indicator to note progress on a goal. (Like the SF path, but in an icon form)
 * Have indicators to visually show how many programs, services, etc a person is currently in.  (For example you could create icons for each program, service and display them on the contact record)
