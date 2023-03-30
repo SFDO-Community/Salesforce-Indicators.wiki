@@ -6,7 +6,7 @@
 * **Level of Effort:** High
 * **Look and Feel rating:** 0
 
-# Reviewer
+## Reviewer
 * Maria Śliska
 
 ## Summary
