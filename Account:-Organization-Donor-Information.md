@@ -22,7 +22,7 @@ Intended to be used with NPSP (Non Profit Success Pack)
 
 ## Code
 
-tbd
+```sfdx force:cmdt:record:create --typename Indicator_Bundle__mdt --recordname NPSP_Organization_Info --label "NPSP Organization Info" sObject__c=TRUE Active__c=standard:account Card_Title__c="Funding Details" Card_Icon__c=Organization Funding Details Card_Text__c="Holds key details about the Organization" Description__c="Account"```
 
 ## Indicator Items
 
