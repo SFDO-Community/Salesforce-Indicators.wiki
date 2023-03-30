@@ -34,7 +34,7 @@
 | Fields | Value |
 |-----------|-----------|
 |Displays|<img width="28" alt="image" src="https://user-images.githubusercontent.com/122455058/228939331-429e48c4-b90c-492a-a448-78c928038950.png">|
-|Label|`Contact RD Status - Lapsedt`|
+|Label|`Contact RD Status - Lapsed`|
 |Indicator Item Extension Name|`Contact_RD_Status_Lapsed`|
 |Priority|`2`|
 |Active|`true`|
