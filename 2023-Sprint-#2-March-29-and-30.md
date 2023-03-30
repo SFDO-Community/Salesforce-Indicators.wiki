@@ -103,13 +103,13 @@ Jodie Miners   | Group Leader  | [Jodiem](https://github.com/Jodiem)    | Docume
 Tim Schug   | Code Lead | [tschug](https://github.com/tschug)                             | Coding
 Antone (Tony) Kom | Contributor | [antonekom](https://github.com/antonekom) | Font Awesome POC (#33)
 Maria Śliska | Contributor | [mmsliska](https://github.com/mmsliska) | Competitor Reviews
-Nelson Eckhardt | Code | [naiado](https://github.com/naiado) | Code Review
+Nelson Eckhardt | Code | [NAiado](https://github.com/NAiado) | Code Review
 Chinmayee Pradhan | Code | [chinmayeepradhan](https://github.com/chinmayeepradhan) | Code Review
 Nash Zgonjanin | Code | [nzgonjanin](https://github.com/nzgonjanin) | Code Review
 Dianne Mishra | Code | [diannemishra](https://github.com/diannemishra) | Code Review, Recipes 
-Neena Omar | Code | [neenahh](https://github.com/neenahh) | Code Review
-Rachel Baker | Contributor | [drrachelbaker](https://github.com/drrachelbaker) | Use Case for Indicators
-Vicky McLaren | Contributor | [vickymcl](https://github.com/vicklymc) | Recipes
+Neena Omar | Code | [Neenahh](https://github.com/Neenahh) | Code Review
+Rachel Baker | Contributor | [DrRachelBaker](https://github.com/DrRachelBaker) | Use Case for Indicators
+Vicky McLaren | Contributor | [VickyMcL](https://github.com/VickyMcL) | Recipes
   
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
