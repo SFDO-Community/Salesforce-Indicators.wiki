@@ -47,4 +47,6 @@ You can use PNG Downloads similar to SVG, or use Documents (switch to Classic fi
 
 ### Attribution
 
-Please check the website you get the icons from for what attribution is required. See [Icons8](https://icons8.com/license), [Streamline](https://www.streamlinehq.com/license-free), [Font Awesome](https://fontawesome.com/license/free), and [The Noun Project](https://help.thenounproject.com/hc/en-us/sections/200137528-Icon-Credit-Requirements) attribution requirements. Eg stick a rich text on the home page of your Salesforce in small font. 
+Please check the website you get the icons from for what attribution is required. See [Flaticon](https://support.flaticon.com/s/article/Attribution-How-when-and-where-FI) [Icons8](https://icons8.com/license), [Streamline](https://www.streamlinehq.com/license-free), [Font Awesome](https://fontawesome.com/license/free), and [The Noun Project](https://help.thenounproject.com/hc/en-us/sections/200137528-Icon-Credit-Requirements) attribution requirements. Eg stick a rich text on the home page of your Salesforce in small font. 
+
+Most of these sites will not require attribution if you pay for the premium icons.
