@@ -8,12 +8,12 @@ Just about any other icon can be used by using the Image Option
 * There are a number of built-in icons, and the classic Sample Icons for Flag Green, Flag Red etc. See [this website](https://www.vermanshul.com/2017/10/quick-tips-salesforce-default-images.html) for a list of them all, (but this website doesn't show you the images) or [this website](http://salesforce-stuff.blogspot.com/2012/01/salesforce-images.html) (fewer, but the images are visible), but many are ugly Classic style icons
 * Grab the URL of the Logo from your company's website and use that
 * [Graphics Pack Salesforce Labs App](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N30000004cfIcEAI)
-* [Da Button Factory](https://www.clickminded.com/button-generator/)
 
 ## Icon Sites
 
 There are many third party icon sites. You can usually download these icons as PNGs or SVGs. Most of these icons, if they are allowed to be used for commercial use require Attribution, so be sure to follow their attribution guidelines, or pay for the icons you want to use. 
 
+* [Da Button Factory](https://www.clickminded.com/button-generator/)
 * [Icons8](https://icons8.com)
 * [Flat Icon](https://www.flaticon.com/)
 * [Icon Scout](https://iconscout.com/)
@@ -21,9 +21,11 @@ There are many third party icon sites. You can usually download these icons as P
 * [Font Awesome](https://fontawesome.com/) (use SVG Downloads only)
 * [Streamline](https://www.streamlinehq.com/) (use SVG or PNG Downloads only)
 
-### Using the Icons8 CDN
+### Using Icons via links
 
 When viewing an Icon in Icons8, you can click Download, and choose the Link (CDN) option. Choose 96x96 for a Large Indicators Bundle. In the "Paste this fragment into your HTML" box, just copy the URL and paste that into the Image field. This option is good because you can color the icons to the color you want. 
+
+Da Button Factory also allows you to copy a URL.
 
 **Warning! Using icons directly linked from external sites, even Salesforce may break or cause slowness in your Salesforce. Use with caution!** 
 If in doubt download the icon as an SVG and create it as a Static Resource or PNG as a document.
