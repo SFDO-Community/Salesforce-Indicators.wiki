@@ -41,9 +41,7 @@ _Remember to deploy the Static Resources when deploying the CMDT from Sandbox to
 
 You can use PNG Downloads similar to SVG, or use Documents (switch to Classic first), and upload the images into a new folder named Icons (or similar).
 
-## Warning! 
-
-**Note: We do not recommend using Salesforce Files as it is 3 extra steps to get the URL of the icon to use. 
+**Note:** We do not recommend using Salesforce Files as it is 3 extra steps to get the URL of the icon to use. 
 
 ### Attribution
 
