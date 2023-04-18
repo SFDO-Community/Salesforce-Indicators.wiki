@@ -18,15 +18,19 @@ There are many third party icon sites. You can usually download these icons as P
 * [Flat Icon](https://www.flaticon.com/)
 * [Icon Scout](https://iconscout.com/)
 * [The Noun Project](https://thenounproject.com/)
-* [Font Awesome](https://fontawesome.com/) (use SVG Downloads only). 
+* [Font Awesome](https://fontawesome.com/) (use SVG Downloads only)
+* [Streamline](https://www.streamlinehq.com/) (use SVG or PNG Downloads only)
 
 ### Using the Icons8 CDN
 
-When viewing an Icon in Icons8, you can click Download, and choose the Link (CDN) option. Choose 96x96 for a Large Indicators Bundle. In the "Paste this fragment into your HTML" box, just copy the URL and paste that into the Image field. _Remember to add the Attribution somewhere on the page - eg a Rich Text box_
+When viewing an Icon in Icons8, you can click Download, and choose the Link (CDN) option. Choose 96x96 for a Large Indicators Bundle. In the "Paste this fragment into your HTML" box, just copy the URL and paste that into the Image field. This option is good because you can color the icons to the color you want. 
 
-This option is good because you can color the icons to the color you want. 
+**Warning! Using icons directly linked from external sites, even Salesforce may break or cause slowness in your Salesforce. Use with caution!** 
+If in doubt download the icon as an SVG and create it as a Static Resource or PNG as a document.
 
 ### SVG Downloads
+
+You can do SVG downloads from most icon sites. Streamline and Icons8 allows you to download SVGs with color (see attribution). 
 
 To use and SVG file, download the SVG from the Icon site, then create a **Static Resource** In Salesforce Setup, upload the SVG file and name it YourIconSVG or similar. Then click View File and grab the URL after /resource/ eg `/resource/1668327958000/MyIconSVG` and paste that into the image field. 
 
@@ -39,5 +43,8 @@ You can use PNG Downloads similar to SVG, or use Documents (switch to Classic fi
 
 ## Warning! 
 
-**Warning! Using icons directly linked from external sites, even Salesforce may break or cause slowness in your Salesforce. Use with caution!** 
-If in doubt download the icon as an SVG and create it as a Static Resource.
+**Note: We do not recommend using Salesforce Files as it is 3 extra steps to get the URL of the icon to use. 
+
+### Attribution
+
+Please check the website you get the icons from for what attribution is required. See [Icons8](https://icons8.com/license), [Streamline](https://www.streamlinehq.com/license-free), [Font Awesome](https://fontawesome.com/license/free), and [The Noun Project](https://help.thenounproject.com/hc/en-us/sections/200137528-Icon-Credit-Requirements) attribution requirements. Eg stick a rich text on the home page of your Salesforce in small font. 
