@@ -2,7 +2,7 @@
 
 * Use Color Picker tool like [Eye Dropper](https://eyedropper.org/) on [SLDS Icons](https://www.lightningdesignsystem.com/icons/) page to pick the color of the icon you want. 
 * Use Chrome (or your browser of choice) dev tools to inspect the SLDS icons page and copy the hex color code from the source.
-* Search through the SLDS Code for [Standard Icons](https://github.com/salesforce-ux/design-system/blob/main/design-tokens/bg-standard.yml) or [Custom Icons](https://github.com/salesforce-ux/design-system/blob/main/design-tokens/bg-custom.yml) for the name of the object you want - eg ACCCOUNT = #7F8DE1.
+* Search through the SLDS Code for [Standard Icons](https://github.com/salesforce-ux/design-system/blob/main/design-tokens/bg-standard.yml) or [Custom Icons](https://github.com/salesforce-ux/design-system/blob/main/design-tokens/bg-custom.yml) for the name of the object you want - eg ACCOUNT = #7F8DE1.
 
 ## Getting Similar Colors
 
