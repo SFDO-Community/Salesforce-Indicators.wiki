@@ -1,4 +1,4 @@
-## Where do we find the Icon Colors
+## Where do we find the Icon Colors?
 
 * Use Color Picker tool like [Eye Dropper](https://eyedropper.org/) on [SLDS Icons](https://www.lightningdesignsystem.com/icons/) page to pick the color of the icon you want. 
 * Use Chrome (or your browser of choice) dev tools to inspect the SLDS icons page and copy the hex color code from the source.
