@@ -10,7 +10,7 @@ Unless you are an artist or a color theorist, don't attempt this yourself!
 
 * Use a tool like [Adobe Color](https://color.adobe.com/create/color-wheel) and find a shade of the color or another color that works well with your preferred icon color. 
 * Paste the hex colorcode into the Chrome search bar and the Chrome color picker will be displayed.
-* Use a tool like [ColorHex.com](https://www.color-hex.com/) and paste in the hex color to see shades, tints, and other color variations
+* Use a tool like [ColorHex.com](https://www.color-hex.com/) and paste in the hex color to see shades, tints, and other color variations.
 
 **Tip:!** Adobe Color has a color picker, so have SLDS icons or Salesforce in one screen and Adobe Color in another screen and pick the color from the Icon directly.  
 
