@@ -14,5 +14,5 @@ Unless you are an artist or a color theorist, don't attempt this yourself!
 
 **Tip:!** Adobe Color has a color picker, so have SLDS icons or Salesforce in one screen and Adobe Color in another screen and pick the color from the Icon directly.  
 
-__and this extra sentence just because I had to have the word colour spelled correctly somewhere on this page :)__
+_and this extra sentence just because I had to have the word colour spelled correctly somewhere on this page :)_
 
