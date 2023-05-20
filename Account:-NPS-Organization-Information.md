@@ -1,5 +1,8 @@
 ## Description
-> A Description of this Bundle
+> Use this Bundle on an NPSP Organization Page to show details about the funding status of the Organization. 
+
+![image](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/assets/2966583/2efb0383-86f5-40c0-a5da-6cdce548e5c5)
+
 
 ## Fields
 
@@ -21,7 +24,7 @@
 1. Links to Indicator Items
 
 ## Contributed By
-Name, Link
+Jenn Carniero, [jenncarneiro](https://github.com/jenncarneiro)
 
 
 
