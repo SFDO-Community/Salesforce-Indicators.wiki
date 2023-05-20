@@ -112,6 +112,7 @@ Rachel Baker | Contributor | [DrRachelBaker](https://github.com/DrRachelBaker) |
 Vicky McLaren | Contributor | [VickyMcL](https://github.com/VickyMcL) | Recipes
 Heath Parks | Contributor | [heathparks7](https://github.com/heathparks7) | Use Case for Indicators
 Jennifer Carneiro | Contributor | [jenncarneiro](https://github.com/jenncarneiro) | Recipes
+Eileen K | Contributor | [programmer2coder](https://github.com/programmer2coder) | Recipes
   
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
