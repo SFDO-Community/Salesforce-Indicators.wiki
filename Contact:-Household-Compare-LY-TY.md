@@ -74,14 +74,6 @@
 |Static Text|`↔`
 
 ## Preparation
-Create Field `Compare_LY_TY__c` on the Contact to return the values
- * Zero-Zero
- * Decrease
- * Increase
- * LYBUNT
- * Same
- * TYNLY
-Based on the fields npo02__OppAmountThisYearHH__c and npo02__OppAmountLastYearHH__c
 
 ### Custom Formula Field
 
@@ -95,6 +87,7 @@ Based on the fields npo02__OppAmountThisYearHH__c and npo02__OppAmountLastYearHH
 
 ```IF( npo02__OppAmountThisYearHH__c = 0, IF( npo02__OppAmountLastYearHH__c = 0, "Zero-Zero", "LYBUNT"), 
 IF( npo02__OppAmountLastYearHH__c = 0, "TYNLY", IF ( npo02__OppAmountThisYearHH__c > npo02__OppAmountLastYearHH__c, "Increase", IF ( npo02__OppAmountThisYearHH__c < npo02__OppAmountLastYearHH__c, "Decrease", "Same" ) ) ))```
+
 
 ## CMDT Code
 
@@ -114,4 +107,4 @@ IF( npo02__OppAmountLastYearHH__c = 0, "TYNLY", IF ( npo02__OppAmountThisYearHH_
 
 
 ## Contributed By
-Name, Link
+Eileen K, [programmer2coder](https://github.com/programmer2coder)
