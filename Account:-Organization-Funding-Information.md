@@ -20,9 +20,9 @@ Intended to be used with NPSP (Non Profit Success Pack)
 |Card Text|`Funding Details`
 |Description|`Holds key details about the Organization`
 
-## Code
+## CMDT Code
 
-```sfdx force:cmdt:record:create --typename Indicator_Bundle__mdt --recordname NPSP_Organization_Info --label "NPSP Organization Info" sObject__c=Account Active__c=TRUE Card_Title__c="Organization Funding Details" Card_Icon__c=standard:account Card_Text__c="Funding Details" Description__c="Holds key details about the Organization"```
+```sf cmdt generate record --type-name Indicator_Bundle__mdt --record-name NPSP_Organization_Info --label "NPSP Organization Info" sObject__c=Account Active__c=TRUE Card_Title__c="Organization Funding Details" Card_Icon__c=standard:account Card_Text__c="Funding Details" Description__c="Holds key details about the Organization"```
 
 ```sfdx force:cmdt:record:create --typename Indicator_Bundle_Item__mdt --recordname Organization_Giving_Level --label "Organization Giving Level" Indicator_Bundle__c="NPSP_Organization_Info" Indicator_Item__c="Organization_GIving_Level" Order__c=1```
 
