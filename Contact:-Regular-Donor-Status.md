@@ -50,4 +50,4 @@
 |Image|`https://login.salesforce.com/logos/Custom/Heart_Blue/logo.png`|
 
 ## Contributed By
-Eileen K, [programmer2coder](https://github.com/programmer2coder) 
+Vicky McLaren, [VickyMcL](https://github.com/VickyMcL)
