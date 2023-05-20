@@ -21,9 +21,17 @@ showing hover text:
 
 ## Fields
 
-| Fields | Value | Description |
-|-----------|-----------|--------------------------|
-|Field Name|`Value`|Notes|
+| Fields | Value 
+|-----------|-----------|
+|sObject|`Account`
+|Field|`npsp__Grantmaker__c`
+|Active|`true`
+|Description|`Indicates this is a Grant-Making Company Organization`
+|Hover Text|`Grant-Maker`
+|Empty Static Text Behavior|`Use Icon Only`
+|Icon Value|`custom:custom17`
+|Zero Behavior|`Treat Zeroes as Blanks`
+|Show False or Blank|`false`
 
 ## Extensions
 
@@ -33,7 +41,14 @@ showing hover text:
 
 ## Preparation
 
+Uses the NPSP Field `npsp__Grantmaker__c` so make sure that field is in use in your Org
+
 ## CMDT Code
+
+```sf cmdt generate record --type-name Indicator_Item__mdt --record-name Grant-Making_Organization --label "Grant-Making Organization" sObject__c=Account Field__c=npsp__Grantmaker__c Active__c=TRUE Description__c="Indicates this is a Grant-Making Company Organization" Hover_Text__c="Grant-Maker" Empty_Static_Text_Behavior__c="Use Icon Only" Icon_Value__c=custom:custom17  Zero_Behavior__c="Treat Zeroes as Blanks" Show_False_or_Blank__c=FALSE``` 
+
+## Notes
+* Always ensure the naming matches your Org's naming convention. the name Company is used her, but if you use Organization instead, ensure you change the labels and hovers in the Indicator to match
 
 ## Contributed By
 Jenn Carniero, [jenncarneiro](https://github.com/jenncarneiro)
