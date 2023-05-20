@@ -19,10 +19,10 @@ showing hover text:
 
 ## Fields
 
-| Fields | Value 
-|-----------|-----------|
+| Fields | Value | Notes |
+|-----------|-----------|-----------|
 |sObject|`Account`
-|Field|`npsp__Matching_Gift_Company__c`
+|Field|`npsp__Matching_Gift_Company__c`|Make sure your org uses the NPSP field npsp__Matching_Gift_Company__c|
 |Active|`true`
 |Description|`Indicates this is a Matching Gift Company`
 |Hover Text|`Matching Gift Company`
@@ -32,7 +32,7 @@ showing hover text:
 |Show False or Blank|`false`
 
 ## Preparation
-Uses the NPSP field `npsp__Matching_Gift_Company__c` so make sure that is in use in your Org.
+* Ensure the users have a way to mark this Account as a Matching Gift Organization. See [Salesforce Help Docs](https://help.salesforce.com/s/articleView?id=sfdo.NPSP_Work_with_Matching_Gifts.htm&type=5).
 
 ## CMDT Code
 
