@@ -1,15 +1,13 @@
 
-### Description
+## Description
 
-This bundle of Indicators shows users key donation information about the contact.  It is designed to be used with NPSP.
+> This bundle of Indicators shows users key donation information about the contact.  It is designed to be used with NPSP.
 Add this bundle to the Contact Lightning Page to display when Total Number of Donations >=1.
-
 
 <img src="https://user-images.githubusercontent.com/122455058/228901815-26d83a05-677a-4a69-9d8a-20e27c68e69c.png">
 
 
-
-### Fields
+## Fields
 
 | Fields | Value | 
 |-----------|-----------|
@@ -23,12 +21,20 @@ Add this bundle to the Contact Lightning Page to display when Total Number of Do
 |Description|`A Bundle to show on a Contact when using NPSP to show key donation information`
 
 
-
-### Indicator Items
+## Indicator Items
 In the order they are displayed in the Bundle:
-* [[Contact: Household Total Gifts]]
-* [[Contact: Total Gifts]]
-* [[Contact: Donation Recency]]
-* [[Contact: Donation Frequency]]
-* [[Contact: Regular Donor Status]]
-* [[Contact: Membership Status]]
+1. [[Contact: Household Total Gifts]]
+1. [[Contact: Total Gifts]]
+1. [[Contact: Donation Recency]]
+1. [[Contact: Donation Frequency]]
+1. [[Contact: Regular Donor Status]]
+1. [[Contact: Membership Status]]
+
+## CMDT Code
+
+## Notes
+
+* This is a nice use of the Action Icon in the Bundle. Unfortunately Action Icons can't be used in the Indicator Items, but they may be useful here. Just make sure your Bundles are consistent throughout your org. 
+
+## Contributed By
+Eileen K, [programmer2coder](https://github.com/programmer2coder) 
