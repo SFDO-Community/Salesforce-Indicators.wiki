@@ -1,9 +1,11 @@
-**Description**
+## Description
 
 > This Indicator shows a different colour icon depending on the Regular Donor Status of the Contact. Based on a new field added to the Contact record - Regular Donor Status.  Add your own business logic (rollup, formula, flows) to populate this field from the recurring donations object.  Does not display if Regular Donor Status is blank.
 
-**Fields**
+## In Bundle
+* [[Contact: Donor Profile]]
 
+## Fields
 | Fields | Value | 
 |-----------|-----------|
 |Label|`Contact Donation Frequency`|
@@ -12,7 +14,7 @@
 |Description|
 
 
-**Extensions**
+## Extensions
 
 | Fields | Value |
 |-----------|-----------|
@@ -47,7 +49,5 @@
 |Icon Value||
 |Image|`https://login.salesforce.com/logos/Custom/Heart_Blue/logo.png`|
 
-
-**Related Bundles:**
-* [[Contact: Donor Profile]]
-
+## Contributed By
+Eileen K, [programmer2coder](https://github.com/programmer2coder) 
