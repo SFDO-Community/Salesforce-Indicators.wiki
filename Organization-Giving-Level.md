@@ -2,14 +2,8 @@
 
 Show an icon if the Organization has donated in the past year, and on hover indicate the range 
 
-## Fields
-
-
-## Screenshots
-
 
 ![image](https://user-images.githubusercontent.com/71383648/228940443-bb2442a9-0282-4787-9d94-9974f88ec6b7.png)
-
 
 
 ![image](https://user-images.githubusercontent.com/71383648/228940523-18bd5c02-e58f-4a53-a894-ee5bf5024eab.png)
@@ -35,3 +29,42 @@ showing hover text:
 
 ![image](https://user-images.githubusercontent.com/71383648/228941888-b95f23dd-6502-4b9e-98a4-92de3982dea8.png)
 
+## Fields
+
+| Fields | Value | Description |
+|-----------|-----------|--------------------------|
+|Field Name|`Value`|Notes|
+
+## CMDT Code
+Link to the CMDT Code in the Repo
+* Bundle
+* Bundle Items
+
+## Indicator Items
+1. Links to Indicator Items
+
+## Contributed By
+Name, Link
+
+# Indicator Items
+_Page Heading_ Object: Name - Indicator Name Name eg Account: Account Rating
+
+## Fields
+
+| Fields | Value | Description |
+|-----------|-----------|--------------------------|
+|Field Name|`Value`|Notes|
+
+## Extensions
+
+| Fields | Value | Description |
+|-----------|-----------|--------------------------|
+|Field Name|`Value`|Notes|
+
+## Preparation
+
+## CMDT Code
+
+
+## Contributed By
+Jenn Carniero, [jenncarneiro](https://github.com/jenncarneiro)
