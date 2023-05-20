@@ -24,7 +24,7 @@ Intended to be used with NPSP (Non Profit Success Pack)
 
 ```sf cmdt generate record --type-name Indicator_Bundle__mdt --record-name NPSP_Organization_Info --label "NPSP Organization Info" sObject__c=Account Active__c=TRUE Card_Title__c="Organization Funding Details" Card_Icon__c=standard:account Card_Text__c="Funding Details" Description__c="Holds key details about the Organization"```
 
-```sfdx force:cmdt:record:create --typename Indicator_Bundle_Item__mdt --recordname Organization_Giving_Level --label "Organization Giving Level" Indicator_Bundle__c="NPSP_Organization_Info" Indicator_Item__c="Organization_GIving_Level" Order__c=1```
+```sf cmdt generate record --type-name Indicator_Bundle_Item__mdt --record-name NPSP_Organization_Info_Organization_GIving_Level_TY --label "NPSP Organization Info Organization GIving Level TY" Indicator_Bundle__c="NPSP Organization Info" Indicator_Item__c="Organization GIving Level TY" Order__c=1```
 
 ```sf cmdt generate record --type-name Indicator_Bundle_Item__mdt --record-name NPSP_Organization_Info_Grant-Making_Organization --label "NPSP Organization Info Grant-Making Organization" Indicator_Bundle__c="NPSP Organization Info" Indicator_Item__c="Grant-Making Organization" Order__c=2```
 
