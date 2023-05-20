@@ -28,7 +28,7 @@ Intended to be used with NPSP (Non Profit Success Pack)
 
 ```sfdx force:cmdt:record:create --typename Indicator_Bundle_Item__mdt --recordname Grant-Making_Organization --label "Grant-Making Organization" Indicator_Bundle__c="NPSP_Organization_Info" Indicator_Item__c="Grant_Making_Organization" Order__c=2```
 
-```sfdx force:cmdt:record:create --typename Indicator_Bundle_Item__mdt --recordname Matching_Organization --label "Matching Organization" Indicator_Bundle__c="NPSP_Organization_Info" Indicator_Item__c="Matching_Organization" Order__c=3```
+```sf cmdt generate record --type-name Indicator_Bundle_Item__mdt --record-name NPSP_Organization_Info_Matching_Organization --label "NPSP Organization Info Matching Organization" Indicator_Bundle__c="NPSP Organization Info" Indicator_Item__c="Matching Organization" Order__c=3```
 
 ## Indicator Items
 
