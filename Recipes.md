@@ -13,13 +13,22 @@
 * [Account: Matching Gift Organization](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Matching-Gift-Organization)
 
 # Contact
-## Bundles:
-
+## Bundles
 
 ### NPSP Specific
 * [[Contact: Donor Profile]]
 * [[Contact: Household]]
 * [[Ideas-for-Contact-Bundles]]
+
+## Indicators
+* [[Contact: Household Total Gifts]]
+* [[Contact: Total Gifts]]
+* [[Contact: Donation Recency]]
+* [[Contact: Donation Frequency]]
+* [[Contact: Regular Donor Status]]
+* [[Contact: Membership Status]]
+* [[Contact: Household Compare LY TY]]
+
 
 # Case
 
