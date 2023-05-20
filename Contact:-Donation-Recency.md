@@ -1,9 +1,11 @@
-**Description**
+## Description
 
 > This indicator shows a different colour icon depending on the number of days since the last donation. Based on the NPSP Donation Rollup - Last Donation Date (npo02__LastCloseDate__c). Add a formula field on Contact, named 'Donation Recency' with formula: TODAY()- npo02__LastCloseDate__c.  
 
-**Fields**
+## In Bundle
+* [[Contact: Donor Profile]]
 
+## Fields
 | Fields | Value | 
 |-----------|-----------|
 |Label|`Contact Donation Recency`|
@@ -12,7 +14,7 @@
 |Description|
 
 
-**Extensions**
+## Extensions
 
 | Fields | Value |
 |-----------|-----------|
@@ -63,7 +65,5 @@
 |Icon Value|`standard:thanks`
 |Image|
 
-
-**Related Bundles:**
-* [[Contact: Donor Profile]]
-
+## Contributed By
+Eileen K, [programmer2coder](https://github.com/programmer2coder) 
