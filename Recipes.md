@@ -8,7 +8,7 @@
 ## Indicators
 * [[Account: Account Type]]
 * [[Account: Account Industry]]
-* [Account: Organization Giving Level](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Organization-Giving-Level)
+* [[Account: Organization Giving Level]]
 * [Account: Grant-Making Organization](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Grant-Making-Organization)
 * [Account: Matching Gift Organization](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Matching-Gift-Organization)
 
