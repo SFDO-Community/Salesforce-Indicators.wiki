@@ -88,7 +88,6 @@
 ```IF( npo02__OppAmountThisYearHH__c = 0, IF( npo02__OppAmountLastYearHH__c = 0, "Zero-Zero", "LYBUNT"), 
 IF( npo02__OppAmountLastYearHH__c = 0, "TYNLY", IF ( npo02__OppAmountThisYearHH__c > npo02__OppAmountLastYearHH__c, "Increase", IF ( npo02__OppAmountThisYearHH__c < npo02__OppAmountLastYearHH__c, "Decrease", "Same" ) ) ))```
 
-
 ## CMDT Code
 
 ```sf cmdt generate record --type-name Indicator_Item__mdt --record-name Contact_HH_Compare_LY_TY --label "Contact HH Compare LY TY" sObject__c=Contact Field__c=Compare_LY_TY__c Active__c=TRUE Description__c="Compares npo02__OppAmountThisYearHH__c, npo02__OppAmountLastYearHH__c" Static_Text__c="" Empty_Static_Text_Behavior__c="Use Icon Only" Show_False_or_Blank__c=FALSE``` 
