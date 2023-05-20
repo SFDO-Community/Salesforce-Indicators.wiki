@@ -3,7 +3,7 @@
 * [[Account: Account Default]]
 
 ### NPSP Specific
-* [[Account:-Organization-Donor-Information]]
+* [[Account: Organization Donor Information]]
 * [[Account: NPSP Organization Funding Information]]
 
 ## Indicators
