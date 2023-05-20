@@ -45,6 +45,9 @@ showing hover text:
 
 ## CMDT Code
 
+## Notes and Ideas
+
+* You can also do different color icons for different levels of giving... with the Custom Color feature you could have a graduating color from light to dark based on value of the giving. 
 
 ## Contributed By
 Jenn Carniero, [jenncarneiro](https://github.com/jenncarneiro)
