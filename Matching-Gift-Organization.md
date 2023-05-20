@@ -40,7 +40,7 @@ Uses the NPSP field `npsp__Matching_Gift_Company__c` so make sure that is in use
 
 ## Notes
 
-* Always ensure the naming matches your Org's naming convention. the NPSP field name is Company, but if you use Organisation instead, ensure you change the labels and hovers in the Indicator to match
+* Always ensure the naming matches your Org's naming convention. the NPSP field name is Company, but if you use Organization instead, ensure you change the labels and hovers in the Indicator to match
 
 ## Contributed By
 Jenn Carniero, [jenncarneiro](https://github.com/jenncarneiro)
