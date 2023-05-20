@@ -12,7 +12,7 @@ https://login.salesforce.com/packaging/installPackage.apexp?p0=04t3x000001VXQRAA
 * Ensure that your org has My Domain available to use the Component. 
 * Grant access to System Admins only
 * Add the Component to the Lightning Page (There is a Bundle created for Leads as a demo)
-* Grant access to the Permission Set [Indicators Setup Access](Permission Set: Indicators Setup Access) for access to the Indicators Tab and extra features on [[The Key]].
+* Grant access to the [[Permission Set: Indicators Setup Access]] for access to the Indicators Tab and extra features on [[The Key]].
 
 See [Releases](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/releases) for what's in the latest release.
 
