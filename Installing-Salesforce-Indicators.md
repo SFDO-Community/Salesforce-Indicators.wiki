@@ -22,7 +22,7 @@ See [Releases](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/r
 
 ## Development and Testing Install
 
-Or alternatively use this Button to deploy as specific branch to your Salesforce org - this is useful for testing un-released features. 
+Or alternatively use this Button to deploy as specific branch to your Salesforce org - this is useful for testing un-released features. Be sure to enter main as the branch name or it will deploy the old "master" branch as default. 
 
 <a href="https://githubsfdeploy.herokuapp.com?owner=SFDO-Community-Sprints&repo=Salesforce-Indicators">
   <img alt="Deploy to Salesforce"
