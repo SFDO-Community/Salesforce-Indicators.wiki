@@ -21,10 +21,10 @@ showing hover text:
 
 ## Fields
 
-| Fields | Value 
-|-----------|-----------|
+| Fields | Value | Notes |
+|-----------|-----------|----------|
 |sObject|`Account`
-|Field|`npsp__Grantmaker__c`
+|Field|`npsp__Grantmaker__c`|Make sure your org uses the NPSP field npsp__Grantmaker__c|
 |Active|`true`
 |Description|`Indicates this is a Grant-Making Company Organization`
 |Hover Text|`Grant-Maker`
@@ -41,7 +41,7 @@ showing hover text:
 
 ## Preparation
 
-Uses the NPSP Field `npsp__Grantmaker__c` so make sure that field is in use in your Org
+* Ensure the users can check Grantmaker on the Accounts page. See [Salesforce Help Docs](https://help.salesforce.com/s/articleView?id=sfdo.NPSP_Configure_Grants.htm&type=5).
 
 ## CMDT Code
 
