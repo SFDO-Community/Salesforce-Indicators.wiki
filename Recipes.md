@@ -4,7 +4,7 @@
 
 ### NPSP Specific
 * [[Account:-Organization-Donor-Information]]
-* [[Account: NPS Organization Information]]
+* [[Account: NPSP Organization Funding Information]]
 
 ## Indicators
 * [[Account: Account Type]]
