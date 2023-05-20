@@ -36,12 +36,6 @@ showing hover text:
 
 ## Fields
 
-| Fields | Value | Description |
-|-----------|-----------|--------------------------|
-|Field Name|`Value`|Notes|
-
-## Extensions
-
 | Fields | Value | Notes 
 |-----------|-----------|---------|
 |sObject|`Account`
@@ -53,9 +47,15 @@ showing hover text:
 |Zero Behavior|`Treat Zeroes as Blanks`
 |Show False or Blank|`false`
 
+## Extensions
+
 ## Preparation
 
+* Ensure the standard NPSP rollups are working and rolling up to this field correctly.
+
 ## CMDT Code
+
+```sf cmdt generate record --type-name Indicator_Item__mdt --record-name Organization_GIving_Level_TY --label "Organization GIving Level TY" sObject__c=Account Field__c=npo02__OppAmountThisYear__c Active__c=TRUE Hover_Text__c="Donated This Year" Empty_Static_Text_Behavior__c="Use Icon Only" Icon_Value__c=custom:custom1 Zero_Behavior__c="Treat Zeroes as Blanks" Show_False_or_Blank__c=FALSE```
 
 ## Notes and Ideas
 
