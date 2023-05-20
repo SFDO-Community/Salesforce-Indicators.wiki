@@ -2,6 +2,10 @@
 
 Show an icon if the Organization has the 'Grantmaker' box checked. 
 
+## In Bundle
+
+* [[Account: Organization Funding Information]]
+
 ## Images
 
 
