@@ -1,8 +1,11 @@
-**Description**
+## Description
 
 > This indicator shows a different colour icon depending on the Membership Status of the Contact. Based on a new field added to the Contact record - 'Membership Status'.  Add your own business logic (rollup, formula, flows) to populate this field from the opportunities object, Membership record type.  Does not display if Membership Status is blank.
 
-**Fields**
+## In Bundle
+* [[Contact: Donor Profile]]
+
+## Fields
 
 | Fields | Value | 
 |-----------|-----------|
@@ -12,7 +15,7 @@
 |Description|
 
 
-**Extensions**
+## Extensions
 
 | Fields | Value |
 |-----------|-----------|
@@ -47,7 +50,5 @@
 |Icon Value||
 |Image|`https://login.salesforce.com/logos/Custom/Handshake_Blue/logo.png`|
 
-
-**Related Bundles:**
-* [[Contact: Donor Profile]]
-
+## Contributed By
+Eileen K, [programmer2coder](https://github.com/programmer2coder) 
