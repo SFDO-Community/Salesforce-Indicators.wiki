@@ -24,8 +24,8 @@
 
 ## Notes
 * Think about what other icons you could add to this Bundle to help us understand what this Contact's household means to us.
- * No. of Household Members
- * Position in the Household
+  * No. of Household Members
+  * Position in the Household
 
 ## Contributed By
 Eileen K, [programmer2coder](https://github.com/programmer2coder) 
