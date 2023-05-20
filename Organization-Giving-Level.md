@@ -35,26 +35,6 @@ showing hover text:
 |-----------|-----------|--------------------------|
 |Field Name|`Value`|Notes|
 
-## CMDT Code
-Link to the CMDT Code in the Repo
-* Bundle
-* Bundle Items
-
-## Indicator Items
-1. Links to Indicator Items
-
-## Contributed By
-Name, Link
-
-# Indicator Items
-_Page Heading_ Object: Name - Indicator Name Name eg Account: Account Rating
-
-## Fields
-
-| Fields | Value | Description |
-|-----------|-----------|--------------------------|
-|Field Name|`Value`|Notes|
-
 ## Extensions
 
 | Fields | Value | Description |
