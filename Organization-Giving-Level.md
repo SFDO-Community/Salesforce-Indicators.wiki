@@ -42,9 +42,16 @@ showing hover text:
 
 ## Extensions
 
-| Fields | Value | Description |
-|-----------|-----------|--------------------------|
-|Field Name|`Value`|Notes|
+| Fields | Value | Notes 
+|-----------|-----------|---------|
+|sObject|`Account`
+|Field|`npo02__OppAmountThisYear__c`|Make sure your org uses the NPSP field npo02__OppAmountThisYear__c|
+|Active|`true`
+|Hover Text|`Donated This Year`
+|Empty Static Text Behavior|`Use Icon Only`
+|Icon Value|`custom:custom1`
+|Zero Behavior|`Treat Zeroes as Blanks`
+|Show False or Blank|`false`
 
 ## Preparation
 
