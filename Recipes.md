@@ -14,7 +14,11 @@
 
 # Contact
 ## Bundles:
+
+
+### NPSP Specific
 * [[Contact: Donor Profile]]
+* [[Contact: Household]]
 * [[Ideas-for-Contact-Bundles]]
 
 # Case
