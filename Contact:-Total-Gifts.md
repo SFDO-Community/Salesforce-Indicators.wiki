@@ -1,8 +1,11 @@
-**Description**
+## Description
 
 > This Indicator shows a different colour icon depending on the donation total for this contact. Based on the NPSP Donation Rollup field Total Gifts.  
 
-**Fields**
+## In Bundle
+* [[Contact: Donor Profile]]
+
+## Fields
 
 | Fields | Value | 
 |-----------|-----------|
@@ -11,8 +14,7 @@
 |Field|`Total Gifts`|
 |Description|
 
-
-**Extensions**
+## Extensions
 
 | Fields | Value |
 |-----------|-----------|
@@ -28,7 +30,6 @@
 |Hover Text|`Total Donations - High`|
 |Icon Value|`standard:thanks`|
 |Image||
-
 
 
 
@@ -48,7 +49,6 @@
 |Image|
 
 
-
 | Fields | Value |
 |-----------|-----------|
 |Displays|<img width="29" alt="image" src="https://user-images.githubusercontent.com/122455058/228930960-82bea1f0-6214-41b3-8f43-3465f86317ee.png">|
@@ -64,7 +64,5 @@
 |Icon Value|`standard:portal`
 |Image|
 
-
-
-**Related Bundles:**
-* [[Contact: Donor Profile]]
+## Contributed By
+Eileen K, [programmer2coder](https://github.com/programmer2coder) 
