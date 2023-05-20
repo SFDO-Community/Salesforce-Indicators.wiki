@@ -10,7 +10,7 @@
 * [[Account: Account Industry]]
 * [[Account: Organization Giving Level]]
 * [Account: Grant-Making Organization](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Grant-Making-Organization)
-* [Account: Matching Gift Organization](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Matching-Gift-Organization)
+* [[Account: Matching Gift Organization]]
 
 # Contact
 ## Bundles
