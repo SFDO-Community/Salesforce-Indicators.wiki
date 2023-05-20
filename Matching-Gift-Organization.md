@@ -19,21 +19,28 @@ showing hover text:
 
 ## Fields
 
-| Fields | Value | Description |
-|-----------|-----------|--------------------------|
-|Field Name|`Value`|Notes|
-
-## Extensions
-
-| Fields | Value | Description |
-|-----------|-----------|--------------------------|
-|Field Name|`Value`|Notes|
+| Fields | Value 
+|-----------|-----------|
+|sObject|`Account`
+|Field|`npsp__Matching_Gift_Company__c`
+|Active|`true`
+|Description|`Indicates this is a Matching Gift Company`
+|Hover Text|`Matching Gift Company`
+|Empty Static Text Behavior|`Use Icon Only`
+|Icon Value|`custom:custom48`
+|Zero Behavior|`Treat Zeroes as Blanks`
+|Show False or Blank|`false`
 
 ## Preparation
-
+Uses the NPSP field `npsp__Matching_Gift_Company__c` so make sure that is in use in your Org.
 
 ## CMDT Code
 
+```sf cmdt generate record --type-name Indicator_Item__mdt --record-name Matching_Organization --label "Matching Organization" sObject__c=Account Field__c=npsp__Matching_Gift_Company__c Active__c=TRUE Description__c="Indicates this is a Matching Gift Company" Hover_Text__c="Matching Gift Company" Empty_Static_Text_Behavior__c="Use Icon Only" Icon_Value__c=custom:custom48 Zero_Behavior__c="Treat Zeroes as Blanks" Show_False_or_Blank__c=FALSE``` 
+
+## Notes
+
+* Always ensure the naming matches your Org's naming convention. the NPSP field name is Company, but if you use Organisation instead, ensure you change the labels and hovers in the Indicator to match
 
 ## Contributed By
 Jenn Carniero, [jenncarneiro](https://github.com/jenncarneiro)
