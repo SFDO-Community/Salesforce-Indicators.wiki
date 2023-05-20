@@ -35,6 +35,7 @@ In the order they are displayed in the Bundle:
 ## Notes
 
 * This is a nice use of the Action Icon in the Bundle. Unfortunately Action Icons can't be used in the Indicator Items, but they may be useful here. Just make sure your Bundles are consistent throughout your org. 
+* This bundle uses fields from the NPSP. Ensure you have these fields in your org, and you are using them before creating an Indicator for the field.
 
 ## Contributed By
 Vicky McLaren, [VickyMcL](https://github.com/VickyMcL)
