@@ -1,8 +1,11 @@
-**Description**
+## Description
 
 > An Indicator to show different colour icon depending on the donation total for this contact's household. Based on the NPSP Donation Rollup.  
 
-**Fields**
+## In Bundle
+* [[Contact: Donor Profile]]
+
+## Fields
 
 | Fields | Value | 
 |-----------|-----------|
@@ -12,7 +15,7 @@
 |Description|`Formula: Total Gifts on related Household.`
 
 
-**Extensions**
+## Extensions
 
 | Fields | Value |
 |-----------|-----------|
@@ -28,8 +31,6 @@
 |Hover Text|`Total Household Donations - High`|
 |Icon Value|
 |Image|`https://login.salesforce.com/logos/Custom/People_Red/logo.png`|
-
-
 
 
 | Fields | Value |
@@ -48,7 +49,6 @@
 |Image|`https://login.salesforce.com/logos/Custom/People_Yellow/logo.png`|
 
 
-
 | Fields | Value |
 |-----------|-----------|
 |Displays|<img width="27" alt="image" src="https://user-images.githubusercontent.com/122455058/228928266-35380856-ed07-4f5c-96d8-bfeafe420382.png">
@@ -65,7 +65,5 @@
 |Image|`https://login.salesforce.com/logos/Custom/People_Green/logo.png`|
 
 
-
-
-**Related Bundles:**
-* [[Contact: Donor Profile]]
+## Contributed By
+Eileen K, [programmer2coder](https://github.com/programmer2coder) 
