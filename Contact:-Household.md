@@ -14,7 +14,6 @@
 |Card Title|`Contact's Household`
 |Card Icon|`standard:contact`
 |Card Text|`Compare Last Year to This Year`
-|Description|``
 
 ## CMDT Code
 
