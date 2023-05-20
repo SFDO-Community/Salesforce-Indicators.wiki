@@ -9,7 +9,7 @@
 * [[Account: Account Type]]
 * [[Account: Account Industry]]
 * [[Account: Organization Giving Level]]
-* [Account: Grant-Making Organization](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Grant-Making-Organization)
+* [Account: Grant-Making Organization]]
 * [[Account: Matching Gift Organization]]
 
 # Contact
