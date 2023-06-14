@@ -1,6 +1,6 @@
 # Component Name
 
-* **Link:** [Appexchange or blog post](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FMpajUAD&tab=d) 
+* **Link:** [Righteous Lightning Actions](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FMpajUAD&tab=d) 
 * **Cost:** Free
 * **Type:** Lightning App with Aura Components
 * **Level of Effort:** High
@@ -16,6 +16,7 @@ But then it adds to that with highly customizable messages that can be displayed
 **Strengths:**
 - Free
 - Highly configurable
+- You can even use the configuration and code your own UI
 - Action buttons AND messages
 - Excellent language translation options
 - Can use on App Home Pages, and Record Pages
@@ -28,17 +29,23 @@ But then it adds to that with highly customizable messages that can be displayed
 - Documentation missing a few things
 - Can only use on core CRM Objects and User so that is very very limiting
 - The focus on Translations makes it unnecessarily hard to set it up simply at first
-- The documentation for the Apex Validation is not easy to follow
-- There is no documentation for how to navigate to a Component
+- Lots and lots of setup required to get a simple scenario set up 
+- It's not set up as CMDT (I can see why, but it means it's more difficult to deploy, and they will not be in your developer sandboxes)
+- There is no field validation so it's easy to type the wrong field in and not know about it except your message or Action does not display
 
 **Weird Things and Missteps:**
 - When you just set up Messages, there are a few fields visible that only relate to Actions. 
 - No tooltip on Messages other than the tooltip for the Severity Icon
 - Why have severity icon as a required field?
-- It would be great to have the icons colored for the severity - eg I can use standard:email but with a severity of warning and it colors it orange
-- The green font is weird, and it doesn't look like Salesforce
+- The green font is weird, and it doesn't look like Salesforce, and I may want red font for exceptions!
 - I would like an Icon on the Message Group
+- The panel the messages are in looks weird and not like Salesforce (It's the shadows). I would like some other options for how to display the messages
 - It's weird to crate a Page Message as "Lightning Action"
+- The documentation for the Apex Validation is not easy to follow
+- There is no documentation for how to navigate to a Component
+- Field Validations need a simple Is Null or Blank option
+- There needs to be a way to hide the page messages if all the messages are hidden (or create a message saying everything looks good)
+- It needs a "deep clone" option to clone the field and conditions
 
 
 ### Setup Notes
@@ -48,14 +55,16 @@ But then it adds to that with highly customizable messages that can be displayed
 1. Follow the documentation carefully
 1. Then play with a use case that you want to achieve
 1. Add the Objects you will use with Actions and Messages to the Righteous Lightning Actions App so you don't have to go back and forth
-1. Set up one icon or message, make sure it looks and behaves like you want, then clone from there. 
+1. Set up one icon or message, make sure it looks and behaves like you want, then clone from there.
+1. Have the Fields for the Object you are working on open in a separate tab so you can copy the field names 
 
 **Gotchas and things to note:**
 - Remember to add a Label Name and Label Value - or the Label won't display
+- I thought wow, it would be good if the icons colored for the severity - eg I can use standard:email but with a severity of warning and it colors it orange... but it does that! Just use the utility icons instead! 
 
 ## Examples Done for Testing and Evaluation
 
-Add Images and other notes about how you tested. Bullet points only
+
 
 ### Use
 
