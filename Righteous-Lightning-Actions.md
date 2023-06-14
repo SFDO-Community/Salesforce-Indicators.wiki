@@ -8,7 +8,7 @@
 
 ## Summary
 
-This is a pretty amazing app. It can do so much. Built by Mihir Gohel who is an Indian national living in Germany. 
+This is a pretty amazing app. It can do so much. Built by Mihir Gohel from Germany. 
 It's main feature is to replace Buttons on the page with nice looking customizable buttons, that have colored icons, hover text, and can navigate to Records, Flows, and externally to Salesforce. 
 
 But then it adds to that with highly customizable messages that can be displayed on the page... The Messages are similar to our Indicators. 
