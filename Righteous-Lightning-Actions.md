@@ -64,8 +64,11 @@ But then it adds to that with highly customizable messages that can be displayed
 
 ## Examples Done for Testing and Evaluation
 
+![2023-06-14_21-32-03](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/assets/2966583/66baa17c-eccc-47b7-9734-e9f2890b8a33)
 
+* The set up allows for the message to be displayed for no phone number if Home Phone OR Mobile Phone is not entered. As soon as one is entered, then the message disappears
+* There is a success message displaying once all data is entered. This is good, but it does take a lot of setup to re-create all the conditions as the opposite
 
 ### Use
 
-Any notes about ongoing use of the Component
+Look I really love this app, despite it's complexity. I would really love a combination of this app and our app for our Exceptions component. I love the way you can have formatting and links in messages. I think the UI could be tweaked a bit or made a bit more configurable (except that just makes the configuration even more challenging). I know our app is complex to set up to, but in both apps the complexity in setting this up with no code, is overshadowed by how much benefit this app (and our app) can bring to your users.
