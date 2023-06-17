@@ -82,9 +82,6 @@ showing hover text:
 
 * Ensure the standard NPSP rollups are working and rolling up to this field correctly.
 
-## Tip
-
-* Use [Tints and Shades](https://www.color-hex.com/color/ff7b84#shades-tints) of the base color in the Extensions to graduate the color deeper with higher value donations.
 
 ## CMDT Code
 
@@ -98,7 +95,8 @@ showing hover text:
 
 ## Notes and Ideas
 
-* You can also do different color icons for different levels of giving... with the Custom Color feature you could have a graduating color from light to dark based on value of the giving. 
+* You can also do different color icons for different levels of giving... with the Custom Color feature you could have a graduating color from light to dark based on value of the giving. Eg Use [Tints and Shades](https://www.color-hex.com/color/ff7b84#shades-tints) to find the graduations of the base color. 
+* You also might want the icon to be green for money, or maybe the color that matches your main appeal color scheme. 
 
 ## Contributed By
 Jenn Carniero, [jenncarneiro](https://github.com/jenncarneiro)
