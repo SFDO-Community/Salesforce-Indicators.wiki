@@ -82,6 +82,10 @@ showing hover text:
 
 * Ensure the standard NPSP rollups are working and rolling up to this field correctly.
 
+## Tip
+
+* Use [Tints and Shades](https://www.color-hex.com/color/ff7b84#shades-tints) of the base color in the Extensions to graduate the color deeper with higher value donations.
+
 ## CMDT Code
 
 ```sf cmdt generate record --type-name Indicator_Item__mdt --record-name Organization_GIving_Level --label "Organization GIving Level" sObject__c=Account Field__c=npo02__OppAmountThisYear__c Active__c=TRUE Hover_Text__c="Donated This Year" Empty_Static_Text_Behavior__c="Use Icon Only" Icon_Value__c=custom:custom1 Zero_Behavior__c="Treat Zeroes as Blanks" Show_False_or_Blank__c=FALSE```
