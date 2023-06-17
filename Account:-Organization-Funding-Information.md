@@ -26,7 +26,7 @@ Intended to be used with NPSP (Non Profit Success Pack)
 
 ```sf cmdt generate record --type-name Indicator_Bundle_Item__mdt --record-name NPSP_Organization_Info_GIving_Level_TY --label "NPSP Organization Info GIving Level TY" Indicator_Bundle__c="NPSP Organization Info" Indicator_Item__c="Organization GIving Level TY" Order__c=1```
 
-```sf cmdt generate record --type-name Indicator_Bundle_Item__mdt --record-name NPSP_Organization_Info_Grant-Making --label "NPSP Organization Info Grant-Making" Indicator_Bundle__c="NPSP Organization Info" Indicator_Item__c="Grant-Making Organization" Order__c=2```
+```sf cmdt generate record --type-name Indicator_Bundle_Item__mdt --record-name NPSP_Organization_Info_Grant_Making --label "NPSP Organization Info Grant Making" Indicator_Bundle__c="NPSP Organization Info" Indicator_Item__c="Grant-Making Organization" Order__c=2```
 
 ```sf cmdt generate record --type-name Indicator_Bundle_Item__mdt --record-name NPSP_Organization_Info_Matching --label "NPSP Organization Info Matching" Indicator_Bundle__c="NPSP Organization Info" Indicator_Item__c="Matching Organization" Order__c=3```
 
