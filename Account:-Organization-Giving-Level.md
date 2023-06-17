@@ -86,11 +86,11 @@ showing hover text:
 
 ```sf cmdt generate record --type-name Indicator_Item__mdt --record-name Organization_GIving_Level_TY --label "Organization GIving Level TY" sObject__c=Account Field__c=npo02__OppAmountThisYear__c Active__c=TRUE Hover_Text__c="Donated This Year" Empty_Static_Text_Behavior__c="Use Icon Only" Icon_Value__c=custom:custom1 Zero_Behavior__c="Treat Zeroes as Blanks" Show_False_or_Blank__c=FALSE```
 
-```sf cmdt generate record --type-name Indicator_Item_Extension__mdt --record-name Org_Giving_10-50K --label "Org Giving 10-50K" Indicator_Item__c="Organization_GIving_Level" Active__c=TRUE Minimum__c=10000 Maximum__c=50000 Priority__c=1 Hover_Text__c="Donated 10K-50K"  Icon_Value__c=custom:custom1```
+```sf cmdt generate record --type-name Indicator_Item_Extension__mdt --record-name Org_Giving_1050K --label "Org Giving 1050K" Indicator_Item__c="Organization_GIving_Level" Active__c=TRUE Minimum__c=10000 Maximum__c=50000 Priority__c=1 Hover_Text__c="Donated 10K-50K"  Icon_Value__c=custom:custom1```
 
-```sf cmdt generate record --type-name Indicator_Item_Extension__mdt --record-name Org_Giving_50-100K --label "Org Giving 50-100K" Indicator_Item__c="Organization_GIving_Level" Active__c=TRUE Minimum__c=50000 Maximum__c=100000 Priority__c=2 Hover_Text__c="Donated 50K-100K"  Icon_Value__c=custom:custom1``` 
+```sf cmdt generate record --type-name Indicator_Item_Extension__mdt --record-name Org_Giving_50100K --label "Org Giving 50100K" Indicator_Item__c="Organization_GIving_Level" Active__c=TRUE Minimum__c=50000 Maximum__c=100000 Priority__c=2 Hover_Text__c="Donated 50K-100K"  Icon_Value__c=custom:custom1``` 
 
-```sf cmdt generate record --type-name Indicator_Item_Extension__mdt --record-name Org_Giving_100K+ --label "Org Giving 100K+" Indicator_Item__c="Organization_GIving_Level" Active__c=TRUE Minimum__c=100000 Maximum__c= Priority__c=3 Hover_Text__c="Donated 100K+" Icon_Value__c=custom:custom1```
+```sf cmdt generate record --type-name Indicator_Item_Extension__mdt --record-name Org_Giving_100K --label "Org Giving 100K Plus" Indicator_Item__c="Organization_GIving_Level" Active__c=TRUE Minimum__c=100000 Maximum__c= Priority__c=3 Hover_Text__c="Donated 100K+" Icon_Value__c=custom:custom1```
 
 ## Notes and Ideas
 
