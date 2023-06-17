@@ -52,6 +52,7 @@ _Tip! If you don't see the **Indicator Settings** Tab, then ensure you have gran
 * Don't get too colorful - you can really make a mess. But use specific brand icons or colors for different brands in your company for example
 * See [[Icon Tips]] for more Icon ideas and tips
 * See [[Fields and Formulas Tips]] for tips on creating new Fields to use in your Indicators
+* See [[Icon Colors]] for tips on creating colorful icons
 
 ## Rules
 _This section needs to be expanded upon_
