@@ -9,7 +9,7 @@
 * [[Account: Account Type]]
 * [[Account: Account Industry]]
 * [[Account: Organization Giving Level]]
-* [Account: Grant-Making Organization]]
+* [[Account: Grant-Making Organization]]
 * [[Account: Matching Gift Organization]]
 
 # Contact
