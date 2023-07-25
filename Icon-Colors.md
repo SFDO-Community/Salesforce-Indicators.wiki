@@ -15,7 +15,7 @@ Unless you are an artist or a color theorist, don't attempt this yourself!
 **Tip:!** Adobe Color has a color picker, so have SLDS icons or Salesforce in one screen and Adobe Color in another screen and pick the color from the Icon directly.  
 
 ## Accessibility
-As we know by the changes to the Salesforce colors in Summer '23 (that orange is terrible!), accessibility for different vision levels is really important, and colors are one of the big culprits of making things less accessible. So use the excellent website [whocanuse.com](https://www.whocanuse.com/) to find out if your favorite color is going to be OK for all your users. Set the font to at least 30px and bold to simulate what an icon would look like. 
+As we know by the changes to the Salesforce colors in Summer '23 (that orange is terrible!), accessibility for different vision levels is really important, and colors are one of the big culprits of making things less accessible. So use the excellent website [whocanuse.com](https://www.whocanuse.com/) to find out if your favorite color is going to be OK for all your users. Set the font to at least 30px and bold to simulate what an icon would look like. Another option is to take a screen shot of your page, stick it in a public google doc, and run the whole page through [https://www.toptal.com/designers/colorfilter](https://www.toptal.com/designers/colorfilter).
 
 _and this extra sentence just because I had to have the word colour and favourite spelled correctly somewhere on this page :)_
 
