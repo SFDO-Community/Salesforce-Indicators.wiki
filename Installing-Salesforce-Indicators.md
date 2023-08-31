@@ -1,6 +1,24 @@
+## Production or Sandbox
+Prior to the official release of Salesforce Indicators you can install the package directly from the links here:
+
+https://github.com/SFDO-Community/Salesforce-Indicators/releases/tag/release%2F0.1.0.3
+
+After install:
+* Assign the Permission Set "Indicators Setup Access" to your user.
+* Go to the Tab **Indicators Setup** 
+* Use the New button to add a new [Indicator Bundle](Indicator-Bundle)
+* Use the New button to add a new [Indicator Item](Indicator-Item), and continue to add more Items
+* Use the New button to add a new [Indicator Bundle](Indicator-Bundle-Items) Item to link the Bundle to the Item
+* Optionally use the New button to add a new [Indicator Item Extension](Extensions) to an existing Item
+* Go to the Lightning Page of the Object you created the Bundle for, and drag the **Indicator Bundle** (in the Custom - Managed list) onto the page, then choose the Bundle to display.
+
+For any help or comments, please ask a question on our [Trailblazer Community Group Page](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4)
+
+
+
 ## Development and Testing Install
 
-For now, you can download the repo into VSCode and deploy from there, or use this Button to deploy a specific branch to your Salesforce org - this is useful for testing un-released features. Be sure to enter main as the branch name or it will deploy the old "master" branch as default. 
+Only use this if you want to test an upcoming feature in a sandbox or scratch org. You can download directly from the repo into VSCode and deploy from there, or use this Button to deploy a specific branch to your Salesforce org. Be sure to enter main as the branch name or it will deploy the old "master" branch as default. 
 
 <a href="https://githubsfdeploy.herokuapp.com/?owner=SFDO-Community-Sprints&repo=Salesforce-Indicators&ref=main">
   <img alt="Deploy to Salesforce"
@@ -11,5 +29,6 @@ The Component will be installed as a custom component, which you can modify if n
 
 * If deploying to a scratch org, remember to select the "Deploy to Sandbox" option.
 * Assign the Permission Set "Indicators Setup Access" to your user.
-* Go to the Lead Lightning Page and drag the Indicator bundle onto the page, then choose a Bundle.
+* Set up the Metadata as needed
+* Go to the Lightning Page and drag the Indicator bundle onto the page, then choose a Bundle.
 * If you need to uninstall, you need to remove the component and code manually. 
