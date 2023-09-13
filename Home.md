@@ -1,6 +1,12 @@
 # Indicators Lightning Web Component
 
-Bring some colour and visibility to the data on your Lightning Pages. Allow users to see at a glance what this record is about and what it's status is. This component is highly customisable and can be used in many record pages. 
+Bring some color and visibility to the data on your Lightning Pages. Allow users to see at a glance what this record is about and what it's status is. This component is highly customisable and can be used in many record pages. 
+
+We are almost ready for release. The code is ready, and the component can be used in sandbox or production orgs right now! 
+* Install the managed package for Salesforce Indicators from the [Installation](../../wiki/Installing-Salesforce-Indicators) page.
+* For any help or comments, please ask a question on our [Trailblazer Community Group Page](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4?tab=discussion).
+* Come, join us at the [Chicago Sprint](https://sfdo-community-sprints.github.io/docs/sprints/2023-10-3031-Sprint/) to help make Salesforce Indicators even better.
+
 
 The Main Component is the [[Indicator Bundle]] Component.
 
