@@ -2,6 +2,7 @@
 * [Is Salesforce Indicators affordable?](#is-salesforce-indicators-affordable)
 * [Can I use Salesforce Indicators today?](#can-i-use-salesforce-indicators-today)
 * [How is the Component Built?](#how-is-the-salesforce-indicators-built)
+* [What Permissions do I need to create Indicators?](#what-permissions-do-i-need-to-create-Indicators)
 * [Who created Salesforce Indicators?](#who-created-salesforce-indicators)
 * [What is the Salesforce.org Commons Program?](#what-is-the-salesforceorg-commons-program)
 * [How can I suggest new features?](#how-can-i-suggest-new-features)
@@ -16,6 +17,9 @@ Yes! Any organization using Salesforce can install Salesforce Indicators today. 
 
 ### How is the Salesforce Indicators Built? 
 We have a detailed architecture guide over at [[Salesforce Indicators Developer Guide]]. 
+
+### What Permissions do I need to create Indicators? 
+See the [[Permissions]] page for more information. 
 
 ### Who created Salesforce Indicators?
 Well that is a long story over many years with involvement from many people... head over to [Contributions and Acknowledgments](Contributions-and-Acknowledgments#history-of-the-idea-of-the-indicators-component) to learn more.
