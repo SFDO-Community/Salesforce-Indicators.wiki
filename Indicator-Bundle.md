@@ -1,15 +1,15 @@
 # Getting Started with the Indicator Bundle
 
-## Prerequisites
+### Prerequisites
 
 * Assign the Permission Set `Indicators Setup Access` to your user and any Admins that are going to be creating Custom Metadata records.
 
-## Add a new Indicator Bundle
+### Add a new Indicator Bundle
 
 * Go to the Tab **Indicators Setup**: 
 * Use the New button to add a new [Indicator Bundle](Indicator-Bundle)
 
-## Edit an existing Indicator Bundle
+### Edit an existing Indicator Bundle
 
 * Go to the Tab **Indicators Setup**: 
   * Choose the Indicator Bundle from the drop down list. The existing bundle details will be displayed
