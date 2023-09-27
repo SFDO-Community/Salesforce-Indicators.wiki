@@ -80,7 +80,7 @@ The modal used to display the Key component associated with the Indicator Bundle
 ### Indicator Bundle Item
 The image/avatar depicting a field value used by the Indicator Bundle and the Indicator Key Row components. 
 
-![image](https://github.com/SFDO-Community/Salesforce-Indicators/assets/2966583/355ecb64-0209-4e95-bf83-d461078aea6b)
+![image](https://github.com/SFDO-Community/Salesforce-Indicators/assets/2966583/8e37df18-5951-47c4-8c91-66bddb064413)
  
 ![image](https://github.com/SFDO-Community/Salesforce-Indicators/assets/2966583/368e956f-b92c-465d-be10-f187525688a6)
 
