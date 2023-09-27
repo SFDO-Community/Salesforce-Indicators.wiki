@@ -22,7 +22,8 @@ In its simplest form, it would appear as:
 
 
 Or as detailed as:
-```Indicator_Bundle__mdt specificInactiveBundle = Build.aBundle()
+```
+Indicator_Bundle__mdt specificInactiveBundle = Build.aBundle()
      .asInactive()
      .withDevname('demo_inactive_bundle')
      .withCardIcon('custom:custom10')
@@ -31,7 +32,6 @@ Or as detailed as:
      .withSObject('MyCustomObject__c')
      .build();
 ```
-
 ### Cmdt
 Custom metadata types (CMDT) are retrieved via methods or maps through the `Cmdt` class.
 
