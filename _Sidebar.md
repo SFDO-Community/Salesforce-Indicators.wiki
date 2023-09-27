@@ -2,6 +2,8 @@
 # [[Why Salesforce Indicators]]
 ## [[Videos of Indicators in Action]]
 # [[Installing Salesforce Indicators]]
+# [FAQs](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Frequently-Asked-Questions)
+## [Developers Guide](Salesforce-Indicators-Developer-Guide)
 # [[The Components]]
 ## [[Indicator Bundle]]
 ### [[Indicator Item]]
@@ -12,8 +14,6 @@
 # [Cookbook and Examples](Cookbook)
 ## [[Recipes]]
 ## [Other Apps and Components to Enhance Your Org](Other-Apps-and-Components-to-Enhance-Your-Org)
-# [FAQs](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Frequently-Asked-Questions)
-## [Developers Guide](Salesforce-Indicators-Developer-Guide)
 # [[Contributions and Acknowledgments]]
 # [[SFDO Sprints]]
 ## [[How to Volunteer]]
