@@ -1,3 +1,12 @@
+# Set up your Custom Metadata records
+
+* Assign the Permission Set "Indicators Setup Access" to your user and any Admins that are going to be creating Custom Metadata recordds.
+* Go to the Tab **Indicators Setup** 
+* Use the New button to add a new [Indicator Bundle](Indicator-Bundle)
+* Use the New button to add a new [Indicator Item](Indicator-Item), and continue to add more Items
+* Use the New button to add a new [Indicator Bundle](Indicator-Bundle-Items) Item to link the Bundle to the Item
+* Optionally use the New button to add a new [Indicator Item Extension](Extensions) to an existing Item
+
 # Getting Started with the Indicator Bundle
 
 * Edit your Lightning Record Page (eg Lead), and add the **Indicator Bundle** Component by dragging it to the desired location
@@ -6,7 +15,8 @@
 
 _Don't forget to Save and Activate the Lightning Page_
 
-* Edit the Settings in CMDT:
+
+<!--* Edit the Settings in CMDT:
   * Navigate to Salesforce **Setup** > **Custom Metadata Types**
   * Scroll to **Indicator Bundles** and click **Manage Records**
   * Click **Edit** next to the Bundle you want
@@ -16,7 +26,7 @@ _Don't forget to Save and Activate the Lightning Page_
   * Click the link on the Bundle or Indicator you want to edit
   * Click the link on the Object Name to go to the list of Objects and add new Custom Metadata records
 
-_Tip! If you don't see the **Indicator Settings** Tab, then ensure you have granted your user the `Indicators` Permission Set_.
+_Tip! If you don't see the **Indicator Settings** Tab, then ensure you have granted your user the `Indicators` Permission Set_.-->
 
 ## Create an Indicator Bundle
 |Field|Example Value|Description|Tip|
