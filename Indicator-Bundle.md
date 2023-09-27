@@ -1,8 +1,7 @@
 # Getting Started with the Indicator Bundle
 
-### Prerequisites
-
-* Assign the Permission Set `Indicators Setup Access` to your user and any Admins that are going to be creating Custom Metadata records.
+> [!Prerequisites]
+Assign the Permission Set `Indicators Setup Access` to your user and any Admins that are going to be creating Custom Metadata records.
 
 ### Add a new Indicator Bundle
 
@@ -62,4 +61,5 @@ After the Indicator Bundle, Indicator Items, and Indicator Bundle Items CMDT rec
 * Choose the Indicator Bundle to show on the Page (eg Account Company Details). Ensure it is the correct Bundle to display for that Object
 * Choose the Icon Size and Shape to display for this Bundle
 
-_Don't forget to Save and Activate the Lightning Page_
+> [!REMEMBER]
+Remember to Save and Activate the Lightning Page!
