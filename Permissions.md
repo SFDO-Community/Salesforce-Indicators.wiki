@@ -7,7 +7,8 @@
 
 ## Salesforce Indicators Permission Set
 
-* Assign the 'Indicators Setup Access` permission set to any users.
+* Assign the `Indicators Setup Access` permission set to any users.
+  * This grants access to the Indicators Setup Tab.
 
 ## User Permissions
 
