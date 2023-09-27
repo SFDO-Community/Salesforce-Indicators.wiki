@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-* Assign the Permission Set "Indicators Setup Access" to your user and any Admins that are going to be creating Custom Metadata records.
+* Assign the Permission Set `Indicators Setup Access` to your user and any Admins that are going to be creating Custom Metadata records.
 
 ## Add a new Indicator Bundle
 
