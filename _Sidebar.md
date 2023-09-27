@@ -3,6 +3,7 @@
 ## [[Videos of Indicators in Action]]
 # [[Installing Salesforce Indicators]]
 # [FAQs](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Frequently-Asked-Questions)
+## [[Permissions]]
 ## [Developers Guide](Salesforce-Indicators-Developer-Guide)
 # [[The Components]]
 ## [[Indicator Bundle]]
