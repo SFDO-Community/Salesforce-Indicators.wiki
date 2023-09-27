@@ -12,7 +12,8 @@
 # [Cookbook and Examples](Cookbook)
 ## [[Recipes]]
 ## [Other Apps and Components to Enhance Your Org](Other-Apps-and-Components-to-Enhance-Your-Org)
-# [[FAQs]]
+# [FAQs](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Frequently-Asked-Questions)
+## [Developers Guide](Salesforce-Indicators-Developer-Guide)
 # [[Contributions and Acknowledgments]]
 # [[SFDO Sprints]]
 ## [[How to Volunteer]]
