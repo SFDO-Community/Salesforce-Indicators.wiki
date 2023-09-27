@@ -6,12 +6,12 @@
 
 ## Add a new Indicator Bundle
 
-* Go to the Tab **Indicators Setup** 
+* Go to the Tab **Indicators Setup**: 
 * Use the New button to add a new [Indicator Bundle](Indicator-Bundle)
 
 ## Edit an existing Indicator Bundle
 
-* Go to the Tab **Indicators Setup** 
+* Go to the Tab **Indicators Setup**: 
   * Choose the Indicator Bundle from the drop down list. The existing bundle details will be displayed
   * Click the **Edit Bundle** button
 
