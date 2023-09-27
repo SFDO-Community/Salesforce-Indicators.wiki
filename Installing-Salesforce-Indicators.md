@@ -1,6 +1,6 @@
 ## Production or Sandbox
 
-Install Salesforce Indicators from the Salesforce.org Install page [https://install.salesforce.org/products/indicators/latest]
+Install Salesforce Indicators from the Salesforce.org Install page [install.salesforce.org/products/indicators](https://install.salesforce.org/products/indicators/latest)
 
 (You can find the other [Open Source Commons](https://install.salesforce.org/products#open-source-commons) apps there too).
 
