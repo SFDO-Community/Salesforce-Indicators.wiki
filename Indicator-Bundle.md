@@ -1,6 +1,6 @@
 # Getting Started with the Indicator Bundle
 
-:grey_exclamation: Assign the Permission Set `Indicators Setup Access` to any users that are going to be creating Custom Metadata records. See [[Permissions]].
+See [[Permissions]] for permissions needed, and pre-requisites to get started.
 
 ### Add a new Indicator Bundle
 
