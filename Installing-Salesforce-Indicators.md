@@ -1,7 +1,9 @@
 ## Production or Sandbox
-Prior to the official release of Salesforce Indicators you can install the package directly from the links here:
 
-https://github.com/SFDO-Community/Salesforce-Indicators/releases/tag/release%2F0.1.0.3
+Install Salesforce Indicators from the Salesforce.org Install page [https://install.salesforce.org/products/indicators/latest]
+
+(You can find the other [Open Source Commons](https://install.salesforce.org/products#open-source-commons) apps there too).
+
 Choose to install for Admins only
 
 After install:
