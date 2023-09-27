@@ -12,7 +12,7 @@
 Salesforce Indicators is Free! 
 
 ### Can I use Salesforce Indicators today?
-Yes! Any organization using Salesforce can install Salesforce Indicators today. Salesforce Indicators is currently in “soft launch”, and will be publicly announced by Salesforce.org and the Commons program soon.
+Yes! Any organization using Salesforce can install Salesforce Indicators today. Salesforce Indicators is currently in “soft launch”, and will be publicly announced by Salesforce.org and the Commons program soon. See [[Installing Salesforce Indicators]] to install the app.
 
 ### How is the Salesforce Indicators Built? 
 We have a detailed architecture guide over at [[Salesforce Indicators Developer Guide]]. 
