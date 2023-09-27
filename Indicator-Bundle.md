@@ -61,5 +61,5 @@ After the Indicator Bundle, Indicator Items, and Indicator Bundle Items CMDT rec
 * Choose the Indicator Bundle to show on the Page (eg Account Company Details). Ensure it is the correct Bundle to display for that Object
 * Choose the Icon Size and Shape to display for this Bundle
 
-> [!ACTIVATE]
+> [!WARNING]
 > Remember to Save and Activate the Lightning Page!
