@@ -15,7 +15,7 @@ After install:
 * Optionally use the New button to add a new [Indicator Item Extension](Extensions) to an existing Item
 * Go to the Lightning Page of the Object you created the Bundle for, and drag the **Indicator Bundle** (in the Custom - Managed list) onto the page, then choose the Bundle to display.
 
-For any help or comments, please ask a question on our [Trailblazer Community Group Page](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4)
+For any help or comments, please ask a question on our [Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4)
 
 
 
