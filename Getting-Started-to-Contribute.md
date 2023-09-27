@@ -48,3 +48,17 @@ If you are coming to a sprint, we don't want you to get discouraged because one 
     2. For tips for others on how to get any of the dev environments set up, then please modify this document to add any hints and tips. 
 
 ## Hints and Tips for Devs
+
+To test a branch in a Sandbox, developer, or scratch org, you can download directly from the repo into VSCode and deploy from there, or use this Button to deploy a specific branch to your Salesforce org. Be sure to enter `main` as the branch name or it will deploy the old "master" branch as default. 
+
+<a href="https://githubsfdeploy.herokuapp.com/?owner=SFDO-Community-Sprints&repo=Salesforce-Indicators&ref=main">
+  <img alt="Deploy to Salesforce"
+       src="https://raw.githubusercontent.com/afawcett/githubsfdeploy/master/deploy.png">
+</a>
+
+* If deploying to a scratch org, remember to select the "Deploy to Sandbox" option.
+* Assign the Permission Set "Indicators Setup Access" to your user.
+* Set up the Metadata as needed
+* Go to the Lightning Page and drag the Indicator bundle onto the page, then choose a Bundle.
+* If you need to uninstall, you need to remove the component and code manually. 
+
