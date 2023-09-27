@@ -1,1 +1,1 @@
-* [[How the Component is Built]]
+* [How the Component is Built](Architecture-of-Salesforce-Indicators)
