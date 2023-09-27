@@ -1,6 +1,6 @@
 # Getting Started with the Indicator Bundle
 
-:grey_exclamation: rembember to assign the Permission Set `Indicators Setup Access` to any users that are going to be creating Custom Metadata records. See [[Permissions]].
+:grey_exclamation: Assign the Permission Set `Indicators Setup Access` to any users that are going to be creating Custom Metadata records. See [[Permissions]].
 
 ### Add a new Indicator Bundle
 
@@ -60,4 +60,4 @@ After the Indicator Bundle, Indicator Items, and Indicator Bundle Items CMDT rec
 * Choose the Indicator Bundle to show on the Page (eg Account Company Details). Ensure it is the correct Bundle to display for that Object
 * Choose the Icon Size and Shape to display for this Bundle
 
-:exclamation: Remember to Save and Activate the Lightning Page!_
+:exclamation: Remember to Save and Activate the Lightning Page!
