@@ -5,8 +5,8 @@
 * [Who created Salesforce Indicators?](#who-created-salesforce-indicators)
 * [What is the Salesforce.org Commons Program?](#what-is-the-salesforceorg-commons-program)
 * [How can I suggest new features?](#how-can-i-suggest-new-features)
-* [How can I share my skills and contribute to Salesforce Indicators?](how-can-i-share-my-skills-and-contribute-to-Salesforce-indicators)
-* [How do I get support for Salesforce Indicators?](how-do-i-get-support-for-salesforce-indicators)
+* [How can I share my skills and contribute to Salesforce Indicators?](#how-can-i-share-my-skills-and-contribute-to-salesforce-indicators)
+* [How do I get support for Salesforce Indicators?](#how-do-i-get-support-for-salesforce-indicators)
 
 ### Is Salesforce Indicators affordable?
 Salesforce Indicators is Free! 
