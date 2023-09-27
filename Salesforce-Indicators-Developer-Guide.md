@@ -29,7 +29,8 @@ Or as detailed as:
      .withCardText('This was an example of an inactive bundle')
      .withCardTitle('Demo Inactive')
      .withSObject('MyCustomObject__c')
-     .build();```
+     .build();
+```
 
 ### Cmdt
 Custom metadata types (CMDT) are retrieved via methods or maps through the `Cmdt` class.
