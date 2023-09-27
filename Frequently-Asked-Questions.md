@@ -1,7 +1,7 @@
 ## Frequently Asked Questions
 * [Is Salesforce Indicators affordable?](#is-salesforce-indicators-affordable)
-* [Can I use Salesforce Indicators today?](can-i-use-salesforce-indicators-today)
-* [How is the Component Built?](#how-is-salesforce-indicators-built)
+* [Can I use Salesforce Indicators today?](#can-i-use-salesforce-indicators-today)
+* [How is the Component Built?](#how-is-the-salesforce-indicators-built)
 * [Who created Salesforce Indicators?](#who-created-salesforce-indicators)
 * [What is the Salesforce.org Commons Program?](#what-is-the-salesforce-org-commons-program)
 * [How can I suggest new features?](#how-can-i-suggest-new-features)
