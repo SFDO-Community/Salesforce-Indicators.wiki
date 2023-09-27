@@ -63,3 +63,7 @@ After the Indicator Bundle, Indicator Items, and Indicator Bundle Items CMDT rec
 
 > [!WARNING]
 > Remember to Save and Activate the Lightning Page!
+
+
+> [!WARNING]
+> Critical content demanding immediate user attention due to potential risks.
