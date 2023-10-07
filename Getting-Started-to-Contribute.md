@@ -6,7 +6,7 @@ If you are coming to a sprint, we don't want you to get discouraged because one 
 
 # Admin Focused Contributions
 
-1. Get to know [Salesforce Indicators](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki) (check the [YouTube video[(https://www.youtube.com/watch?v=kHNh1v1CdA4) on that link)
+1. Get to know [Salesforce Indicators](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki) (check the [YouTube video](https://www.youtube.com/watch?v=kHNh1v1CdA4) on that page.
 2. Get an org set up. Preferably NPSP
     1. Install NPSP in a Trailhead Playground
         1. [Trailhead: Install Nonprofit Success Pack (NPSP) into a Trailhead Playground](https://trailhead.salesforce.com/content/learn/projects/install-nonprofit-success-pack-into-a-trailhead-playground)
