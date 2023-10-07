@@ -1,8 +1,8 @@
-# Indicators Lightning Web Component
+# Salesforce Indicators Lightning Web Component
 
-Bring some color and visibility to the data on your Lightning Pages. Allow users to see at a glance what this record is about and what it's status is. This component is highly customizable and can be used in many record pages. 
+Bring some color and visibility to the data on your Lightning Pages. Salesforce Indicators is a Lightning Web Component that when placed on a Lightning Record Page allows users to see key data points of the record at a glance with colorful and graphical icons. This component is highly customizable and can be used in many record pages. 
 
-* Install the managed package for Salesforce Indicators from the [Installation](Installing-Salesforce-Indicators) page.
+* [Install Salesforce Indicators](https://install.salesforce.org/products/indicators).
 * For any help or comments, please ask a question on our [Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4?tab=discussion).
 * Come, join us at the [Chicago Sprint](https://sfdo-community-sprints.github.io/docs/sprints/2023-10-3031-Sprint/) to help make Salesforce Indicators even better.
 
