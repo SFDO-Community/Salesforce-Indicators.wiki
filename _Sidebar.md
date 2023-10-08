@@ -17,6 +17,7 @@
 ## [[Recipes]]
 ## [Other Apps and Components to Enhance Your Org](Other-Apps-and-Components-to-Enhance-Your-Org)
 # [[Contributions and Acknowledgments]]
+## [[Salesforce Indicators Brag Book]]
 # [[SFDO Sprints]]
 ## [[How to Volunteer]]
 ## [[Getting Started to Contribute]]
