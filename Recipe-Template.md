@@ -15,11 +15,6 @@ _Page Heading_ Object: Name - Bundle Name eg Account: Default Indicators
 |-----------|-----------|--------------------------|
 |Field Name|`Value`|Notes|
 
-## CMDT Code
-Link to the CMDT Code in the Repo
-* Bundle
-* Bundle Items
-
 ## Indicator Items
 1. Links to Indicator Items
 
@@ -56,9 +51,6 @@ Details of any formula fields needed for this Indicator.
 ```OR(ISPICKVAL(Status,"Active"),ISPICVAL(Status,"Expiring"))```
 
 _Hint Create a DLRS Recipe or link to a DLRS recipe if using a DLRS rollup. OR just note something like ```Rollup Count of Case.ID to Contact.NumCases__c```_
-
-## CMDT Code
-Link to the CMDT Code in the Repo
 
 ## Contributed By
 Name, Link
