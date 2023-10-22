@@ -8,3 +8,6 @@ Reviews of other components that allow you to decorate and enhance your Lightnin
 * [Picklist Image Coding Component](Component%3A-Picklist-Image-Coding-Component)
 * [Highlighter: Dynamically highlight, rename, hide fields, conditional formatting](Component%3A-Highlighter%3A-Dynamically-highlight,-rename,-hide-fields,-conditional-formatting)
 * [Record Highlighter](Component%3A-Record-Highlighter)
+
+## Field Visibility
+* [[Righteous Lightning Actions]] - such an amazing app, and I would really love a combination of this app and our app for our Exceptions component. I love the way you can have formatting and links in messages
