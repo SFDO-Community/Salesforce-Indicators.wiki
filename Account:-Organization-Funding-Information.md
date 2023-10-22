@@ -23,16 +23,6 @@ See a [video of this Recipe in action](https://www.loom.com/share/b400497c454c44
 |Card Text|`Funding Details`
 |Description|`Holds key details about the Organization`
 
-## CMDT Code
-
-```sf cmdt generate record --type-name Indicator_Bundle__mdt --record-name NPSP_Organization_Info --label "NPSP Organization Info" sObject__c=Account Active__c=TRUE Card_Title__c="Organization Funding Details" Card_Icon__c=standard:account Card_Text__c="Funding Details" Description__c="Holds key details about the Organization"```
-
-```sf cmdt generate record --type-name Indicator_Bundle_Item__mdt --record-name NPSP_Organization_Info_GIving_Level_TY --label "NPSP Organization Info GIving Level TY" Indicator_Bundle__c="NPSP_Organization_Info" Indicator_Item__c="Organization_GIving_Level" Order__c=1```
-
-```sf cmdt generate record --type-name Indicator_Bundle_Item__mdt --record-name NPSP_Organization_Info_Grant_Making --label "NPSP Organization Info Grant Making" Indicator_Bundle__c="NPSP_Organization_Info" Indicator_Item__c="Grant_Making_Organization" Order__c=2```
-
-```sf cmdt generate record --type-name Indicator_Bundle_Item__mdt --record-name NPSP_Organization_Info_Matching --label "NPSP Organization Info Matching" Indicator_Bundle__c="NPSP_Organization_Info" Indicator_Item__c="Matching_Organization" Order__c=3```
-
 ## Indicator Items
 
 1. [Organization Giving Level](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Account:-Organization-Giving-Level)
