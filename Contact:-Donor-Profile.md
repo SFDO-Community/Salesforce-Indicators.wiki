@@ -30,7 +30,6 @@ In the order they are displayed in the Bundle:
 1. [[Contact: Regular Donor Status]]
 1. [[Contact: Membership Status]]
 
-## CMDT Code
 
 ## Notes
 
