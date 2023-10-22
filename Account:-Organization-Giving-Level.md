@@ -82,17 +82,6 @@ showing hover text:
 
 * Ensure the standard NPSP rollups are working and rolling up to this field correctly.
 
-
-## CMDT Code
-
-```sf cmdt generate record --type-name Indicator_Item__mdt --record-name Organization_GIving_Level --label "Organization GIving Level" sObject__c=Account Field__c=npo02__OppAmountThisYear__c Active__c=TRUE Hover_Text__c="Donated This Year" Empty_Static_Text_Behavior__c="Use Icon Only" Icon_Value__c=custom:custom1 Zero_Behavior__c="Treat Zeroes as Blanks" Show_False_or_Blank__c=FALSE```
-
-```sf cmdt generate record --type-name Indicator_Item_Extension__mdt --record-name Org_Giving_1050K --label "Org Giving 1050K" Indicator_Item__c="Organization_GIving_Level" Active__c=TRUE Minimum__c=10000 Maximum__c=50000 Priority__c=1 Hover_Text__c="Donated 10K-50K"  Icon_Value__c=custom:custom1```
-
-```sf cmdt generate record --type-name Indicator_Item_Extension__mdt --record-name Org_Giving_50100K --label "Org Giving 50100K" Indicator_Item__c="Organization_GIving_Level" Active__c=TRUE Minimum__c=50000 Maximum__c=100000 Priority__c=2 Hover_Text__c="Donated 50K-100K"  Icon_Value__c=custom:custom1``` 
-
-```sf cmdt generate record --type-name Indicator_Item_Extension__mdt --record-name Org_Giving_100K --label "Org Giving 100K Plus" Indicator_Item__c="Organization_GIving_Level" Active__c=TRUE Minimum__c=100000 Maximum__c= Priority__c=3 Hover_Text__c="Donated 100K+" Icon_Value__c=custom:custom1```
-
 ## Notes and Ideas
 
 * You can also do different color icons for different levels of giving... with the Custom Color feature you could have a graduating color from light to dark based on value of the giving. Eg Use [Tints and Shades](https://www.color-hex.com/color/ff7b84#shades-tints) to find the graduations of the base color. 
