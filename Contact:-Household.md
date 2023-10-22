@@ -15,10 +15,6 @@
 |Card Icon|`standard:contact`
 |Card Text|`Compare Last Year to This Year`
 
-## CMDT Code
-
-```sf cmdt generate record --type-name Indicator_Bundle__mdt --record-name Contact_HH --label "Contact_HH" sObject__c=Contact Active__c=TRUE Card_Title__c="Contact's Household" Card_Icon__c=standard:contact Card_Text__c="Compare Last Year to This Year" Description__c=""```
-
 ## Indicator Items
 1. [[Contact: Household Compare LY TY]]
 
