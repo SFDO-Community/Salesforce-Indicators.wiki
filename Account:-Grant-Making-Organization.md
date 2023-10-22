@@ -43,10 +43,6 @@ showing hover text:
 
 * Ensure the users can check Grantmaker on the Accounts page. See [Salesforce Help Docs](https://help.salesforce.com/s/articleView?id=sfdo.NPSP_Configure_Grants.htm&type=5).
 
-## CMDT Code
-
-```sf cmdt generate record --type-name Indicator_Item__mdt --record-name Grant_Making_Organization --label "GrantM aking Organization" sObject__c=Account Field__c=npsp__Grantmaker__c Active__c=TRUE Description__c="Indicates this is a Grant-Making Company Organization" Hover_Text__c="Grant-Maker" Empty_Static_Text_Behavior__c="Use Icon Only" Icon_Value__c=custom:custom17  Zero_Behavior__c="Treat Zeroes as Blanks" Show_False_or_Blank__c=FALSE``` 
-
 ## Notes
 * Always ensure the naming matches your Org's naming convention. the name Company is used her, but if you use Organization instead, ensure you change the labels and hovers in the Indicator to match
 
