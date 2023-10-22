@@ -34,10 +34,6 @@ showing hover text:
 ## Preparation
 * Ensure the users have a way to mark this Account as a Matching Gift Organization. See [Salesforce Help Docs](https://help.salesforce.com/s/articleView?id=sfdo.NPSP_Work_with_Matching_Gifts.htm&type=5).
 
-## CMDT Code
-
-```sf cmdt generate record --type-name Indicator_Item__mdt --record-name Matching_Organization --label "Matching Organization" sObject__c=Account Field__c=npsp__Matching_Gift_Company__c Active__c=TRUE Description__c="Indicates this is a Matching Gift Company" Hover_Text__c="Matching Gift Company" Empty_Static_Text_Behavior__c="Use Icon Only" Icon_Value__c=custom:custom48 Zero_Behavior__c="Treat Zeroes as Blanks" Show_False_or_Blank__c=FALSE``` 
-
 ## Notes
 
 * Always ensure the naming matches your Org's naming convention. the NPSP field name is Company, but if you use Organization instead, ensure you change the labels and hovers in the Indicator to match
