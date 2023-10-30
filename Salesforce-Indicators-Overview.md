@@ -29,21 +29,9 @@ Yes! One of the benefits of being part of the Salesforce.org Commons program is 
 Yes! Any organization using Salesforce can install Salesforce Indicators today. Salesforce Indicators is currently in “soft launch”, and will be publicly announced by Salesforce.org and the Commons program on 25th October, 2023.
 
 
-XXX
+## Indicators History
 
-
-
-* [Install Salesforce Indicators](https://install.salesforce.org/products/indicators).
-* For any help or comments, please ask a question on our [Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4?tab=discussion).
-* Come, join us at the [Chicago Sprint](https://sfdo-community-sprints.github.io/docs/sprints/2023-10-3031-Sprint/) to help make Salesforce Indicators even better.
-
-The Main Component is the [[Indicator Bundle]] Component.
-
-* Have a look at the [Help Documents](Indicator-Bundle) to get started with the Indicator Bundle Component
-* Check out the [Examples](Why-Salesforce-Indicators) for ideas as to what you can do with Indicators
-* Have a look at the [Recipes](https://github.com/SFDO-Community-Sprints/Salesforce-Indicators/wiki/Recipes) for recipes to build indicators yourself
-
-See some [[Videos of Indicators in Action]] showing the basics of how the Indicators Component can be useful in your orgs.
+* [Learn about the Indicators History, Contributions and Acknowledgments](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Contributions-and-Acknowledgments)
 
 
 
