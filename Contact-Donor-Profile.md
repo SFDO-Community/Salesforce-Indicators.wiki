@@ -23,12 +23,12 @@ Add this bundle to the Contact Lightning Page to display when Total Number of Do
 
 ## Indicator Items
 In the order they are displayed in the Bundle:
-1. [[Contact: Household Total Gifts]]
-1. [[Contact: Total Gifts]]
-1. [[Contact: Donation Recency]]
-1. [[Contact: Donation Frequency]]
-1. [[Contact: Regular Donor Status]]
-1. [[Contact: Membership Status]]
+1. [[Contact Household Total Gifts]]
+1. [[Contact Total Gifts]]
+1. [[Contact Donation Recency]]
+1. [[Contact Donation Frequency]]
+1. [[Contact Regular Donor Status]]
+1. [[Contact Membership Status]]
 
 
 ## Notes
