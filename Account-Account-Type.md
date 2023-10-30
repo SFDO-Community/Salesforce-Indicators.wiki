@@ -38,4 +38,4 @@
 
 In Bundles:
 
-* [[Account: Account Default]]
+* [[Account Account Default]]
