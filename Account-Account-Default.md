@@ -18,5 +18,5 @@
 
 **Indicator Items**
 
-1. [[Account: Account Type]]
-1. [[Account: Account Industry]]
+1. [[Account Account Type]]
+1. [[Account Account Industry]]
