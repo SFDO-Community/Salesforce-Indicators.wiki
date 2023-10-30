@@ -6,11 +6,7 @@
 
 * Is Subscriber / Type of Subscriber
 
-* Industry
-
 * Is Government
-
-* Type of Account (Client / Supplier)
 
 * On Credit Hold!
 
@@ -31,12 +27,6 @@
 * Is My Opportunity / Lead / any record
 
 * Is Email Subscriber
-
-* Is Active Member
-
-* Is Lapsed Member
-
-* Is Membership Due
 
 * Is Event Attendee
 
