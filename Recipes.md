@@ -1,33 +1,33 @@
 # Account 
 ## Bundles
-* [[Account: Account Default]]
+* [[Account Account Default]]
 
 ### NPSP Specific
-* [[Account: Organization Funding Information]]
+* [[Account Organization Funding Information]]
 
 ## Indicators
-* [[Account: Account Type]]
-* [[Account: Account Industry]]
-* [[Account: Organization Giving Level]]
-* [[Account: Grant-Making Organization]]
-* [[Account: Matching Gift Organization]]
+* [[Account Account Type]]
+* [[Account Account Industry]]
+* [[Account Organization Giving Level]]
+* [[Account Grant-Making Organization]]
+* [[Account Matching Gift Organization]]
 
 # Contact
 ## Bundles
 
 ### NPSP Specific
-* [[Contact: Donor Profile]]
-* [[Contact: Household]]
+* [[Contact Donor Profile]]
+* [[Contact Household]]
 * [[Ideas-for-Contact-Bundles]]
 
 ## Indicators
-* [[Contact: Household Total Gifts]]
-* [[Contact: Total Gifts]]
-* [[Contact: Donation Recency]]
-* [[Contact: Donation Frequency]]
-* [[Contact: Regular Donor Status]]
-* [[Contact: Membership Status]]
-* [[Contact: Household Compare LY TY]]
+* [[Contact Household Total Gifts]]
+* [[Contact Total Gifts]]
+* [[Contact Donation Recency]]
+* [[Contact Donation Frequency]]
+* [[Contact Regular Donor Status]]
+* [[Contact Membership Status]]
+* [[Contact Household Compare LY TY]]
 
 
 # Case
