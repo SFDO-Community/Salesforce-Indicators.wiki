@@ -1,4 +1,32 @@
-# History of the idea of the Indicators Component
+## **Who created Salesforce Indicators?**
+
+Collaborating, creating, and sharing solutions for the purpose of helping others use technology comes as second nature to the Salesforce.org community. What makes Salesforce Indicators particularly special is that it was built by the community, for the community, through [The Commons](https://www.salesforce.org/resources/commons/) program. 
+
+[Salesforce MVP](https://trailhead.salesforce.com/mvp/) (Hall of Fame) Jodie Miners, Director of The Detail Department, an independent Salesforce consultant, had the initial idea based on the needs of her clients and an app in Classic built by two MVPs at the time. During the first covid lockdowns, Jodie decided to learn to code Lightning Web Components and thought this would be an easy project to start with. After much help from many other members of the community an app was published on Github, and installed in production orgs. On github there was a few outstanding issues with a direction to help make the app better. In mid 2022, Tim Schug contacted Jodie via Ohana Slack and said “hey I’ve added the extra features you wanted”. Oh wow, it was a complete rebuild, using Custom Metadata Types, and it was fabulous! The next logical step was to join the Commons program to build upon the community involvement for the app, and get Salesforce Indicators released, and build new features. [Learn more](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Contributions-and-Acknowledgments) about the history and how Salesforce Indicators was created.
+
+## What is the Salesforce.org Commons Program?
+
+[The Commons](https://www.salesforce.org/resources/commons/) creates opportunities and spaces for those in the community that wants to help solve technology challenges within the global Salesforce.org Nonprofit and Education sectors. It’s a community based approach to open source innovation for nonprofits and schools that everyone can participate in and contribute to. 
+
+Since 2015, over 2000+ global community members have participated, contributing hundreds of resources and solutions. 
+
+Contributors in the program form lasting connections and learn new skills while they volunteer their time collaborating, creating, and sharing solutions for the purpose of helping other Nonprofits and schools see more value in using Salesforce. A variety of solutions like Grassroots Mobile Survey have been launched from the program, for example over 70 informative [how-to youtube videos](https://www.youtube.com/channel/UC8kDDLRZzDdOBS24al99Kag/videos) that have received over 275,000 views, [reporting and dashboards](https://help.salesforce.com/s/articleView?id=sfdo.NPSP_Reports_Workbook.htm&type=5) in the Nonprofit Success Pack, to platform applications like the [Outbound Funds Module](https://appexchange.salesforce.com/listingDetail?listingId=a0N3u00000OMYvzEAH&tab=e) which is now a vital part of the Salesforce for Nonprofits product offering.
+
+## Since Salesforce Indicators is built by the Community, how can I suggest new features?
+
+Salesforce Indicators is an open source solution, built by the community, for the community through [The Commons](https://www.salesforce.org/resources/commons/) program. They are always looking for new ideas to make the solution as useful for those using it as possible. Share your feedback and ideas in the [Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4?tab=discussion&sort=LAST_MODIFIED_DATE_DESC), managed by the volunteer team. 
+
+## How can I share my skills and contribute to Salesforce Indicators?
+
+Salesforce Indicators is an open source solution, built by the community for the community through [The Commons](https://www.salesforce.org/resources/commons/) program. They’re always welcoming new volunteers to help them manage the solution and the day-to-day tasks on the team, and participate at regular team meetings (virtual), and in their team Slack channel. All Commons teams, including Salesforce Indicators, need a variety of roles and skills to be successful, including developers, documentation writers, marketing and promotion, project management, and much more! 
+
+To volunteer, you can reach out to the team at our [Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4?tab=discussion&sort=LAST_MODIFIED_DATE_DESC), participate at an [upcoming Community Sprint event](https://sfdo-community-sprints.github.io/docs/sprints/) and sign up for the Salesforce Indicators team, or [contribute as a developer](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/How-to-Volunteer).
+
+## Support
+
+Please login to the Trailblazer Community and post your question to the  [Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4?tab=discussion&sort=LAST_MODIFIED_DATE_DESC). Community volunteer maintainers of this application and Salesforce.org Commons Program team members actively monitor every post. [Existing Issues](https://github.com/SFDO-Community/Salesforce-Indicators/issues) are tracked in GitHub.
+
+## # History of the idea of the Indicators Component
 
 * 2015 - Christian Carter wrote an excellent blog post on [Frostings](https://cdcarter.github.io/admin/2015/11/12/frosting) and [Progress Bars](https://cdcarter.github.io/admin/2016/02/15/progress-bar) or little graphical elements you can use in simple formulas to enhance the visual information displayed on your Salesforce records.
 
