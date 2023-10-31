@@ -2,13 +2,17 @@
 
 Install Salesforce Indicators from the Salesforce.org Install page [install.salesforce.org/products/indicators](https://install.salesforce.org/products/indicators/latest)
 
-(You can find the other [Open Source Commons](https://install.salesforce.org/products#open-source-commons) apps there too).
-
 Choose to install for Admins only
+![image](https://github.com/SFDO-Community/Salesforce-Indicators/assets/128614792/c69d2b4d-1290-4ed2-9e9c-566625a5c1e3)
 
 After install:
 * Assign the Permission Set "Indicators Setup Access" to your user.
-* Go to the Tab **Indicators Setup** 
+![image](https://github.com/SFDO-Community/Salesforce-Indicators/assets/128614792/648876f7-542d-4c4e-bbeb-0466a08dab5a)
+
+* Go to the **Indicators Setup** App
+
+![image](https://github.com/SFDO-Community/Salesforce-Indicators/assets/128614792/aba7a9bc-7707-4efa-8da1-14c650a6c896)
+
 * Use the New button to add a new [Indicator Bundle](Indicator-Bundle)
 * Use the New button to add a new [Indicator Item](Indicator-Item), and continue to add more Items
 * Use the New button to add a new [Indicator Bundle](Indicator-Bundle-Items) Item to link the Bundle to the Item
