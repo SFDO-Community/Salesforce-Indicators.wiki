@@ -1,7 +1,6 @@
 ## Frequently Asked Questions
 * [Is Salesforce Indicators affordable?](#is-salesforce-indicators-affordable)
 * [Is Salesforce Indicators secure?](#is-salesforce-indicators-secure)
-* [Can I use Salesforce Indicators today?](#can-i-use-salesforce-indicators-today)
 * [How is the Component Built?](#how-is-the-salesforce-indicators-built)
 * [What Permissions do I need to create Indicators?](#what-permissions-do-i-need-to-create-Indicators)
 * [Who created Salesforce Indicators?](#who-created-salesforce-indicators)
