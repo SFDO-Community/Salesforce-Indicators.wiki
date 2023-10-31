@@ -19,18 +19,7 @@ Salesforce Indicators is a Custom Metadata driven Lightning Web Component (LWC) 
 
 See a [YouTube Video](https://www.youtube.com/watch?v=kHNh1v1CdA4) showing the basics of how the Indicators Component can be useful in your orgs. 
 
-**Is Salesforce Indicators affordable?**
-
-Salesforce Indicators is free!
-
-**Is Salesforce Indicators secure?**
-
-Yes! One of the benefits of being part of the Salesforce.org Commons program is access to the [Salesforce Security Review](https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/security_review_guidelines.htm) and AppExchange publishing tools normally only accessible to registered Independent Solution Vender (ISV) partners. Salesforce Indicators was submitted to, and passed the security review in August 2023.
-
-**Can I use Salesforce Indicators today?**
-
-Yes! Any organization using Salesforce can install Salesforce Indicators today. Salesforce Indicators is currently in “soft launch”, and will be publicly announced by Salesforce.org and the Commons program on 25th October, 2023.
-
+[Find our more in our FAQ](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Frequently-Asked-Questions)
 
 ## Indicators History
 
