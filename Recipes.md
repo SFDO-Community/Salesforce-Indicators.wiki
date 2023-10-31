@@ -34,6 +34,11 @@
 
 # Custom Object 
 
+# Other Use Cases
+
+* [Use Case for Indicators for Monitoring and Evaluation](Use-Case-Indicators-for-Monitoring-&-Evaluation)
+* [Use Case for Program and Case Management](Use-Case-Program-and-Case-Management)
+
 # Next Steps:
 * Recipes for the Indicators installed by default. 
   * Eg with tips to show to hide the component if the contact details are all entered
