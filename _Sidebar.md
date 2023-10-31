@@ -1,4 +1,5 @@
 # Wiki Contents
+# [[Salesforce Indicators Overview]]
 # [[Why Salesforce Indicators]]
 ## [[Videos of Indicators in Action]]
 # [[Installing Salesforce Indicators]]
