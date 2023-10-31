@@ -13,8 +13,7 @@
 ### [Indicator Item Extensions](Extensions)
 #### [Coming Soon! Panel Component and Grid Component](Coming-Soon!-Panel-Component-and-Grid-Component)
 ## [[The Key]]
-# [Cookbook and Examples](Cookbook)
-## [[Recipes]]
+# [[Recipes]]
 ## [Other Apps and Components to Enhance Your Org](Other-Apps-and-Components-to-Enhance-Your-Org)
 # [[About Us, Contributions and Acknowledgments]]
 ## [[Salesforce Indicators Brag Book]]
