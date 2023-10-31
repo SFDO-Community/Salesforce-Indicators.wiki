@@ -30,8 +30,6 @@
 
 * Is Event Attendee
 
-* Is Employee
-
 * Do Not Email
 
 * Do Not Contact
