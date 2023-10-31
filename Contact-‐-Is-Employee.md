@@ -20,12 +20,6 @@ Show an icon if the Contact has the 'Is Employee?' box checked.
 |Zero Behavior|`Treat Zeroes as Blanks`
 |Show False or Blank|`false`
 
-## Extensions
-
-| Fields | Value | Description |
-|-----------|-----------|--------------------------|
-|Is Employee|`True`|This contact is an employee|
-
 ## Preparation
 
 * Ensure the users can check "Is Employee" on the Contacts page. See [Salesforce Help Docs](https://help.salesforce.com/s/articleView?id=sfdo.NPSP_Configure_Grants.htm&type=5).
