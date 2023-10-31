@@ -26,10 +26,6 @@
 
 * Is Event Attendee
 
-* Do Not Email
-
-* Do Not Contact
-
 * Funds in (eg Donor)
 
 * Funds out (eg Grant Recipient)
