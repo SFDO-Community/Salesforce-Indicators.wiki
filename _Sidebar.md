@@ -1,4 +1,4 @@
-# Wiki Contents
+# [Wiki Contents](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/)
 # [[Salesforce Indicators Overview]]
 # [[Why Salesforce Indicators]]
 ## [[Videos of Indicators in Action]]
