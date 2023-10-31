@@ -7,7 +7,7 @@
 ## [[Permissions]]
 ## [Developers Guide](Salesforce-Indicators-Developer-Guide)
 # [[The Components]]
-## [[Indicator Bundle]]
+### [[Indicator Bundle]]
 ### [[Indicator Item]]
 ### [[Indicator Bundle Items]]
 ### [Indicator Item Extensions](Extensions)
