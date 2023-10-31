@@ -22,8 +22,6 @@
 
 * SLA Level
 
-* Is My Opportunity / Lead / any record
-
 * Is Email Subscriber
 
 * Is Event Attendee
