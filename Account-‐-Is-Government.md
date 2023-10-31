@@ -17,7 +17,7 @@
 |-----------|-----------|--------------------------|
 |Priority|`1`
 |Contains Text|`Government`
-|Hover Text|`This is a Government Account`
+|Hover Text|`Government Account`
 |Icon Value|`standard:planogram`
 
 **Links**
