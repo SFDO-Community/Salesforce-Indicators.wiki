@@ -10,8 +10,8 @@ Full Name            | Team Role     | Github Username                          
 ------------         | ------------- | -------------                                      |-------------   
 Tim Schug   | Group Lead | [tschug](https://github.com/tschug)                            | Coding
 Emma Keeling | Group Lead | [Salesforce_Em](https://github.com/Salesforce-Em)| Documentation
-Kaisha Vilcinor | Documentation | X | Documentation and Recipes
-Maida Rider | Documentation | X | Documentation and Recipes
+Kaisha Vilcinor | Documentation | [KVilcinor](https://github.com/KVilcinor) | Documentation and Recipes
+Maida Rider | Documentation | [RiderM780](https://github.com/RiderM780) | Documentation and Recipes
 David Fromstein | Developer | X | Coding
 Bobby Wright | Developer | X | Coding
 Andy McMullan | Developer | X | Coding
