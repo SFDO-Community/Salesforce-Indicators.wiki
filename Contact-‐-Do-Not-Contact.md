@@ -37,4 +37,6 @@
 |-----------|-----------|
 |Icon Background|`Red`|
 |Icon Foreground|`White`|
+
 ## Contributed By
+Maida Rider, [RiderM780](https://github.com/RiderM780)
