@@ -22,6 +22,4 @@
 # [[SFDO Sprints]]
 ## [[How to Volunteer]]
 ## [[Getting Started to Contribute]]
-## [[2023 Sprint #2 March 29 and 30]]
-## [[2022 Sprint #1 November 2 and 3]]
 
