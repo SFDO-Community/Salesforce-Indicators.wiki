@@ -18,8 +18,7 @@
 ## [Other Apps and Components to Enhance Your Org](Other-Apps-and-Components-to-Enhance-Your-Org)
 # [[Contributions and Acknowledgments]]
 ## [[Salesforce Indicators Brag Book]]
-## [Release Notes](Release-Notes)
 # [[SFDO Sprints]]
 ## [[How to Volunteer]]
 ## [[Getting Started to Contribute]]
-
+# [Release Notes](Release-Notes)
