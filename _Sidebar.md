@@ -1,6 +1,6 @@
 # [Wiki Contents](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/)
 # [[Salesforce Indicators Overview]]
-# [[Examples Salesforce Indicators]]
+# [[Why Salesforce Indicators]]
 ## [[Videos of Indicators in Action]]
 # [[Installing Salesforce Indicators]]
 ### [Release Notes](Release-Notes)
