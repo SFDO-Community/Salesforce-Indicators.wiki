@@ -1,9 +1,22 @@
 # Project Team & Accomplishments
 ## Report Back Day 1
-*
+* Foundational Discussions
+* LWC Development and Cook Book Building
+* Familiarized ourselves with the App
+* Held great dialogue on the technical path towards a set of LWCs to create and manage the custom metadata without requiring Setup access
+* Began mockup for indicator builder
+* Organized the recipe ideas and became documenting them
+* Formulated plan to transition Quip to Wiki
+* Started preparation for the Wiki pages to move to GitHub Docs
+* Sketched out feature enhancement for text matching condition
 
 ## Report Back Day 2
-*
+* Rearranged the "bookshelf" of the Wiki
+* Setup a CMDT deploy utility
+* Constructed an Indicator Builder LWC
+* Built and contributed 6 common recipes
+* Knocked out 3 cosmetic items from the backlog
+* Added a new "operator" functionality for text matching (Equals, Starts with, Contains, Does not equal)
 
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
