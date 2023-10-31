@@ -9,6 +9,7 @@ Salesforce Indicators is a Custom Metadata driven Lightning Web Component (LWC) 
 * Visualize your data - Display different icons and colors based on the value of a field, allowing users to quickly understand important information on the record, summarize related records, or highlight exceptions.
 * Make your data come alive - Add a mix of Salesforce and custom colors to match your branding and create visually appealing indicators giving your users a more engaging experience. You can source icons from Salesforce SLDS, free or commercial sources, or even use Emojis.
 * Customize your Indicators - The no-code setup involves creating Custom Metadata Type records. No complex formulas or coding required. Group Indicators into bundles for different use-cases and users. Deploy from Sandbox to production. 
+<center><img width="467" alt="Screenshot 2023-10-31 at 10 43 11" src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/85342138/6a78a463-0dba-4e50-bc8d-e76812e4fb5f"></center?>
 
 **Who will benefit from using Salesforce Indicators?**
 
