@@ -22,6 +22,7 @@
 ## Indicator Items
 In the order they are displayed in the Bundle:
 1. [[Contact ‐ Do Not Contact]]
+2. [[Contact ‐ Do Not Call]]
 2. [[Contact ‐ Email Preferences]]
 
 ## Contributed By
