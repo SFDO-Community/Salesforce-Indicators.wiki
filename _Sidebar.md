@@ -16,7 +16,7 @@
 # [Cookbook and Examples](Cookbook)
 ## [[Recipes]]
 ## [Other Apps and Components to Enhance Your Org](Other-Apps-and-Components-to-Enhance-Your-Org)
-# [[Contributions and Acknowledgments]]
+# [[About Us, Contributions and Acknowledgments]]
 ## [[Salesforce Indicators Brag Book]]
 # [[SFDO Sprints]]
 ## [[How to Volunteer]]
