@@ -41,3 +41,4 @@ In the order they are displayed in the Bundle:
 2. [[Contact ‐ Email Preferences]]
 
 ## Contributed By
+Maida Rider, [RiderM780](https://github.com/RiderM780)
