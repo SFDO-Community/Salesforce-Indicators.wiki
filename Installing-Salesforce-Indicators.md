@@ -10,10 +10,10 @@ width="590" height="280"/>
 
 Go to the **Indicators Setup** App
 > <img src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/128614792/9f15f42c-6083-43a0-bf45-0bb3ceab3a9e" 
-width="490" height="280"/>
+width="470" height="280"/>
 
 > <img src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/128614792/aba7a9bc-7707-4efa-8da1-14c650a6c896"
-width="490" height="280"/>
+width="470" height="280"/>
 
 * Use the New button to add a new [Indicator Bundle](Indicator-Bundle)
 * Use the New button to add a new [Indicator Item](Indicator-Item), and continue to add more Items
