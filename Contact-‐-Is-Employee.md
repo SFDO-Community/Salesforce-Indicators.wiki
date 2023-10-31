@@ -24,7 +24,7 @@ Show an icon if the Contact has the 'Is Employee?' box checked.
 
 | Fields | Value | Description |
 |-----------|-----------|--------------------------|
-|Is Employee|`True`|Notes|
+|Is Employee|`True`|This contact is an employee|
 
 ## Preparation
 
