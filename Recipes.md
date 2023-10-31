@@ -20,6 +20,7 @@
 * [[Contact Donor Profile]]
 * [[Contact Household]]
 * [[Ideas-for-Contact-Bundles]]
+* [Contact Communication Preferences ](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Contact:-Contact-Preferences)
 
 ## Indicators
 * [[Contact Household Total Gifts]]
@@ -29,6 +30,9 @@
 * [[Contact Regular Donor Status]]
 * [[Contact Membership Status]]
 * [[Contact Household Compare LY TY]]
+* [[Contact ‐ Do Not Contact]]
+* [[Contact ‐ Do Not Call]]
+* [[Contact ‐ Email Preferences]]
 
 
 # Case
