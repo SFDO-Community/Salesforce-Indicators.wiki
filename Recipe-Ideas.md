@@ -6,8 +6,6 @@
 
 * Is Subscriber / Type of Subscriber
 
-* Is Government
-
 * On Credit Hold!
 
 * Has Cases
