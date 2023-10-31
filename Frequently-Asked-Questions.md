@@ -14,10 +14,7 @@
 Salesforce Indicators is Free! 
 
 ### Is Salesforce Indicators secure?
-Yes! One of the benefits of being part of the Salesforce.org Commons program is access to the [Salesforce Security Review](https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/security_review_guidelines.htm) and AppExchange publishing tools normally only accessible to registered Independent Solution Vender (ISV) partners. Salesforce Indicators was submitted to, and passed the security review in August 2023.
-
-### Can I use Salesforce Indicators today?
-Yes! Any organization using Salesforce can install Salesforce Indicators today. Salesforce Indicators is currently in “soft launch”, and will be publicly announced by Salesforce.org and the Commons program soon. See [[Installing Salesforce Indicators]] to install the app.
+Yes! One of the benefits of being part of the Salesforce.org Commons program is access to the [Salesforce Security Review](https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/security_review_guidelines.htm) and AppExchange publishing tools normally only accessible to registered Independent Solution Vender (ISV) partners. Salesforce Indicators passed the security review in August 2023.
 
 ### How is the Salesforce Indicators Built? 
 We have a detailed architecture guide over at [[Salesforce Indicators Developer Guide]]. 
