@@ -3,7 +3,6 @@
 ## [Examples of Salesforce Indicators](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Examples-of-Salesforce-Indicators)
 ## [[Installing Salesforce Indicators]]
 ## [[Videos of Indicators in Action]]
-### [Release Notes](Release-Notes)
 # [FAQs](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Frequently-Asked-Questions)
 ## [[Permissions]]
 ## [Developers Guide](Salesforce-Indicators-Developer-Guide)
@@ -19,6 +18,7 @@
 ## [Other Apps and Components to Enhance Your Org](Other-Apps-and-Components-to-Enhance-Your-Org)
 # [[Contributions and Acknowledgments]]
 ## [[Salesforce Indicators Brag Book]]
+## [Release Notes](Release-Notes)
 # [[SFDO Sprints]]
 ## [[How to Volunteer]]
 ## [[Getting Started to Contribute]]
