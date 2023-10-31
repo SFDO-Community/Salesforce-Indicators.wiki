@@ -2,14 +2,22 @@
 ## Description
 
 > This bundle of Indicators shows the communication preferences for the contact. By default it will show all icons in color green:
-![image](https://github.com/SFDO-Community/Salesforce-Indicators/assets/59610683/2bc49783-5aed-40bd-9067-7489dce41d0e)
+
+<img src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/59610683/2bc49783-5aed-40bd-9067-7489dce41d0e"
+     width="400"
+     height="120"/>
 
 >When any of the fields is set to "TRUE" the icon's color will change to red. Example if the contact can be called but not emailed, the indicators will show as follow:
-![image](https://github.com/SFDO-Community/Salesforce-Indicators/assets/59610683/7c6fa423-db54-44d8-8cdc-687dc522236d)
+
+<img src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/59610683/7c6fa423-db54-44d8-8cdc-687dc522236d"
+     width="400"
+     height="120"/>
 
 >If the contact is set to "Do Not Contact", all indicators will be red:
-![image](https://github.com/SFDO-Community/Salesforce-Indicators/assets/59610683/c0ae8ef0-eb9e-431b-8016-feda491816f8)
 
+<img src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/59610683/c0ae8ef0-eb9e-431b-8016-feda491816f8"
+     width="400"
+     height="120"/>
 
 
 ## Fields
