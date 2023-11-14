@@ -2,7 +2,7 @@
 > An extended version of the Contact Communication Preferences, useful for a Nonprofit org. 
 
 ## Image
-![commspreferences](https://github.com/SFDO-Community/Salesforce-Indicators/assets/2966583/17fcedb7-4744-46d8-9273-0c7edf217c3a)
+![commspreferences](https://github.com/SFDO-Community/Salesforce-Indicators/assets/2966583/bf53556a-e74b-404c-bf0b-ba3ad010d1fc)
 
 ## Fields
 
