@@ -18,7 +18,7 @@
 |Description|`Helpful to show the contact preferences of a Donor contact`
 
 ## Indicator Items
-1. Links to Indicator Items
+[[Do Not Contact Item]]
 
 ## Contributed By
 Emma Keeling, [Salesforce_Em](https://github.com/Salesforce-Em)
