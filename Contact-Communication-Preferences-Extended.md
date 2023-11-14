@@ -16,6 +16,11 @@
 |Card Text|`Details of this Contact's Communication Preferences`
 |Description|`Helpful to show the contact preferences of a Donor contact`
 
+## Indicator Items
+1. Links to Indicator Items
+
+## Contributed By
+Emma Keeling, 
 
 
 
