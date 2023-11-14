@@ -21,7 +21,7 @@
 1. Links to Indicator Items
 
 ## Contributed By
-Emma Keeling, 
+Emma Keeling, [Salesforce_Em](https://github.com/Salesforce-Em)
 
 
 
