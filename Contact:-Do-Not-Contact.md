@@ -4,6 +4,9 @@
 ## In Bundle
 * [[Contact Communication Preferences Extended]]
 
+## Image
+![2023-11-14_16-11-53](https://github.com/SFDO-Community/Salesforce-Indicators/assets/2966583/e76ce5bf-7ddf-44b1-90e2-3f5924ab16e1)
+
 ## Fields
 
 | Fields | Value 
