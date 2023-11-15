@@ -1,7 +1,8 @@
 # [Home](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/)
 # [[Salesforce Indicators Overview]]
-### [Examples of Salesforce Indicators](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Examples-of-Salesforce-Indicators)
 ### [[Installing Salesforce Indicators]]
+### [Getting Started with Indicators](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Indicator-Bundle#getting-started-with-the-indicator-bundle)
+### [Examples of Salesforce Indicators](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Examples-of-Salesforce-Indicators)
 ### [[Videos of Indicators in Action]]
 # [FAQs](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Frequently-Asked-Questions)
 ### [[Permissions]]
@@ -11,11 +12,11 @@
 ### [[Indicator Item]]
 ### [[Indicator Bundle Items]]
 ### [Indicator Item Extensions](Extensions)
-#### [Coming Soon! Panel Component and Grid Component](Coming-Soon!-Panel-Component-and-Grid-Component)
 ### [[The Key]]
+### [Related Apps and Components to Enhance Your Org](Other-Apps-and-Components-to-Enhance-Your-Org)
+#### [Coming Soon! Panel Component and Grid Component](Coming-Soon!-Panel-Component-and-Grid-Component)
 # [[Cookbook]]
 ## [[Recipes]]
-### [Other Apps and Components to Enhance Your Org](Other-Apps-and-Components-to-Enhance-Your-Org)
 # [[About Us, Contributions and Acknowledgments]]
 ## [[Salesforce Indicators Brag Book]]
 # [[SFDO Sprints]]
