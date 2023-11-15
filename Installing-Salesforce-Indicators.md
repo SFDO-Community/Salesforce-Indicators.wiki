@@ -17,8 +17,9 @@ width="470" height="280"/>
 > <img src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/128614792/aba7a9bc-7707-4efa-8da1-14c650a6c896"
 width="470" height="280"/>
 
-* 1. Three step process on the tab.
-* 2. Put the steps in order on the tab. 
+_* 1. Three step process on the tab._
+_* 2. Put the steps in order on the tab. _
+_* 3. Explain why we are doing a bundle here_
 
 * Use the New button to add a new [Indicator Bundle](Indicator-Bundle)
 * Use the New button to add a new [Indicator Item](Indicator-Item), and continue to add more Items
