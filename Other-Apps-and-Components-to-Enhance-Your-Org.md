@@ -11,4 +11,4 @@ Reviews of other components that allow you to decorate and enhance your Lightnin
 
 ## Field Visibility
 * [[Righteous Lightning Actions]] - such an amazing app, and I would really love a combination of this app and our app for our Exceptions component. I love the way you can have formatting and links in messages
-* [Colour Selection & Visibility Checker Coloors.co](https://coolors.co/)
+* [Colour Selection & Visibility Checker (Coloors.co)](https://coolors.co/)
