@@ -14,4 +14,4 @@ Reviews of other components that allow you to decorate and enhance your Lightnin
 * [Colour Selection & Visibility Checker (Coloors.co)](https://coolors.co/)
 
 ## Declarative Lookup Rollup Summary (Salesforce Open Source Commons)
-* [DLRS] (https://install.salesforce.org/products#open-source-commons) - a sustainable open source community application that provides an admin-friendly declarative interface to generate and manage cross-object rollup summaries in your Salesforce org. Instal this to create cross-object rollup summaries that you can create indicators against.
+* [DLRS](https://install.salesforce.org/products#open-source-commons) - a sustainable open source community application that provides an admin-friendly declarative interface to generate and manage cross-object rollup summaries in your Salesforce org. Instal this to create cross-object rollup summaries that you can create indicators against.
