@@ -24,7 +24,7 @@ width="470" height="280"/>
 
 ## 5. Add to your Lightning Page
 
-* Go to the Lightning Page of the Object you created the Bundle for, and drag the **Indicator Bundle** (in the Custom - Managed list) onto the page, then choose the Bundle to display.
+* Now you can add your Indicator Bundle to your [Lightning Page]((https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Add-to-Page)
 
 ## 6. Review The Key
 
