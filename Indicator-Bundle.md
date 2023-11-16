@@ -4,7 +4,9 @@ See [[Permissions]] for permissions needed, and pre-requisites to get started.
 
 ### Add a new Indicator Bundle
 
-* Go to the Tab **Indicators Setup**: 
+Go to the **Indicators Setup** Item
+> <img src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/128614792/9f15f42c-6083-43a0-bf45-0bb3ceab3a9e" 
+width="470" height="280"/>
 * Use the New button to add a new [Indicator Bundle](Indicator-Bundle)
 
 ### Edit an existing Indicator Bundle
