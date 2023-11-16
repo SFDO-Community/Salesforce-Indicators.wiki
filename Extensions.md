@@ -20,7 +20,7 @@ An item for a Donor Status with a criteria of "contains" might have the followin
 |Contains Text|'$500'|The feild contains this text|
 |Description|`If the Contact's Donor Status is Entered the icon will show`||Write something useful here, your future self will thank you
 |Hover Text|'The Contact has a Donor Status entered'|Text to display when the user hovers over the icon|Leaving the Hover Text blank will show the field value as the hover text
-||Static Text|''|Text to display instead of a field value, icon, or image URL (only the first 3 characters or emojis will display)|Copy and paste Emojis here for some fun Indicators
+|Static Text|''|Text to display instead of a field value, icon, or image URL (only the first 3 characters or emojis will display)|Copy and paste Emojis here for some fun Indicators
 |Image||The URL to the image of the Indicator when being used instead of Field, Text, or Icon|eg link to a Static Resource, File, or Document in your Org|The use of an Image overrides any Icon settings
 |Icon Value|`custom:custom17`|The Lightning Design System icon when being used instead of Field, Text, or Image URL. Get Icons from from https://lightningdesignsystem.com/icons/. Enter the full category and icon name like `custom:custom32'|If Static text is entered, the Icon colour will be used, with the static text in white
 |Icon Background||Override the default background of the Indicator's icon
