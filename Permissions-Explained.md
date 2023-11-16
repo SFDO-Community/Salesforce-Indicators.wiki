@@ -24,5 +24,8 @@
 * [[Installing Salesforce Indicators]]
 * [[Setup Salesforce Indicators]]
 
+For any help or comments, please ask a question on our [Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4)
+
+
 
 
