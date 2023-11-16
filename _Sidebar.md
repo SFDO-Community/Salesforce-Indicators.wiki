@@ -1,7 +1,7 @@
 # [Home](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/)
 # [[Salesforce Indicators Overview]]
 ### [[Installing Salesforce Indicators]]
-### [Getting Started with Indicators](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Indicator-Bundle#getting-started-with-the-indicator-bundle)
+### [Set up Salesforce Indicators](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Setup-Salesforce-Indicators)
 ### [Examples of Salesforce Indicators](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Examples-of-Salesforce-Indicators)
 ### [[Videos of Indicators in Action]]
 # [FAQs](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Frequently-Asked-Questions)
