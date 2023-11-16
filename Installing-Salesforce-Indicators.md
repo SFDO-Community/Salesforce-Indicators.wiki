@@ -6,7 +6,7 @@ Install Salesforce Indicators from the Salesforce.org Install page [install.sale
 
 Assign the Permission Set "**Indicators Setup Access**" to your user.
 
-See [[Permissions]] for more information on Salesforce Permissions, Permission Sets and User Visibility. 
+See [[Permissions Explained]] for more information on Salesforce Permissions, Permission Sets and User Visibility. 
 > <img src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/128614792/648876f7-542d-4c4e-bbeb-0466a08dab5a" 
 width="590" height="280"/>
 
