@@ -1,3 +1,5 @@
+# Setting up Indicator Item Extensions
+
 ### Definition:
 Extensions are used to define any required variations to an Indicator Item. This can include variations to the icon appearance and changes to the selection criteria.
 
@@ -8,8 +10,10 @@ An item for a Donor Status with a criteria of "contains" might have the followin
 * a pale yellow icon for total donations $50,000 to $99,999
 * a dark yellow icon for total donations $100,000 or greater
 
-## Prerequisites
+### Prerequisites
 * Have an [Indicator Item](Indicator-Item) already set up.
+### Note:
+If you create enough item extension to cover all variations, your Indicator Item could contain just the bare minimum information.
 
 ### Create the Indicator Item Extension:
 |Field|Example Value|Description|Tip|
