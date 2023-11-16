@@ -53,15 +53,7 @@ Design Tips:
 
 * Use the New button to add a new [Indicator Item](Indicator-Item), and continue to add more Items
 * Use the New button to add a new [Indicator Bundle](Indicator-Bundle-Items) Item to link the Bundle to the Item
+* Add the Bundle to your Lightning Page
 * Optionally use the New button to add a new [Indicator Item Extension](Extensions) to an existing Item
 * Watch the [Setup Video](https://www.youtube.com/watch?v=f76BGw0H2kg) for way more details on how to setup the Indicators Component.
 
-## Add the Bundle to your Lightning Page
-
-After the Indicator Bundle, Indicator Items, and Indicator Bundle Items CMDT records have been created...
-
-* Edit your Lightning Record Page (eg Account), and add the **Indicator Bundle** Component by dragging it to the desired location
-* Choose the Indicator Bundle to show on the Page (eg Account Company Details). Ensure it is the correct Bundle to display for that Object
-* Choose the Icon Size and Shape to display for this Bundle
-
-:exclamation: Remember to Save and Activate the Lightning Page!
