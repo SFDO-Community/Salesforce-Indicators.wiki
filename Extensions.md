@@ -8,6 +8,9 @@ An item for a Donor Status with a criteria of "contains" might have the followin
 * a pale yellow icon for total donations $50,000 to $99,999
 * a dark yellow icon for total donations $100,000 or greater
 
+## Prerequisites
+* Have an [Indicator Item](Indicator-Item) already set up.
+
 ### Create the Indicator Item Extension:
 |Field|Example Value|Description|Tip|
 |----------|----------|-------------------|--------------------------|
