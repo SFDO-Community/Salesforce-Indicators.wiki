@@ -19,5 +19,10 @@
 ## About Custom Metadata 
 * See this [Trailhead Module](https://trailhead.salesforce.com/content/learn/modules/custom_metadata_types_dec) to learn more about Custom Metadata in Salesforce.
 
+## Next Step/s
+
+* [[Installing Salesforce Indicators]]
+* [[Setup Salesforce Indicators]]
+
 
 
