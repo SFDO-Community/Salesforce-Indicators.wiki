@@ -11,6 +11,7 @@
 ### [[Indicator Bundle]]
 ### [[Indicator Item]]
 ### [[Indicator Bundle Items]]
+### [Add to Lightning Page](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Add-to-Page)
 ### [Indicator Item Extensions](Extensions)
 ### [[The Key]]
 ### [Related Apps and Components to Enhance Your Org](Other-Apps-and-Components-to-Enhance-Your-Org)
