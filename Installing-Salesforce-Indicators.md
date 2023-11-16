@@ -13,7 +13,7 @@ width="590" height="280"/>
 ### Congratulations! Now you are ready to start setting up Salesforce Indicators for your org!
 
 # Next Steps
-## [Setup Salesforce Indicators]
+### [Setup Salesforce Indicators]
 
 Go to the **Indicators Setup** App
 > <img src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/128614792/9f15f42c-6083-43a0-bf45-0bb3ceab3a9e" 
