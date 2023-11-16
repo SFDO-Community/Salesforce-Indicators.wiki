@@ -2,6 +2,15 @@ See [[Installing Salesforce Indicators]] if you have not already installed Sales
 
 ## 1. Design your Salesforce Indicators structure
 
+* Before creating your first **Indicator Bundle** or **Indicator Item** consider the data that will drive your indicators. 
+* Below is a visual of the data model for each Component.
+
+![image](https://github.com/SFDO-Community/Salesforce-Indicators/assets/2966583/638907ca-fd23-43e7-9001-aa3e96ffbddc)
+
+* Consider your field design. Design field to be multi-use where ever possible.
+>>this needs to be built out further describing the challenge of using boolean fields with other data, giving the example of memberships (is active) and months to end date
+* Are you using DLRS? Consider whether this app could help you surface the indicators you need.
+
 ## 2. Access the Salesforce Indicators setup Item
 Go to the **Indicators Setup** Item
 > <img src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/128614792/9f15f42c-6083-43a0-bf45-0bb3ceab3a9e" 
