@@ -1,6 +1,6 @@
 See [[Installing Salesforce Indicators]] if you have not already installed Salesforce Indicators
 
-## 1. Design your Salesforce Indicators structure
+## 1. Design your Salesforce Indicators model
 
 * Before creating your first **Indicator Bundle** or **Indicator Item** consider the data that will drive your indicators. 
 * Below is a visual of the data model for each Component.
@@ -9,7 +9,7 @@ See [[Installing Salesforce Indicators]] if you have not already installed Sales
 
 * Consider your field design. Design field to be multi-use where ever possible.
 >>this needs to be built out further describing the challenge of using boolean fields with other data, giving the example of memberships (is active) and months to end date
-* Are you using DLRS? Consider whether this app could help you surface the indicators you need.
+* Are you using [DLRS?](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Additional-Complementary-Apps-and-Components-to-Enhance-Your-Org#declarative-lookup-rollup-summary-salesforce-open-source-commons) Consider whether this app could help you surface the indicators you need.
 
 ## 2. Access the Salesforce Indicators setup Item
 Go to the **Indicators Setup** Item
@@ -41,7 +41,7 @@ width="470" height="280"/>
 
 ## 6. Using Indicator Item Extensions
 
-* _Tip!_ Start using the Salesforce Indicator Bundles, Items and Item Bundles first before moving on to Indicator Item Extensions
+* **_Tip!_** Start using the Salesforce Indicator Bundles, Items and Item Bundles **first** before moving on to Indicator Item Extensions
 * Once you are comfortable with the basic Salesforce Indicator set up process, use the New button to add a new [Indicator Item Extension](Extensions) to an existing Item
 
 
