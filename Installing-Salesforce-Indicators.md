@@ -12,7 +12,7 @@ width="590" height="280"/>
 
 ### Congratulations! Now you are ready to start setting up Salesforce Indicators for your org!
 
-# Next Steps
+# Next Step/s
 * [[Setup Salesforce Indicators]]
 
 For any help or comments, please ask a question on our [Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4)
