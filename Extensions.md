@@ -36,7 +36,26 @@ _If you create enough item extensions to cover all required variations, your Ind
 ### Design Tips
 * Don't use Icons that are in use in your Salesforce org elsewhere. Eg if you have Field Service installed, then don't use the standard:service_crew or standard:service_crew_member on Contact, as that will be confusing
 * Don't be too literal - just pick an icon that looks good, or use a few characters instead of the Icon. Your users will get used to which icons mean what, and they have the hover text to help them know what the icon means
-* Don't get too colorful - you can really make a mess. But use specific brand icons or colors for different brands in your company for example
-* See [[Icon Tips]] for more Icon ideas and tips
-* See [[Fields and Formulas Tips]] for tips on creating new Fields to use in your Indicators
-* See [[Icon Colors]] for tips on creating colourful icons
+* Don't get too colourful - you can really make a mess. But use specific brand icons or colours for different brands in your company for example
+ * See [[Icon Tips]] for more Icon ideas and tips
+ * See [[Fields and Formulas Tips]] for tips on creating new Fields to use in your Indicators
+ * See [[Icon Colors]] for tips on creating colourful icons
+
+### Rules
+
+* The indicators Extensions work with Boolean or Text fields. 
+  * Date Fields can be used if you enter **Static Text** as the value that is shown does not make much sense. 
+  * Number fields can be used as the value on the Indicator Extension, if the number is not too big, or you use **Static Text**. 
+* If the field is a Boolean and the value is False the Indicator will not show unless **Show When False or Blank** is checked.
+* If the field is a Boolean and there is a value in **Static Text** then that text will show. Limit this text to 3 characters max, and Uppercase. 
+* If the field is a Boolean and there is no value in **Static Text** the Icon will be shown.
+* If the field is a Text field and there is no value in **Static Text** the first 3 characters of the field value will show, in Uppercase.
+* If there is **Static Text**, the Icon image will not be shown, but the colour will be from the **Icon Value** entered. 
+* If there is a value in **Image** that image will show.
+  * **Image** will take precedence over **Icon Value**
+* There is no field validation to ensure you don't use a combination of entries that look weird, so if it looks strange, just go back to simple Boolean or text fields.
+
+### Known Issues
+* SLDS Action Icons eg `action:check` do not render in the Indicator Component correctly. Action Icons are not designed for usage in Salesforce Avatar which is what the Indicators are based on. 
+
+## Next Steps
