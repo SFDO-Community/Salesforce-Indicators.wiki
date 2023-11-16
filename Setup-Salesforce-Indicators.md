@@ -44,4 +44,5 @@ width="470" height="280"/>
 * **_Tip!_** Start using the Salesforce Indicator Bundles, Items and Item Bundles **first** before moving on to Indicator Item Extensions
 * Once you are comfortable with the basic Salesforce Indicator set up process, use the New button to add a new [Indicator Item Extension](Extensions) to an existing Item
 
+For any help or comments, please ask a question on our [Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000HEDASA4)
 
