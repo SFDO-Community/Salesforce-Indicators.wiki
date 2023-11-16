@@ -6,7 +6,9 @@
 * a pale yellow icon for total donations $50,000 to $99,999
 * a dark yellow icon for total donations $100,000 or greater
 
-An Extension contains the following fields:
+Creating an Extension
+
+
 * Label
 * Indicator Item Extension Name
 * Indicator Item
