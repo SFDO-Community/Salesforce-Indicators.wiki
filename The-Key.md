@@ -11,4 +11,5 @@ _>>This needs to be built out further to describe how to modify the key details 
 
 ### An Example Screen
 _This example show a Bundle with two Indicator Items. The first is a simple item. The second is an item with one extension._
+
 ![Salesforce_Indicator_Key](https://github.com/SFDO-Community/Salesforce-Indicators/assets/144765456/50e281dd-f7fd-4627-86d8-1dd611373b04)
