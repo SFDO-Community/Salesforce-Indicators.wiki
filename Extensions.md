@@ -65,3 +65,4 @@ An item for a Donor Status with a criteria of "contains" might have the followin
 _If you create enough item extensions to cover all required variations, your Indicator Item could contain just the bare minimum information._
 
 ## Next Steps
+* Create more extensions as needed.
