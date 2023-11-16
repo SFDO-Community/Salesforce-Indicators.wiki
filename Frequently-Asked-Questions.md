@@ -19,7 +19,7 @@ Yes! One of the benefits of being part of the Salesforce.org Commons program is 
 We have a detailed architecture guide over at [[Salesforce Indicators Developer Guide]]. 
 
 ### What Permissions do I need to create Indicators? 
-See the [[Permissions]] page for more information. 
+See the [[Permissions Explained]] page for more information. 
 
 ### Who created Salesforce Indicators?
 Well that is a long story over many years with involvement from many people... head over to [Contributions and Acknowledgments](Contributions-and-Acknowledgments#history-of-the-idea-of-the-indicators-component) to learn more.
