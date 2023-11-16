@@ -1,6 +1,6 @@
 # Getting Started with the Indicator Bundle
 
-See [[Permissions]] for permissions needed, and pre-requisites to get started.
+See [Permissions](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Permissions-Explained) for permissions needed, and pre-requisites to get started.
 
 ### Add a new Indicator Bundle
 
