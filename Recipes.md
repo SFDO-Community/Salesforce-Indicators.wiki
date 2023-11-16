@@ -22,6 +22,7 @@
 * [[Ideas-for-Contact-Bundles]]
 * [Contact Communication Preferences Simple](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Contact:-Contact-Preferences)
 * [[Contact Communication Preferences Extended]]
+* [Contact Membership Due for Renewal](Contact-‐-membership-due-for-renewal)
 
 ## Indicators
 * [[Contact Household Total Gifts]]
