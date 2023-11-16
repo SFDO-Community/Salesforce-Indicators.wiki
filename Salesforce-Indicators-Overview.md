@@ -25,6 +25,9 @@ See a [YouTube Video](https://www.youtube.com/watch?v=kHNh1v1CdA4) showing the b
 
 * [Learn about the Indicators History, Contributions and Acknowledgments](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Contributions-and-Acknowledgments)
 
+## Next Step/s
+
+* [[Installing Salesforce Indicators]]
 
 
 
