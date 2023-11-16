@@ -5,7 +5,7 @@
 ### [Examples of Salesforce Indicators](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Examples-of-Salesforce-Indicators)
 ### [[Videos of Indicators in Action]]
 # [FAQs](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Frequently-Asked-Questions)
-### [[Permissions]]
+### [[Permissions Explained]]
 ### [Developers Guide](Salesforce-Indicators-Developer-Guide)
 # [[The Components]]
 ### [[Indicator Bundle]]
