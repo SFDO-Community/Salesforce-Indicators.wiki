@@ -53,7 +53,7 @@ Design Tips:
 
 * Use the New button to add a new [Indicator Item](Indicator-Item), and continue to add more Items
 * Use the New button to add a new [Indicator Bundle](Indicator-Bundle-Items) Item to link the Bundle to the Item
-* Add the Bundle to your [Lightning Page]((https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Add-to-Page)
+* Add the Bundle to your [Lightning Page](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Add-to-Page)
 * Optionally use the New button to add a new [Indicator Item Extension](Extensions) to an existing Item
 * Watch the [Setup Video](https://www.youtube.com/watch?v=f76BGw0H2kg) for way more details on how to setup the Indicators Component.
 
