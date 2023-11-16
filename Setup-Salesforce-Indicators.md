@@ -24,7 +24,7 @@ width="470" height="280"/>
 
 ## 5. Add to your Lightning Page
 
-* Now you can add your Indicator Bundle to your [Lightning Page]((https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Add-to-Page)
+* Now you can add your Indicator Bundle to your [Lightning Page](https://github.com/SFDO-Community/Salesforce-Indicators/wiki/Add-to-Page)
 
 ## 6. Review The Key
 
