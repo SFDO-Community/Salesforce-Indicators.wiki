@@ -14,6 +14,8 @@
 * Intense Wiki creation session focused on getting started
 * FINALLY, some documentation on Extensions! 
 * Had amazing discussions
+* Excellent research for a technical issue 
+
 <img width="329" alt="Day 2 UI Discussion" src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/145046092/6e2c1ca0-589b-4b53-9183-a135b949f277">
 
 Full Name            | Team Role     | Github Username                                    
