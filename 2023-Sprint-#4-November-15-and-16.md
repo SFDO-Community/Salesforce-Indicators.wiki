@@ -22,7 +22,7 @@ Jodie Miners | Team Lead | @JodieM |
 Jenny Horne | Documentation | 
 Jennifer Cains | Documentation
 Rob Corner | Documentation
-Anna Loughnan | Bug | @annaloughnanrad
+Anna Loughnan | Bug, Blog/Promo | @annaloughnanrad
 Rebecca Parsons | Recipe, Bug
 Andrew Collins | UI
 David Allen | Recipe
