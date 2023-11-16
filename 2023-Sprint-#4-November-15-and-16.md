@@ -37,6 +37,7 @@ Mayur Patil | Developer |
 * Mock Up of new UI
 * Moving of Wiki to Github Documentation
 * Continuing tidy-up of Documentation
+* Social post on Indicators
 
 # Next Step Notes
 * Review the outcomes from the [metadata-deploy](https://github.com/SFDO-Community/Salesforce-Indicators/tree/feature/metadata-deploy) and [indicator-builder](https://github.com/SFDO-Community/Salesforce-Indicators/tree/feature/indicator-builder) branches 
