@@ -12,8 +12,7 @@ An item for a Donor Status with a criteria of "contains" might have the followin
 
 ### Prerequisites
 * Have an [Indicator Item](Indicator-Item) already set up.
-### Note:
-_If you create enough item extensions to cover all required variations, your Indicator Item could contain just the bare minimum information._
+
 
 ### Create the Indicator Item Extension:
 |Field|Example Value|Description|Tip|
@@ -57,5 +56,8 @@ _If you create enough item extensions to cover all required variations, your Ind
 
 ### Known Issues
 * SLDS Action Icons eg `action:check` do not render in the Indicator Component correctly. Action Icons are not designed for usage in Salesforce Avatar which is what the Indicators are based on. 
+
+### Related Note:
+_If you create enough item extensions to cover all required variations, your Indicator Item could contain just the bare minimum information._
 
 ## Next Steps
