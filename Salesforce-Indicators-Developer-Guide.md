@@ -1,6 +1,6 @@
 Created by [Tim Schug](https://github.com/tschug)
 
-## Data model 
+## Data Model 
 The configurations for the Indicators App are all stored in custom metadata types (CMDT) rather than inside sObjects since the number of records will be relatively small.  Also, this is because the values are best suited to be deployed from a sandbox to production after building and testing (though we anticipate no issues building in production directly).  Similarly, the ability to have this copied from production when creating/refreshing a sandbox improves the user experience.
 
 A specific image/icon (Indicator) is configured as a `Indicator_Item__mdt` (**Indicator Item / Indicator / Item**).  It can be further extended to display a different image/icon based conditional logic stored in a child of the Indicator Item as a `Indicator_Item_Extension__mdt` (**Indicator Item Extension**).
