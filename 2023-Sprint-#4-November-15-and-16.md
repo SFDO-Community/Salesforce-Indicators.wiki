@@ -25,3 +25,4 @@ Full Name            | Team Role     | Github Username                          
 # Next Step Notes
 * Review the outcomes from the [metadata-deploy](https://github.com/SFDO-Community/Salesforce-Indicators/tree/feature/metadata-deploy) and [indicator-builder](https://github.com/SFDO-Community/Salesforce-Indicators/tree/feature/indicator-builder) branches 
   * Finalise our documentation for the new UI build to conform to product/code styles
+[Salesforce Indicators Community Sprint.docx](https://github.com/SFDO-Community/Salesforce-Indicators/files/13371872/Salesforce.Indicators.Community.Sprint.docx)
