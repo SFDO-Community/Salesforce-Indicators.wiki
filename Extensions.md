@@ -13,7 +13,7 @@ An item for a Donor Status with a criteria of "contains" might have the followin
 ### Prerequisites
 * Have an [Indicator Item](Indicator-Item) already set up.
 ### Note:
-If you create enough item extension to cover all variations, your Indicator Item could contain just the bare minimum information.
+_If you create enough item extension to cover all variations, your Indicator Item could contain just the bare minimum information._
 
 ### Create the Indicator Item Extension:
 |Field|Example Value|Description|Tip|
