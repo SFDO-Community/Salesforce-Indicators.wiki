@@ -18,7 +18,7 @@ An item for a Donor Status with a criteria of "contains" might have the followin
 * Have an [Indicator Item](Indicator-Item) already set up.
 
 
-### Create the Indicator Item Extension:
+## Create the Indicator Item Extension:
 |Field|Example Value|Description|Tip|
 |----------|----------|-------------------|--------------------------|
 |Label|`Donor Status`|Give it a descriptive name|Include the Object Name
