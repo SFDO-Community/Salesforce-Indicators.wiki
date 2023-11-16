@@ -14,7 +14,7 @@ An item for a Donor Status with a criteria of "contains" might have the followin
 |Label|`Donor Status`|Give it a descriptive name|Include the Object Name
 |Indicator Item Extension Name|`Donor_Status`|The API name
 |Active|`true`||Leave this unchecked until the Indicator is ready to be added to a Bundle
-|Priority|'XXXX'|Priority rules: If the first extension priority rule is met then further rules are ignored|Optional
+|Priority||Priority rules: If the first extension priority rule is met then further rules are ignored|Optional
 |Minimum (>=)|`0`|The minimum value required|Optional
 |Maximum (<)|`1000000`|The maximum value required|Optional
 |Contains Text|`$500`|The feild contains this text|
