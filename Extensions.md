@@ -33,4 +33,10 @@ If you create enough item extension to cover all variations, your Indicator Item
 |Icon Background||Override the default background of the Indicator's icon
 |Icon Foreground||Override the default foreground of the Indicator's icon
 
-
+### Design Tips
+* Don't use Icons that are in use in your Salesforce org elsewhere. Eg if you have Field Service installed, then don't use the standard:service_crew or standard:service_crew_member on Contact, as that will be confusing
+* Don't be too literal - just pick an icon that looks good, or use a few characters instead of the Icon. Your users will get used to which icons mean what, and they have the hover text to help them know what the icon means
+* Don't get too colorful - you can really make a mess. But use specific brand icons or colors for different brands in your company for example
+* See [[Icon Tips]] for more Icon ideas and tips
+* See [[Fields and Formulas Tips]] for tips on creating new Fields to use in your Indicators
+* See [[Icon Colors]] for tips on creating colourful icons
