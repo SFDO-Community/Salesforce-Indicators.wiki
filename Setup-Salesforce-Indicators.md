@@ -36,7 +36,7 @@ _* 3. Explain why we are doing a bundle here_
 
 ## 6. Using Indicator Item Extensions
 
-* It's a good idea to get used to using the Salesforce Indicator Bundles, Items and Item Bundles first before moving on to Indicator Item Extensions
+* _Tip!_ Start using the Salesforce Indicator Bundles, Items and Item Bundles first before moving on to Indicator Item Extensions
 * Once you are comfortable with the basic Salesforce Indicator set up process, use the New button to add a new [Indicator Item Extension](Extensions) to an existing Item
 
 
