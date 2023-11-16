@@ -5,10 +5,14 @@ Extensions are used to define any required variations to an Indicator Item. This
 
 ### A Simple Usage example: 
 An item for a Donor Status with a criteria of "contains" might have the following extensions:
-* a pale green icon for total donations $0 to $9,999
-* a dark green icon for total donations $10,000 to $49,999
-* a pale yellow icon for total donations $50,000 to $99,999
-* a dark yellow icon for total donations $100,000 or greater
+* "Donor Status under $10k"
+  * a pale green icon for total donations $0 to $9,999
+* "Donor Status $10k - $50k"
+  * a dark green icon for total donations $10,000 to $49,999
+* "Donor Status $50k - $100k"
+  * a pale yellow icon for total donations $50,000 to $99,999
+* "Donor Status over $100k"
+  * a dark yellow icon for total donations $100,000 or greater
 
 ### Prerequisites
 * Have an [Indicator Item](Indicator-Item) already set up.
