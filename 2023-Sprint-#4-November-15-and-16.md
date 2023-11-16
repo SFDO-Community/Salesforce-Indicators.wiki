@@ -19,13 +19,13 @@
 Full Name            | Team Role     | Github Username                                    
 ------------         | ------------- | -------------                                       
 Jodie Miners | Team Lead | @JodieM | 
-Jenny Horne | Documentation | 
-Jennifer Cains | Documentation
-Rob Corner | Documentation
-Anna Loughnan | Bug, Blog/Promo | @annaloughnanrad
+Jenny Horne | Documentation (Including a rework of the install pages| 
+Jennifer Cains | Documentation (including the great images above)|
+Rob Corner | Documentation (including Extensions and The Key|
+Anna Loughnan | Bug & Blog/Promo | @annaloughnanrad
 Rebecca Parsons | Recipe, Bug
-Andrew Collins | UI
-David Allen | Recipe
+Andrew Collins | UI feedback and discussion
+David Allen | Recipe and discussion
 Ryan Sicad | Discussion
 Mayur Patil | Developer | 
 
