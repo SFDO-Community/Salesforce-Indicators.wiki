@@ -45,3 +45,6 @@ Mayur Patil | Developer |
 
 # Sprint Notes:
 [Salesforce Indicators Community Sprint.docx](https://github.com/SFDO-Community/Salesforce-Indicators/files/13371872/Salesforce.Indicators.Community.Sprint.docx)
+
+
+Salesforce Indicators ❤️s and works really well with [DLRS](https://install.salesforce.org/products/dlrs/latest)
