@@ -16,8 +16,19 @@
 * Had amazing discussions
 <img width="329" alt="Day 2 UI Discussion" src="https://github.com/SFDO-Community/Salesforce-Indicators/assets/145046092/6e2c1ca0-589b-4b53-9183-a135b949f277">
 
-Full Name            | Team Role     | Github Username                                    | Working Group? 
-------------         | ------------- | -------------                                      |-------------   
+Full Name            | Team Role     | Github Username                                    
+------------         | ------------- | -------------                                       
+Jodie Miners | Team Lead | @JodieM | 
+Jenny Horne | Documentation | 
+Jennifer Cains | Documentation
+Rob Corner | Documentation
+Anna Loughnan | Bug
+Rebecca Parsons | Recipe, Bug
+Andrew Collins | UI
+David Allen | Recipe
+Ryan Sicad | Discussion
+Mayur Patil | Developer | 
+
 
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
@@ -28,6 +39,7 @@ Full Name            | Team Role     | Github Username                          
 # Next Step Notes
 * Review the outcomes from the [metadata-deploy](https://github.com/SFDO-Community/Salesforce-Indicators/tree/feature/metadata-deploy) and [indicator-builder](https://github.com/SFDO-Community/Salesforce-Indicators/tree/feature/indicator-builder) branches 
   * Finalise our documentation for the new UI build to conform to product/code styles
+  * We need some UI help 
 
 # Sprint Notes:
 [Salesforce Indicators Community Sprint.docx](https://github.com/SFDO-Community/Salesforce-Indicators/files/13371872/Salesforce.Indicators.Community.Sprint.docx)
