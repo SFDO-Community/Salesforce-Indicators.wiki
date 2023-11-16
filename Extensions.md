@@ -17,7 +17,7 @@ An item for a Donor Status with a criteria of "contains" might have the followin
 |Priority||Priority rules: If the first extension priority rule is met then further rules are ignored|Optional
 |Minimum (>=)|`0`|The minimum value required|Optional
 |Maximum (<)|`1000000`|The maximum value required|Optional
-|Contains Text|`$500`|The feild contains this text|
+|Contains Text|`$500`|The field contains this text|
 |Description|`If the Contact's Donor Status is Entered the icon will show`||Write something useful here, your future self will thank you
 |Hover Text|`The Contact has a Donor Status entered`|Text to display when the user hovers over the icon|Leaving the Hover Text blank will show the field value as the hover text
 |Static Text||Text to display instead of a field value, icon, or image URL (only the first 3 characters or emojis will display)|Copy and paste Emojis here for some fun Indicators
