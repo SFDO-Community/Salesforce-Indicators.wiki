@@ -1,1 +1,1 @@
-This content has moved to our new Documentation Site. Please see [https://sfdo-community-sprints.github.io/indicators-documentation/docs/setup-salesforce-indicators/indicator-bundle/]
+This content has moved to our new Documentation Site. Please see [[https://sfdo-community-sprints.github.io/indicators-documentation/docs/setup-salesforce-indicators/indicator-bundle/]]
