@@ -23,4 +23,4 @@
 # [[SFDO Sprints]]
 ### [[How to Volunteer]]
 ### [[Getting Started to Contribute]]
-# [Release Notes](Release-Notes)
+# [Release Notes](release-notes)
