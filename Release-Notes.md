@@ -1,0 +1,1 @@
+This content has been moved to our new Documentation site. Please see [https://sfdo-community-sprints.github.io/indicators-documentation/docs/release-notes/](https://sfdo-community-sprints.github.io/indicators-documentation/docs/release-notes/)
