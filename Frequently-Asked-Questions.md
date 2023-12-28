@@ -1,1 +1,1 @@
-This Content has been moved to our new Documentation Site. Please see [[This Content has been moved to our new Documentation Site. Please see [[https://sfdo-community-sprints.github.io/indicators-documentation/docs/about/frequently-asked-questions/]]
+This Content has been moved to our new Documentation Site. Please see [[https://sfdo-community-sprints.github.io/indicators-documentation/docs/about/frequently-asked-questions/]]
