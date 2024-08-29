@@ -1,10 +1,6 @@
 # Salesforce Indicators
 
-Welcome to the Salesforce Indicators Wiki.
-
-Here you will find all of the information you need to get started with the Salesforce Indicators App.
-
-On the right hand side is a menu which will guide you to everything you need.
+Most of the content on this Wiki has been moved to our new [Documentation Site](https://sfdo-community-sprints.github.io/indicators-documentation/)
 
 ## Still need help? 
 
